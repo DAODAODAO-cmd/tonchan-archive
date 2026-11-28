@@ -13346,7 +13346,24 @@ window.ARCHIVE = {
      "resolution": ""
     }
    ],
-   "videos": [],
+   "videos": [
+    {
+     "title": "4月16日播出完整版（和佐藤隆纪合唱「二人の男」，B站搬运）｜Sound Inn 2022.04.16",
+     "url": "https://www.bilibili.com/video/BV1g44y1G72a/"
+    },
+    {
+     "title": "5月21日播出完整版（独唱「Waving Through a Window」，B站搬运）｜Sound Inn S - 2022.05.21",
+     "url": "https://www.bilibili.com/video/BV1b94y1U7FB/"
+    },
+    {
+     "title": "樱井玲香粉丝搬运的播出版，分2P（B站搬运）｜【桜井玲香】2022.05.21「Sound Inn“S”」特別版ミュージカルスターズ シンフォニーポップス コンサート",
+     "url": "https://www.bilibili.com/video/BV17Y4y157Fa/"
+    },
+    {
+     "title": "6月18日播出，樱井玲香相关段落，约12分钟（B站搬运）｜【桜井玲香】 Sound Inn S 2022-06-18",
+     "url": "https://www.bilibili.com/video/BV1x34y157W9/"
+    }
+   ],
    "pending": false,
    "kind": "活动／作品",
    "playlistLinks": [],
