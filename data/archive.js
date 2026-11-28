@@ -15419,6 +15419,10 @@ window.ARCHIVE = {
     {
      "title": "三浦透子、屋比久知奈の新しいヴァイオレットに期待！ミュージカル『VIOLET』制作発表 完全版｜#エンタステージ",
      "url": "https://www.youtube.com/watch?v=l2iD6-jBkvY"
+    },
+    {
+     "title": "文化放送广播特番，东启介做嘉宾（B站搬运）｜加藤和樹のミュージックバー「#エンタス」ON STAGEの文化放送ラジオ特番ゲストに 東啓介 さん",
+     "url": "https://www.bilibili.com/video/BV1RM4y1Q7Ps/"
     }
    ],
    "pending": false,
@@ -15775,6 +15779,10 @@ window.ARCHIVE = {
     {
      "title": "全场（B站搬运）",
      "url": "https://www.bilibili.com/video/BV1vV41137Th/"
+    },
+    {
+     "title": "JBB官方：现场CD《JBB CONCERT 2023》宣传影像｜ライブCD「JBBコンサート2023」プロモーション映像",
+     "url": "https://www.youtube.com/watch?v=bqPEh7JWYSA"
     }
    ],
    "pending": false,
@@ -19675,6 +19683,14 @@ window.ARCHIVE = {
     {
      "title": "【中字】Bohemian Rhapsody（2024巡演现场，B站）",
      "url": "https://www.bilibili.com/video/BV1stJs6fEPw/"
+    },
+    {
+     "title": "JBB官方：巡演宣传影像（用的是2023公演画面）｜JBB コンサート2023 プロモーション動画",
+     "url": "https://www.youtube.com/watch?v=jJ8cHdVYQ6Y"
+    },
+    {
+     "title": "楽天チケット：东京场宣传｜JBBコンサート2024 in 東京",
+     "url": "https://www.youtube.com/watch?v=k-5CNUaVL3U"
     }
    ]
   },
@@ -21727,6 +21743,14 @@ window.ARCHIVE = {
     {
      "title": "会员内容：WACTION! 彩排照片报道（2025.6.24）",
      "url": "https://waction.jp/report/detail/7ES0HeHPTb3o8qKrMxh2"
+    },
+    {
+     "title": "事务所官方：最终场出演者致辞、安可合唱《幸せナベの作り方》｜【WE25th】コンサート最終日の様子をお届け！",
+     "url": "https://www.youtube.com/watch?v=eGVdsx8FbyI"
+    },
+    {
+     "title": "事务所官方：音乐会后台花絮（INSPi 北拍摄）｜【WE25th】ワタナベ25thコンサート 裏側の様子を公開！",
+     "url": "https://www.youtube.com/watch?v=rBB-3WZu0sk"
     }
    ]
   },
@@ -22039,7 +22063,16 @@ window.ARCHIVE = {
      "resolution": ""
     }
    ],
-   "videos": [],
+   "videos": [
+    {
+     "title": "梅田艺术剧场：舞台映像PV｜【舞台映像PV】モーリー・イェストン生誕80周年記念コンサート『Life's A Joy! Life Goes On!!』",
+     "url": "https://www.youtube.com/watch?v=q2EkfT5F3Bk"
+    },
+    {
+     "title": "梅田艺术剧场：15秒宣传片｜＜15秒PV映像＞モーリー・イェストン生誕80周年記念コンサート『Life's A Joy! Life Goes On!!』",
+     "url": "https://www.youtube.com/watch?v=ymBluduhn-Q"
+    }
+   ],
    "pending": false,
    "kind": "活动／作品",
    "playlistLinks": []
@@ -22556,6 +22589,10 @@ window.ARCHIVE = {
     {
      "title": "東啓介 コメント動画 カウントダウン ミュージカルコンサート 2025-2026",
      "url": "https://www.youtube.com/watch?v=2DCSAh_hgrI"
+    },
+    {
+     "title": "平间壮一和东启介的《泽西男孩》段落（B站搬运）｜平间壮一&东启介Cut 倒计时音乐会之泽西男孩",
+     "url": "https://www.bilibili.com/video/BV1vfrTBnEQs/"
     }
    ],
    "pending": false,
