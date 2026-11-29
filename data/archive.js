@@ -23830,6 +23830,14 @@ window.ARCHIVE = {
     {
      "title": "第11集片段1（B站中字）【中日字幕11-1】假面骑士麦斯 第11集《龙神降临 白虎咆哮》",
      "url": "https://www.bilibili.com/video/BV1hdyBzsE93/"
+    },
+    {
+     "title": "第12集《駆けろ麒麟 呼べよ稲妻》完整版（B站中字）｜【中日字幕12/完整】麦斯麒麟框架首战！优菜神秘力量揭晓！麦斯第12集《奔跑吧麒麟 呼唤吧闪电》",
+     "url": "https://www.bilibili.com/video/BV1N213z6E2o/"
+    },
+    {
+     "title": "十二支十色 第12话预告（本话没有华武利）｜【予告】仮面ライダーマイス　十二支十色　十二話　しりとり",
+     "url": "https://www.youtube.com/watch?v=ulMG_o70PfU"
     }
    ],
    "pending": false,
@@ -24749,6 +24757,10 @@ window.ARCHIVE = {
     {
      "title": "B站中字：写真集摄影棚花絮（搬运本人11/27的Instagram短片，原标题「【中日字幕】1米9的大猫 东启介(岭高华武利)在摄影棚的日常 新写真集花絮」）",
      "url": "https://www.bilibili.com/video/BV17t1PzzEq7/"
+    },
+    {
+     "title": "官方X：写真集拍摄花絮第三弹（メイキング動画，约40秒）2026.11.29",
+     "url": "https://x.com/TVguidePERSON/status/2126835945299427665"
     }
    ],
    "pending": false,
@@ -24809,7 +24821,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://www.tv-asahi.co.jp/my-th/eiyusai2027/",
-   "note": "横滨Arena，2027年1月21日（周四）17:30开场／18:30开演。同台《麦斯》演员：秋谷郁甫、安宅波飒、堀川梨心、金子隼也、坪仓康晴、长谷川霞、岩永丞威；MC 篠宫晓。门票：1DAY 指定席 12,000日元，11/15 起一般发售（Ticket Pia、Kyodo东京）；另有“超High Touch祭”。",
+   "note": "横滨Arena，2027年1月21日（周四）17:30开场／18:30开演。同台《麦斯》演员：秋谷郁甫、安宅波飒、堀川梨心、金子隼也、坪仓康晴、长谷川霞、岩永丞威；MC 篠宫晓。门票：1DAY 指定席 12,000日元，11/15 起一般发售（Ticket Pia、Kyodo东京）；另有“超High Touch祭”。11/29 起追加发售注释付侧台席（9,500日元）和注释付站席（8,500日元）。",
    "status": "主办方官网＋Animate Times 出演者名单确认",
    "origin": "2026.11.17补充",
    "dateKind": "出演日",
