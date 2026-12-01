@@ -244,6 +244,13 @@ window.HUB = {
  "news": [
   {
    "date": "2026-12-01",
+   "tag": "周边",
+   "title": "FC「Making of Higashi」更新：12月生写真告知视频",
+   "text": "本人出镜介绍最后一期WE官方生写真，约1分16秒。会员内容。",
+   "url": "https://waction.jp/higashi_keisuke/content/detail/MbWKhiQWkVaRMlLxqfbu"
+  },
+  {
+   "date": "2026-12-01",
    "tag": "活动",
    "title": "出演《あくたーず☆りーぐ 歌合戦 2027》，分在白组",
    "text": "2027年2月15日在东京国际论坛 Hall A，演员分红白两组带现场乐队唱歌。门票11,800日元，演员FC先行 12/14–12/20，一般发售 1/23；有配信。",
@@ -255,6 +262,13 @@ window.HUB = {
    "title": "WE官方生写真〈2026年12月〉开放预约（最后一期）",
    "text": "Watanabe商店（7net）受理到12/15，2027年1月7日前后发货；Animate池袋本店等13家店12/20起有售。",
    "url": "https://x.com/we_goods_info/status/2127602348604469586"
+  },
+  {
+   "date": "2026-11-30",
+   "tag": "舞台",
+   "title": "FC「Making of Higashi」更新：经纪人日记",
+   "text": "经纪人写刀舞东京场结束的感谢，附了几张演出后和拍摄收工后的私下照（在“假面骑士混合软糖”里找到Maou很开心）。会员内容。",
+   "url": "https://waction.jp/higashi_keisuke/content/detail/R56nIxPlaAPuFZ1HosJg"
   },
   {
    "date": "2026-11-30",
