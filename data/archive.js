@@ -2,6 +2,40 @@
 window.ARCHIVE = {
  "events": [
   {
+   "id": "event_actorsleague27",
+   "date": "2027-02-15",
+   "end": "",
+   "category": "活动",
+   "title": "《あくたーず☆りーぐ 歌合戦 2027 with なんでもエンタメ研究所》｜白组出演",
+   "japanese": "あくたーず☆りーぐ 歌合戦 2027 with なんでもエンタメ研究所 ～生バンドで俳優がのど自慢しちゃうぞSP～",
+   "role": "白组",
+   "crew": "",
+   "key": "",
+   "url": "https://hiragana-actors-league.com/",
+   "note": "2025年底配信节目《お楽しみ会 歌合戦スペシャル》办成线下活动：演员分红白两组，配现场乐队唱歌、聊天，还有新企划，现场观众当评委投票。东京国际论坛 Hall A，2027年2月15日（周一）17:00开场／18:00开演。制作人唐桥充，红组队长髙木俊、白组队长寺山武志，总主持荒牧庆彦；东启介在白组，同组还有今井俊斗、木津つばさ、高野洸、福井巴也等。门票全席指定11,800日元，配信（シアコンTOWN）3,900日元，现场＋配信套票15,300日元。先行：SUPPORTERS CLUB 12/1–12/13，各演员FC先行 12/14–12/20（详情看各自FC，会员内容），官网先行 12/21–1/5，一般发售 1/23 10:00（Ticket Pia）。见逃配信到3/1。",
+   "status": "",
+   "origin": "官网 2026.12.01 公布出演者",
+   "dateKind": "出演日",
+   "images": [
+    {
+     "url": "https://hiragana-actors-league.com/img_top/alh2027a.jpg",
+     "caption": "官方主视觉",
+     "source": "https://hiragana-actors-league.com/",
+     "asset": "xd281877d19870e42",
+     "resolution": ""
+    }
+   ],
+   "videos": [
+    {
+     "title": "出演者与票务发表直播（12/1）｜『あくたーず☆りーぐ歌合戦2027』🎤12月1日(火)21:00〜ライブ配信",
+     "url": "https://www.youtube.com/watch?v=p2GDze9dVn4"
+    }
+   ],
+   "pending": false,
+   "kind": "活动／作品",
+   "playlistLinks": []
+  },
+  {
    "end": "",
    "role": "",
    "crew": "",
@@ -43496,7 +43530,8 @@ window.ARCHIVE = {
   "xmore739652": "assets/img/ext/more73965-2.jpg",
   "xmore739671": "assets/img/ext/more73967-1.jpg",
   "xmore739672": "assets/img/ext/more73967-2.jpg",
-  "x8db4843f4c3acdf5": "assets/img/ext/8db4843f4c3acdf5.jpg"
+  "x8db4843f4c3acdf5": "assets/img/ext/8db4843f4c3acdf5.jpg",
+  "xd281877d19870e42": "assets/img/ext/d281877d19870e42.jpg"
  },
  "biliLeads": [
   {
