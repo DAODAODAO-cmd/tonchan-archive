@@ -24685,15 +24685,23 @@ window.ARCHIVE = {
    "date": "2026-12-02",
    "end": "",
    "category": "杂志",
-   "title": "《TV station》2026年26号｜东启介 刀舞《陽伝》特辑",
+   "title": "《TV station》2026年26号（12/5号）｜东启介 刀舞《陽伝》特辑",
    "japanese": "TVstation 2026年26号（東 啓介 インタビュー）",
    "role": "",
    "url": "https://tvstation.jp/y2626-1/",
-   "note": "12月2日（周三）发售。官网次号预告（11/27）里列了「ENTAME SP Feature：東啓介 舞台『刀剣乱舞』陽伝 月と太陽と星々よ」，是围绕刀舞《陽伝》的东启介特辑。封面是 KEY TO LIT；内页图官方还没放出。",
-   "status": "预定",
+   "note": "12月2日（周三）发售，关东版540日元。「ENTAME SP Feature」栏目刊登东启介的刀舞《陽伝》特辑。封面是 KEY TO LIT。",
+   "status": "已发售",
    "origin": "TV station 官网次号预告",
    "dateKind": "发售日",
-   "images": [],
+   "images": [
+    {
+     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2855408_o.jpg",
+     "caption": "封面",
+     "source": "",
+     "asset": "x37bdef6269e16071",
+     "resolution": ""
+    }
+   ],
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
@@ -43531,7 +43539,8 @@ window.ARCHIVE = {
   "xmore739671": "assets/img/ext/more73967-1.jpg",
   "xmore739672": "assets/img/ext/more73967-2.jpg",
   "x8db4843f4c3acdf5": "assets/img/ext/8db4843f4c3acdf5.jpg",
-  "xd281877d19870e42": "assets/img/ext/d281877d19870e42.jpg"
+  "xd281877d19870e42": "assets/img/ext/d281877d19870e42.jpg",
+  "x37bdef6269e16071": "assets/img/ext/37bdef6269e16071.jpg"
  },
  "biliLeads": [
   {
