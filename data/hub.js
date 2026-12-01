@@ -10,7 +10,7 @@
   图片：只用官方公开的剧照／海报／宣传图，写明出处。FC会员内容与图片一律不放。
 */
 window.HUB = {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "profile": {
   "name": "东启介",
   "nameJa": "東 啓介",
@@ -242,6 +242,13 @@ window.HUB = {
   }
  ],
  "news": [
+  {
+   "date": "2026-11-30",
+   "tag": "周边",
+   "title": "刀舞《陽伝》大阪公演起追加6款周边",
+   "text": "有祝装版亚克力立牌（全身随机、半身可选），另外4款生写真和立牌涉及剧情，官方图先打了码；都有烛台切光忠。大阪、东京凯旋会场有售，官方通贩和DMM通贩12/7中午12点开卖。",
+   "url": "https://stage-toukenranbu.jp/news/hiden2/4613/"
+  },
   {
    "date": "2026-11-29",
    "tag": "SNS",
@@ -4628,7 +4635,8 @@ window.HUB = {
    "image": "assets/img/ext/b734089501b02d9e.jpg",
    "points": [
     "10/1起官方通贩和DMM通贩开卖，会场11/10预演起卖",
-    "燭台切光忠套组只在通贩卖；三个会场各有限定A4生写真"
+    "燭台切光忠套组只在通贩卖；三个会场各有限定A4生写真",
+    "大阪公演起追加6款：祝装立牌两种，以及4款涉及剧情的生写真·立牌（官方图打码）；会场之外，官方通贩和DMM通贩12/7 12:00开卖"
    ],
    "url": "https://www.stage-toukenranbu.jp/goods/hiden2/",
    "items": [
@@ -4693,6 +4701,66 @@ window.HUB = {
      "source": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4323",
      "price": "2,200日元（含税）",
      "imagePending": true
+    },
+    {
+     "t": "祝装随机亚克力立牌（全身）",
+     "img": "assets/img/ext/39fb288f0930338e.jpg",
+     "href": "assets/img/ext/39fb288f0930338e.jpg",
+     "id": "hiden-4611",
+     "group": "大阪追加",
+     "note": "祝装版全身立牌，随机一个，全13款（含烛台切光忠）；本体约40×100mm，底座约50×70mm。",
+     "source": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4611",
+     "price": "900日元（含税）"
+    },
+    {
+     "t": "祝装亚克力立牌（半身）",
+     "img": "assets/img/ext/499b92bcd576b80b.jpg",
+     "href": "assets/img/ext/499b92bcd576b80b.jpg",
+     "id": "hiden-4610",
+     "group": "大阪追加",
+     "note": "祝装版半身立牌，可选角色，全13款；本体约55×85mm，底座约50×50mm。",
+     "source": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4610",
+     "price": "1,200日元（含税）"
+    },
+    {
+     "t": "个人生写真（大阪追加款）",
+     "img": "",
+     "href": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4609",
+     "id": "hiden-4609",
+     "group": "大阪追加",
+     "note": "L判两枚组，全13款。官方注明涉及剧情，商品图打了码，这里先不放图。",
+     "source": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4609",
+     "price": "400日元（含税）"
+    },
+    {
+     "t": "亚克力立牌（全身，大阪追加款）",
+     "img": "",
+     "href": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4608",
+     "id": "hiden-4608",
+     "group": "大阪追加",
+     "note": "全13款；本体约40×100mm，底座约50×70mm。涉及剧情，官方图打码。",
+     "source": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4608",
+     "price": "1,200日元（含税）"
+    },
+    {
+     "t": "亚克力立牌（半身，大阪追加款）",
+     "img": "",
+     "href": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4607",
+     "id": "hiden-4607",
+     "group": "大阪追加",
+     "note": "全13款；本体约55×85mm，底座约50×50mm。涉及剧情，官方图打码。",
+     "source": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4607",
+     "price": "1,200日元（含税）"
+    },
+    {
+     "t": "生写真13枚套组",
+     "img": "",
+     "href": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4606",
+     "id": "hiden-4606",
+     "group": "大阪追加",
+     "note": "13位刀剑男士各一张，L判13枚一组。涉及剧情，官方图打码。",
+     "source": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4606",
+     "price": "2,600日元（含税）"
     },
     {
      "t": "随机生写真",
@@ -4851,7 +4919,7 @@ window.HUB = {
     }
    ],
    "catalogue": true,
-   "checked": "2026-11-20",
+   "checked": "2026-12-01",
    "scope": "烛台切光忠角色款，以及包含烛台切光忠的随机商品与会场特典",
    "sources": [
     {
