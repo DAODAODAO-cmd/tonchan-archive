@@ -24192,6 +24192,31 @@ window.ARCHIVE = {
    "playlistLinks": []
   },
   {
+   "id": "bro_202612",
+   "date": "2026-12-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2026年12月〉（最终回）",
+   "japanese": "WEオフィシャルブロマイド ～2026年12月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://x.com/we_goods_info/status/2127602348604469586",
+   "note": "WE官方生写真每月发售到12月这一期为止。L判4枚一组，800日元（含税），这期印有感谢留言。Watanabe商店（7net）12/1 12:00–12/15 23:59受理预约，2027年1月7日前后发货；Animate池袋本店等13家店12/20起店头发售，约两个月。",
+   "status": "预约中",
+   "origin": "WE Goods Info",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://7net.omni7.jp/on/demandware.static/-/Sites-goodsGame-m-catalog/ja_JP/033131/2190055319.jpg",
+     "caption": "7net 官方商品图",
+     "source": "https://7net.omni7.jp/detail/2190055319.html",
+     "asset": "x8db4843f4c3acdf5"
+    }
+   ],
+   "videos": [],
+   "kind": "bromide"
+  },
+  {
    "id": "bro_202611",
    "date": "2026-11-01",
    "category": "周边",
@@ -43470,7 +43495,8 @@ window.ARCHIVE = {
   "xmore739651": "assets/img/ext/more73965-1.jpg",
   "xmore739652": "assets/img/ext/more73965-2.jpg",
   "xmore739671": "assets/img/ext/more73967-1.jpg",
-  "xmore739672": "assets/img/ext/more73967-2.jpg"
+  "xmore739672": "assets/img/ext/more73967-2.jpg",
+  "x8db4843f4c3acdf5": "assets/img/ext/8db4843f4c3acdf5.jpg"
  },
  "biliLeads": [
   {
