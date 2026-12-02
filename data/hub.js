@@ -2539,6 +2539,13 @@ window.HUB = {
    "url": "http://www.vivi.tv/topics/2017/10/5226/"
   },
   {
+   "date": "2017-10-06",
+   "tag": "活动",
+   "title": "4Gamers报道：与荒牧庆彦首次访台，出席刀舞《义传》中文字幕放映会",
+   "text": "",
+   "url": "https://www.4gamers.com.tw/news/detail/33308/toukenranbu-stage-yoshihiko-aramaki-and-keisuke-higashi-taiwan-fans-event"
+  },
+  {
    "date": "2017-10-04",
    "tag": "舞台",
    "title": "《红花侠》再始动",

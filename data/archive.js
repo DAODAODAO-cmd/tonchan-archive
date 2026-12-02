@@ -2,40 +2,6 @@
 window.ARCHIVE = {
  "events": [
   {
-   "id": "event_actorsleague27",
-   "date": "2027-02-15",
-   "end": "",
-   "category": "活动",
-   "title": "《あくたーず☆りーぐ 歌合戦 2027 with なんでもエンタメ研究所》｜白组出演",
-   "japanese": "あくたーず☆りーぐ 歌合戦 2027 with なんでもエンタメ研究所 ～生バンドで俳優がのど自慢しちゃうぞSP～",
-   "role": "白组",
-   "crew": "",
-   "key": "",
-   "url": "https://hiragana-actors-league.com/",
-   "note": "2025年底配信节目《お楽しみ会 歌合戦スペシャル》办成线下活动：演员分红白两组，配现场乐队唱歌、聊天，还有新企划，现场观众当评委投票。东京国际论坛 Hall A，2027年2月15日（周一）17:00开场／18:00开演。制作人唐桥充，红组队长髙木俊、白组队长寺山武志，总主持荒牧庆彦；东启介在白组，同组还有今井俊斗、木津つばさ、高野洸、福井巴也等。门票全席指定11,800日元，配信（シアコンTOWN）3,900日元，现场＋配信套票15,300日元。先行：SUPPORTERS CLUB 12/1–12/13，各演员FC先行 12/14–12/20（详情看各自FC，会员内容），官网先行 12/21–1/5，一般发售 1/23 10:00（Ticket Pia）。见逃配信到3/1。",
-   "status": "",
-   "origin": "官网 2026.12.01 公布出演者",
-   "dateKind": "出演日",
-   "images": [
-    {
-     "url": "https://hiragana-actors-league.com/img_top/alh2027a.jpg",
-     "caption": "官方主视觉",
-     "source": "https://hiragana-actors-league.com/",
-     "asset": "xd281877d19870e42",
-     "resolution": ""
-    }
-   ],
-   "videos": [
-    {
-     "title": "出演者与票务发表直播（12/1）｜『あくたーず☆りーぐ歌合戦2027』🎤12月1日(火)21:00〜ライブ配信",
-     "url": "https://www.youtube.com/watch?v=p2GDze9dVn4"
-    }
-   ],
-   "pending": false,
-   "kind": "活动／作品",
-   "playlistLinks": []
-  },
-  {
    "end": "",
    "role": "",
    "crew": "",
@@ -4820,6 +4786,64 @@ window.ARCHIVE = {
    ],
    "videos": [],
    "kind": "bromide"
+  },
+  {
+   "id": "ev_tw171001",
+   "date": "2017-10-01",
+   "end": "",
+   "category": "活动",
+   "title": "刀舞《义传 晓之独眼龙》台湾中文字幕放映会＆见面会（与荒牧庆彦）",
+   "japanese": "舞台『刀剣乱舞』義伝 暁の独眼竜 台湾 中国語字幕上映会＆トークショー",
+   "role": "烛台切光忠",
+   "crew": "",
+   "key": "",
+   "url": "https://www.4gamers.com.tw/news/detail/33308/toukenranbu-stage-yoshihiko-aramaki-and-keisuke-higashi-taiwan-fans-event",
+   "note": "2017年10月1日在台湾举办的舞台《刀剑乱舞》义传 晓之独眼龙中文字幕放映会，东启介（烛台切光忠）和荒牧庆彦（山姥切国广）作为嘉宾出席，这是两人第一次来台湾，见面会门票几乎秒空。主办：永恒信念、ACCESS BRIGHT；协办：蝴蝶数位娱乐。\n\n流程：开场两人向观众问好 → 放映中文字幕版 → 约30分钟问答。\n·被问到《虚传 燃烧的本能寺》“军议”场景里吃很多零食、舞台上的茶壶里是不是真的有茶，他开玩笑答“没有”。\n·他不参加下一部作品，鼓励大家继续支持其他刀剑男士。\n·当天穿着刀舞服装师特意为他印的“ずんだ餅”（毛豆麻糬）特制T恤。\n\n因很多人没能参加，10月14日台北（剥皮寮旁·川杉美剧场）、10月15日高雄加开放映（沿用10月1日的字幕，嘉宾不出席）。来源：4Gamers 2017年10月6日报道（撰文：汤包）。",
+   "status": "",
+   "origin": "2026.12.02补充",
+   "dateKind": "活动日",
+   "images": [
+    {
+     "url": "https://img.4gamers.com.tw/ckfinder/images/TangBao/171001-touken-x1.jpg",
+     "caption": "问答中的东启介（穿着“ずんだ餅”特制T恤）",
+     "source": "https://www.4gamers.com.tw/news/detail/33308/toukenranbu-stage-yoshihiko-aramaki-and-keisuke-higashi-taiwan-fans-event",
+     "asset": "x8f1bb8f826bf9137",
+     "resolution": ""
+    },
+    {
+     "url": "https://img.4gamers.com.tw/ckfinder/images/TangBao/171001-touken-x2.jpg",
+     "caption": "荒牧庆彦（左）与东启介",
+     "source": "https://www.4gamers.com.tw/news/detail/33308/toukenranbu-stage-yoshihiko-aramaki-and-keisuke-higashi-taiwan-fans-event",
+     "asset": "x136c95d5387bb733",
+     "resolution": ""
+    },
+    {
+     "url": "https://img.4gamers.com.tw/ckfinder/images/TangBao/171001-touken-x3.jpg",
+     "caption": "荒牧庆彦（左）与东启介",
+     "source": "https://www.4gamers.com.tw/news/detail/33308/toukenranbu-stage-yoshihiko-aramaki-and-keisuke-higashi-taiwan-fans-event",
+     "asset": "x601bf78294fae290",
+     "resolution": ""
+    },
+    {
+     "url": "https://img.4gamers.com.tw/ckfinder/images/TangBao/171001-touken-x4.jpg",
+     "caption": "与台下观众合影",
+     "source": "https://www.4gamers.com.tw/news/detail/33308/toukenranbu-stage-yoshihiko-aramaki-and-keisuke-higashi-taiwan-fans-event",
+     "asset": "x8ea047fc825b264c",
+     "resolution": ""
+    },
+    {
+     "url": "https://img.4gamers.com.tw/ckfinder/images/TangBao/171001-touken-x6.jpg",
+     "caption": "两人在台上举手回应观众",
+     "source": "https://www.4gamers.com.tw/news/detail/33308/toukenranbu-stage-yoshihiko-aramaki-and-keisuke-higashi-taiwan-fans-event",
+     "asset": "xcc1225de32930950",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "pending": false,
+   "kind": "文章",
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/8f1bb8f826bf9137.jpg"
   },
   {
    "id": "e20",
@@ -24226,31 +24250,6 @@ window.ARCHIVE = {
    "playlistLinks": []
   },
   {
-   "id": "bro_202612",
-   "date": "2026-12-01",
-   "category": "周边",
-   "title": "WE官方生写真〈2026年12月〉（最终回）",
-   "japanese": "WEオフィシャルブロマイド ～2026年12月～",
-   "role": "",
-   "crew": "",
-   "key": false,
-   "url": "https://x.com/we_goods_info/status/2127602348604469586",
-   "note": "WE官方生写真每月发售到12月这一期为止。L判4枚一组，800日元（含税），这期印有感谢留言。Watanabe商店（7net）12/1 12:00–12/15 23:59受理预约，2027年1月7日前后发货；Animate池袋本店等13家店12/20起店头发售，约两个月。",
-   "status": "预约中",
-   "origin": "WE Goods Info",
-   "dateKind": "month",
-   "images": [
-    {
-     "url": "https://7net.omni7.jp/on/demandware.static/-/Sites-goodsGame-m-catalog/ja_JP/033131/2190055319.jpg",
-     "caption": "7net 官方商品图",
-     "source": "https://7net.omni7.jp/detail/2190055319.html",
-     "asset": "x8db4843f4c3acdf5"
-    }
-   ],
-   "videos": [],
-   "kind": "bromide"
-  },
-  {
    "id": "bro_202611",
    "date": "2026-11-01",
    "category": "周边",
@@ -24645,6 +24644,31 @@ window.ARCHIVE = {
    "playlistLinks": []
   },
   {
+   "id": "bro_202612",
+   "date": "2026-12-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2026年12月〉（最终回）",
+   "japanese": "WEオフィシャルブロマイド ～2026年12月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://x.com/we_goods_info/status/2127602348604469586",
+   "note": "WE官方生写真每月发售到12月这一期为止。L判4枚一组，800日元（含税），这期印有感谢留言。Watanabe商店（7net）12/1 12:00–12/15 23:59受理预约，2027年1月7日前后发货；Animate池袋本店等13家店12/20起店头发售，约两个月。",
+   "status": "预约中",
+   "origin": "WE Goods Info",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://7net.omni7.jp/on/demandware.static/-/Sites-goodsGame-m-catalog/ja_JP/033131/2190055319.jpg",
+     "caption": "7net 官方商品图",
+     "source": "https://7net.omni7.jp/detail/2190055319.html",
+     "asset": "x8db4843f4c3acdf5"
+    }
+   ],
+   "videos": [],
+   "kind": "bromide"
+  },
+  {
    "id": "u_kiseki_tk1",
    "date": "2026-12-01",
    "end": "2027-01-31",
@@ -24909,6 +24933,40 @@ window.ARCHIVE = {
     }
    ],
    "videos": [],
+   "pending": false,
+   "kind": "活动／作品",
+   "playlistLinks": []
+  },
+  {
+   "id": "event_actorsleague27",
+   "date": "2027-02-15",
+   "end": "",
+   "category": "活动",
+   "title": "《あくたーず☆りーぐ 歌合戦 2027 with なんでもエンタメ研究所》｜白组出演",
+   "japanese": "あくたーず☆りーぐ 歌合戦 2027 with なんでもエンタメ研究所 ～生バンドで俳優がのど自慢しちゃうぞSP～",
+   "role": "白组",
+   "crew": "",
+   "key": "",
+   "url": "https://hiragana-actors-league.com/",
+   "note": "2025年底配信节目《お楽しみ会 歌合戦スペシャル》办成线下活动：演员分红白两组，配现场乐队唱歌、聊天，还有新企划，现场观众当评委投票。东京国际论坛 Hall A，2027年2月15日（周一）17:00开场／18:00开演。制作人唐桥充，红组队长髙木俊、白组队长寺山武志，总主持荒牧庆彦；东启介在白组，同组还有今井俊斗、木津つばさ、高野洸、福井巴也等。门票全席指定11,800日元，配信（シアコンTOWN）3,900日元，现场＋配信套票15,300日元。先行：SUPPORTERS CLUB 12/1–12/13，各演员FC先行 12/14–12/20（详情看各自FC，会员内容），官网先行 12/21–1/5，一般发售 1/23 10:00（Ticket Pia）。见逃配信到3/1。",
+   "status": "",
+   "origin": "官网 2026.12.01 公布出演者",
+   "dateKind": "出演日",
+   "images": [
+    {
+     "url": "https://hiragana-actors-league.com/img_top/alh2027a.jpg",
+     "caption": "官方主视觉",
+     "source": "https://hiragana-actors-league.com/",
+     "asset": "xd281877d19870e42",
+     "resolution": ""
+    }
+   ],
+   "videos": [
+    {
+     "title": "出演者与票务发表直播（12/1）｜『あくたーず☆りーぐ歌合戦2027』🎤12月1日(火)21:00〜ライブ配信",
+     "url": "https://www.youtube.com/watch?v=p2GDze9dVn4"
+    }
+   ],
    "pending": false,
    "kind": "活动／作品",
    "playlistLinks": []
@@ -43540,7 +43598,12 @@ window.ARCHIVE = {
   "xmore739672": "assets/img/ext/more73967-2.jpg",
   "x8db4843f4c3acdf5": "assets/img/ext/8db4843f4c3acdf5.jpg",
   "xd281877d19870e42": "assets/img/ext/d281877d19870e42.jpg",
-  "x37bdef6269e16071": "assets/img/ext/37bdef6269e16071.jpg"
+  "x37bdef6269e16071": "assets/img/ext/37bdef6269e16071.jpg",
+  "x8f1bb8f826bf9137": "assets/img/ext/8f1bb8f826bf9137.jpg",
+  "x136c95d5387bb733": "assets/img/ext/136c95d5387bb733.jpg",
+  "x601bf78294fae290": "assets/img/ext/601bf78294fae290.jpg",
+  "x8ea047fc825b264c": "assets/img/ext/8ea047fc825b264c.jpg",
+  "xcc1225de32930950": "assets/img/ext/cc1225de32930950.jpg"
  },
  "biliLeads": [
   {
