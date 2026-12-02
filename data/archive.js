@@ -4798,11 +4798,25 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://www.4gamers.com.tw/news/detail/33308/toukenranbu-stage-yoshihiko-aramaki-and-keisuke-higashi-taiwan-fans-event",
-   "note": "2017年10月1日在台湾举办的舞台《刀剑乱舞》义传 晓之独眼龙中文字幕放映会，东启介（烛台切光忠）和荒牧庆彦（山姥切国广）作为嘉宾出席，这是两人第一次来台湾，见面会门票几乎秒空。主办：永恒信念、ACCESS BRIGHT；协办：蝴蝶数位娱乐。\n\n流程：开场两人向观众问好 → 放映中文字幕版 → 约30分钟问答。\n·被问到《虚传 燃烧的本能寺》“军议”场景里吃很多零食、舞台上的茶壶里是不是真的有茶，他开玩笑答“没有”。\n·他不参加下一部作品，鼓励大家继续支持其他刀剑男士。\n·当天穿着刀舞服装师特意为他印的“ずんだ餅”（毛豆麻糬）特制T恤。\n\n因很多人没能参加，10月14日台北、10月15日高雄加开放映（沿用10月1日的字幕）。来源：4Gamers 2017年10月6日报道（撰文：汤包）。",
+   "note": "2017年10月1日在台北诚品表演厅举办的舞台《刀剑乱舞》义传 晓之独眼龙中文字幕放映会，东启介（烛台切光忠）和荒牧庆彦（山姥切国广）作为嘉宾出席，这是两人第一次来台湾，见面会门票几乎秒空。两人以本人身份登台，不是以角色身份。主办：永恒信念、ACCESS BRIGHT；协办：蝴蝶数位娱乐。\n\n流程：开场两人向观众问好 → 放映中文字幕版 → 约30分钟问答。\n·被问到《虚传 燃烧的本能寺》“军议”场景里吃很多零食、舞台上的茶壶里是不是真的有茶，他开玩笑答“没有”。\n·他不参加下一部作品，鼓励大家继续支持其他刀剑男士。\n·当天穿着刀舞服装师特意为他印的“ずんだ餅”（毛豆麻糬）特制T恤。\n\n因很多人没能参加，10月14日台北、10月15日高雄加开放映（沿用10月1日的字幕）。舞台《刀剑乱舞》官方博客事先公布了这场活动，官方X在活动结束当晚发文感谢台湾观众的热烈欢迎（https://x.com/stage_touken/status/914487706922622976）。来源：4Gamers 2017年10月6日报道（撰文：汤包）。",
    "status": "",
    "origin": "2026.12.02补充",
    "dateKind": "活动日",
    "images": [
+    {
+     "url": "https://pbs.twimg.com/media/DLDptowUEAsw0Zq?format=jpg&name=orig",
+     "caption": "舞台《刀剑乱舞》官方X：东启介（左）与荒牧庆彦",
+     "source": "https://x.com/stage_touken/status/914487706922622976",
+     "asset": "x272392b1f22a0e62",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/DLDptorVoAIHVv-?format=jpg&name=orig",
+     "caption": "舞台《刀剑乱舞》官方X：与台湾观众合影",
+     "source": "https://x.com/stage_touken/status/914487706922622976",
+     "asset": "xe411d79b32c76067",
+     "resolution": ""
+    },
     {
      "url": "https://img.4gamers.com.tw/ckfinder/images/TangBao/171001-touken-x1.jpg",
      "caption": "问答中的东启介（穿着“ずんだ餅”特制T恤）",
@@ -43603,7 +43617,9 @@ window.ARCHIVE = {
   "x136c95d5387bb733": "assets/img/ext/136c95d5387bb733.jpg",
   "x601bf78294fae290": "assets/img/ext/601bf78294fae290.jpg",
   "x8ea047fc825b264c": "assets/img/ext/8ea047fc825b264c.jpg",
-  "xcc1225de32930950": "assets/img/ext/cc1225de32930950.jpg"
+  "xcc1225de32930950": "assets/img/ext/cc1225de32930950.jpg",
+  "x272392b1f22a0e62": "assets/img/ext/272392b1f22a0e62.jpg",
+  "xe411d79b32c76067": "assets/img/ext/e411d79b32c76067.jpg"
  },
  "biliLeads": [
   {
