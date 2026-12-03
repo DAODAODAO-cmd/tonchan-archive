@@ -24564,7 +24564,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://2-5chaya.jp/news/%E5%8D%81%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E4%BD%9C%E5%93%81-%E8%88%9E%E5%8F%B0%E3%80%8E%E5%88%80%E5%89%A3%E4%B9%B1%E8%88%9E%E3%80%8F%E9%99%BD%E4%BC%9D-%E6%9C%88%E3%81%A8%E5%A4%AA%E9%99%BD%E3%81%A8/",
-   "note": "刀剑乱舞2.5茶屋与《陽伝》联动：13振印象饮品与餐点、随机杯垫（13种）、外带随机视觉透明卡（13种，背景透明，可以带出门和风景一起拍），店内展示出阵刀剑男士大型挂布。期间2026年11月25日～2027年1月11日。燭台切光忠在对象男士之列。",
+   "note": "刀剑乱舞2.5茶屋与《陽伝》联动：13振印象饮品与餐点、随机杯垫（13种）、外带随机视觉透明卡（13种，背景透明，可以带出门和风景一起拍），店内展示出阵刀剑男士大型挂布。期间2026年11月25日～2027年1月11日。燭台切光忠在对象男士之列。12月3日官方X的开店帖配的是烛台切的台词「かっこよく決めたいよね」，当天门口暖帘的剪影就是他。",
    "status": "用户整理行程；以官方公告为准",
    "origin": "2026.11.17 用户补充",
    "dateKind": "日程",
@@ -24614,7 +24614,12 @@ window.ARCHIVE = {
      "asset": "x42bf9252bb0eaf65"
     }
    ],
-   "videos": [],
+   "videos": [
+    {
+     "title": "2.5茶屋官方X：12/3 开店视频，门口暖帘剪影是烛台切光忠（「かっこよく決めたいよね」）",
+     "url": "https://x.com/touken_2_5chaya/status/2128308244112355527"
+    }
+   ],
    "pending": false,
    "kind": "活动／作品",
    "playlistLinks": []
@@ -24723,11 +24728,18 @@ window.ARCHIVE = {
    "japanese": "TVstation 2026年26号（東 啓介 インタビュー）",
    "role": "",
    "url": "https://tvstation.jp/y2626-1/",
-   "note": "12月2日（周三）发售，关东版540日元。「ENTAME SP Feature」栏目刊登东启介的刀舞《陽伝》特辑。封面是 KEY TO LIT。",
+   "note": "12月2日（周三）发售，关东版540日元。「ENTAME SP Feature」栏目刊登东启介的刀舞《陽伝》特辑（采访）。刀舞官方X当天转发时附了他的单人照。封面是 KEY TO LIT。",
    "status": "已发售",
    "origin": "TV station 官网次号预告",
    "dateKind": "发售日",
    "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HXdcq9YaYAAvaqT?format=jpg&name=orig",
+     "caption": "刀舞官方X为本期采访配的东启介单人照",
+     "source": "https://x.com/stage_touken/status/2127960970941038714",
+     "asset": "xd3a941ff76025cd2",
+     "resolution": "510 × 680"
+    },
     {
      "url": "https://img.fujisan.co.jp/images/products/backnumbers/2855408_o.jpg",
      "caption": "封面",
@@ -24739,7 +24751,8 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/d3a941ff76025cd2.jpg"
   },
   {
    "id": "mag_stage34",
@@ -43615,7 +43628,8 @@ window.ARCHIVE = {
   "x8ea047fc825b264c": "assets/img/ext/8ea047fc825b264c.jpg",
   "xcc1225de32930950": "assets/img/ext/cc1225de32930950.jpg",
   "x272392b1f22a0e62": "assets/img/ext/272392b1f22a0e62.jpg",
-  "xe411d79b32c76067": "assets/img/ext/e411d79b32c76067.jpg"
+  "xe411d79b32c76067": "assets/img/ext/e411d79b32c76067.jpg",
+  "xd3a941ff76025cd2": "assets/img/ext/d3a941ff76025cd2.jpg"
  },
  "biliLeads": [
   {
