@@ -23974,10 +23974,6 @@ window.ARCHIVE = {
      "url": "https://www.bilibili.com/video/BV1wF1NzmEaY/"
     },
     {
-     "title": "第11话《老奶奶与リド②》B站中字（FSD字幕组）｜【FSD】十二支十色[11][老奶奶和狸断②]",
-     "url": "https://www.bilibili.com/video/BV1JhyVzvEWS/"
-    },
-    {
      "title": "【予告】十二支十色 八話 十二支ファッションチェック②",
      "url": "https://www.youtube.com/watch?v=HDNb4ix5TQM"
     },
@@ -24039,15 +24035,15 @@ window.ARCHIVE = {
     },
     {
      "title": "第7话《完美男友检定～岭高华武利篇～》B站中字｜【中日字幕07-EX】麦斯十二支十色 第7集 完美男神测验 岭高华武利篇",
-     "url": "https://www.bilibili.com/video/BV1cw1NzjEqg/"
+     "url": "https://www.bilibili.com/video/BV1Da1az6ESt/"
     },
     {
-     "title": "十二支小剧场5–8（个人汉化，B站）",
-     "url": "https://www.bilibili.com/video/BV1TAs46pE1A/"
+     "title": "十二支小剧场5–8（个人汉化，B站）｜[个人汉化]假面骑士麦斯 十二支小剧场5~8",
+     "url": "https://www.bilibili.com/video/BV1RT1vzWEir/"
     },
     {
-     "title": "十二支小剧场11 黑猫大战红猫（个人汉化，B站）",
-     "url": "https://www.bilibili.com/video/BV1hsyGzSE2B/"
+     "title": "十二支小剧场11 猫王对上老奶奶（个人汉化，B站）｜[个人汉化]假面骑士麦斯 十二支小剧场11 猫王不敌老奶奶",
+     "url": "https://www.bilibili.com/video/BV1ky1TzsEjS/"
     },
     {
      "title": "第2话《十二支时尚检查①》B站中字｜【中日字幕02-EX】麦斯衍生剧 十二支十色 第2集 十二支时尚检查1",
