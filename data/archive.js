@@ -24759,17 +24759,24 @@ window.ARCHIVE = {
    "date": "2026-12-03",
    "end": "",
    "category": "杂志",
-   "title": "《TV指南Stage Stars》vol.34｜写真集未使用照片",
+   "title": "《TV指南Stage Stars》vol.34｜写真集《ECHOES》采访＋未使用照片",
    "japanese": "TVガイドStage Stars vol.34",
    "role": "",
    "crew": "",
    "key": "",
    "url": "https://zasshi.tv/products/62998/",
-   "note": "Special Other Cuts栏目：东启介最新写真集未使用照片。",
+   "note": "12月3日发售。东启介这期有采访：主要聊第三本写真集《ECHOES》的拍摄幕后，也谈到正在播的《假面骑士麦斯》和刀舞《陽伝》，还有一些私下近况；另有「Special Other Cuts」栏目刊登写真集未使用照片。TV指南PERSON官方X发售当天放了一张内页局部。",
    "status": "发行方发售日与官方指定书店目录确认",
    "origin": "原始发布页",
    "dateKind": "发售日",
    "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYmlzaLa0AEGhNA?format=jpg&name=orig",
+     "caption": "TV指南PERSON官方X发售日放出的东启介内页局部",
+     "source": "https://x.com/TVguidePERSON/status/2128414728922026262",
+     "asset": "xabc5878c84aee319",
+     "resolution": "4032 × 3024"
+    },
     {
      "url": "https://zasshi.tv/wp/wp-content/uploads/2026/11/stagestars_vol34_cover_00_1.jpg",
      "caption": "封面",
@@ -24781,7 +24788,8 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/abc5878c84aee319.jpg"
   },
   {
    "id": "e105",
@@ -43629,7 +43637,8 @@ window.ARCHIVE = {
   "xcc1225de32930950": "assets/img/ext/cc1225de32930950.jpg",
   "x272392b1f22a0e62": "assets/img/ext/272392b1f22a0e62.jpg",
   "xe411d79b32c76067": "assets/img/ext/e411d79b32c76067.jpg",
-  "xd3a941ff76025cd2": "assets/img/ext/d3a941ff76025cd2.jpg"
+  "xd3a941ff76025cd2": "assets/img/ext/d3a941ff76025cd2.jpg",
+  "xabc5878c84aee319": "assets/img/ext/abc5878c84aee319.jpg"
  },
  "biliLeads": [
   {
