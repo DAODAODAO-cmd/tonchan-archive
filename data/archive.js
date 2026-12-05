@@ -24323,8 +24323,8 @@ window.ARCHIVE = {
    "role": "",
    "crew": "",
    "key": "",
-   "url": "https://stage-toukenranbu.jp/",
-   "note": "",
+   "url": "https://stage-toukenranbu.jp/anniversary10th/news10th/4363/",
+   "note": "联动店期间卖过的部分商品（联动限定生写真、十周年纪念周边、《陽伝》刀帐生写真等），2026年12月21日12:00起在Animate通贩事后贩售。",
    "status": "用户整理行程；以官方公告为准",
    "origin": "2026.11.17 用户补充",
    "dateKind": "日程",
@@ -24564,7 +24564,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://2-5chaya.jp/news/%E5%8D%81%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E4%BD%9C%E5%93%81-%E8%88%9E%E5%8F%B0%E3%80%8E%E5%88%80%E5%89%A3%E4%B9%B1%E8%88%9E%E3%80%8F%E9%99%BD%E4%BC%9D-%E6%9C%88%E3%81%A8%E5%A4%AA%E9%99%BD%E3%81%A8/",
-   "note": "刀剑乱舞2.5茶屋与《陽伝》联动：13振印象饮品与餐点、随机杯垫（13种）、外带随机视觉透明卡（13种，背景透明，可以带出门和风景一起拍），店内展示出阵刀剑男士大型挂布。期间2026年11月25日～2027年1月11日。燭台切光忠在对象男士之列。12月3日官方X的开店帖配的是烛台切的台词「かっこよく決めたいよね」，当天门口暖帘的剪影就是他。",
+   "note": "刀剑乱舞2.5茶屋与《陽伝》联动：13振印象饮品与餐点、随机杯垫（13种）、外带随机视觉透明卡（13种，背景透明，可以带出门和风景一起拍），店内展示出阵刀剑男士大型挂布。期间2026年11月25日～2027年1月11日。燭台切光忠在对象男士之列。12月3日官方X的开店帖配的是烛台切的台词「かっこよく決めたいよね」，当天门口暖帘的剪影就是他。12月4日官方又公布原创扭蛋「亚克力拼图钥匙扣」（《陽伝》13种，含烛台切，500日元），12月11日起在店内扭蛋机卖。",
    "status": "用户整理行程；以官方公告为准",
    "origin": "2026.11.17 用户补充",
    "dateKind": "日程",
@@ -24612,6 +24612,12 @@ window.ARCHIVE = {
      "caption": "外带特典：视觉透明卡",
      "source": "https://x.com/touken_2_5chaya/status/2123702913193423241",
      "asset": "x42bf9252bb0eaf65"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HYgV2vbboAEKL_Y?format=jpg&name=orig",
+     "caption": "原创扭蛋：亚克力拼图钥匙扣（全13种）",
+     "source": "https://x.com/touken_2_5chaya/status/2128776331210973441",
+     "asset": "x088d1677b1bf9481"
     }
    ],
    "videos": [
@@ -43638,7 +43644,8 @@ window.ARCHIVE = {
   "x272392b1f22a0e62": "assets/img/ext/272392b1f22a0e62.jpg",
   "xe411d79b32c76067": "assets/img/ext/e411d79b32c76067.jpg",
   "xd3a941ff76025cd2": "assets/img/ext/d3a941ff76025cd2.jpg",
-  "xabc5878c84aee319": "assets/img/ext/abc5878c84aee319.jpg"
+  "xabc5878c84aee319": "assets/img/ext/abc5878c84aee319.jpg",
+  "x088d1677b1bf9481": "assets/img/ext/088d1677b1bf9481.jpg"
  },
  "biliLeads": [
   {
