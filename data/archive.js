@@ -23910,6 +23910,22 @@ window.ARCHIVE = {
     {
      "title": "十二支十色 第12话预告（本话没有华武利）｜【予告】仮面ライダーマイス　十二支十色　十二話　しりとり",
      "url": "https://www.youtube.com/watch?v=ulMG_o70PfU"
+    },
+    {
+     "title": "十二支同盟采访，其中一段聊“华武利（东启介）超有魅力的瞬间”（シネマトゥデイ，东启介本人未出镜）｜「仮面ライダーマイス」十二支同盟が集結！メロすぎる華武利様に大盛り上がり！？",
+     "url": "https://www.youtube.com/watch?v=wjKUmwg5Kic"
+    },
+    {
+     "title": "十二支同盟座谈会（oricon，东启介本人未出镜）｜「仮面ライダーマイス」十二支同盟を徹底解剖！スペシャル座談会　キャストが素顔全開でわちゃわちゃ爆笑トーク！",
+     "url": "https://www.youtube.com/watch?v=ZIDtxK5c_3w"
+    },
+    {
+     "title": "第13集《斬って回せ！両刃の剣！》完整版（B站中字）｜【中日字幕13/完整】麦斯强化武器首战！羊犬双打&鸡小弟变身！麦斯第13集《劈斩回转吧！双刃之剑！》",
+     "url": "https://www.bilibili.com/video/BV1XyCNzfEVU/"
+    },
+    {
+     "title": "宣传影像合集，含红猫（华武利）介绍十二支骑士的PV（B站中字）｜【中日字幕】麦斯兔升华先行公开！十二支用了稀人的冷冻睡眠！前代麦斯新台词！红猫大人的十二支骑士介绍PV",
+     "url": "https://www.bilibili.com/video/BV1PECNzmEUm/"
     }
    ],
    "pending": false,
