@@ -17,7 +17,7 @@
   const dialog=document.createElement('dialog');dialog.className='archive-menu';dialog.setAttribute('aria-labelledby','archive-menu-title');
   const menuGroups=[
     ['日程与消息',[
-      ['完整日程','公演、活动与发行安排','list.html?g=schedule'],
+      ['完整日程','公演、活动和发售','list.html?g=schedule'],
       ['消息更新','新公布的消息和本人SNS','index.html?view=now&tab=news'],
       ['演艺年表','从出道到现在按时间查','list.html?g=all']
     ]],
@@ -40,7 +40,7 @@
     ]],
     ['认识东酱',[
       ['个人资料','基本信息与经历',paths.about],
-      ['东酱说','收录的话与访谈片段',paths.about+'#says'],
+      ['东酱说','他说过的有意思的话',paths.about+'#says'],
       ['官方渠道','本人账号与FC入口',paths.about+'#links']
     ]]
   ];
@@ -55,7 +55,7 @@
     const view=root.dataset.view;
     if(view!=='home'&&view!=='all'){
       const heading=document.createElement('div');heading.className='wrap view-heading';
-      heading.innerHTML=`<h1>${esc(view==='works'?'作品':labels[view]||'档案')}</h1><p>${esc({works:'按作品查资料，饰演的角色和剧照都在作品卡里。',goods:'按作品找周边，过往记录也收录在这里。',now:'查近期安排，或切换查看新公布的消息。',videos:'按类型与平台浏览视频资料。',about:'基本资料、经历与官方渠道。'}[view])}</p>`;
+      heading.innerHTML=`<h1>${esc(view==='works'?'作品':labels[view]||'档案')}</h1><p>${esc({works:'按作品找，角色和剧照都在作品卡里。',goods:'按作品找周边，以前的也都在。',now:'看最近的安排，也可以切到新消息。',videos:'按类型和平台找视频。',about:'基本资料、经历和官方账号。'}[view])}</p>`;
       if(view==='now')heading.innerHTML+='<nav class="near-tabs" aria-label="近况浏览方式">'+[['schedule','近况与日程'],['news','消息更新']].map(([k,t])=>`<a href="index.html?view=now&tab=${k}"${(params.get('tab')==='news'?'news':'schedule')===k?' aria-current="page"':''}>${t}</a>`).join('')+'</nav>';
       document.querySelector('main').prepend(heading);
     }

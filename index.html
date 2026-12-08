@@ -383,12 +383,12 @@ footer p{margin:4px 0}
 
 
 <section class="sec" id="explore"><div class="wrap">
-<div class="sec-head"><h2><em>EXPLORE</em>探索档案</h2></div>
+<div class="sec-head"><h2><em>EXPLORE</em>翻翻档案</h2></div>
 <div class="explore-grid">
-<a href="index.html?view=now"><b>近况与日程</b><span>当前重点 · 最新消息</span></a>
-<a href="index.html?view=works"><b>作品</b><span>演出资料 · 饰演角色</span></a>
-<a href="index.html?view=goods"><b>图片与周边</b><span>商品套图 · 过往收藏</span></a>
-<a href="index.html?view=videos"><b>视频资料</b><span>演出 · 访谈 · 节目</span></a>
+<a href="index.html?view=now"><b>近况与日程</b><span>最近在忙什么</span></a>
+<a href="index.html?view=works"><b>作品</b><span>演过的角色</span></a>
+<a href="index.html?view=goods"><b>图片与周边</b><span>新出的和以前的都在这</span></a>
+<a href="index.html?view=videos"><b>视频</b><span>演出 · 访谈 · 节目</span></a>
 </div></div></section>
 
 <section class="sec" id="news"><div class="wrap">
@@ -446,7 +446,7 @@ footer p{margin:4px 0}
 </div>
   <div class="ab" id="links" hidden>
   <div class="ch" id="selfLinks"></div>
-  <p class="notice">日常更新去看他本人的 X 和 Instagram。FC 是会员内容，请自行订阅。</p>
+  <p class="notice">日常去看他自己的 X 和 Instagram；FC 是会员内容，想看的话可以入会。</p>
 </div>
 </div></section>
 </main>
@@ -455,8 +455,8 @@ footer p{margin:4px 0}
   <p>东启介资讯站 · 非官方</p>
 </div></footer>
 
-<script src="data/archive.js?v=1208a"></script>
-<script src="data/hub.js?v=1208b"></script>
+<script src="data/archive.js?v=1208c"></script>
+<script src="data/hub.js?v=1208c"></script>
 <script src="assets/media-index.js?v=1120r13"></script><script src="assets/media.js?v=1208b"></script><script src="assets/audio.js?v=1122ze"></script><script src="assets/editorial-images.js?v=1120u"></script><script src="assets/goods-sales.js?v=1120s"></script>
 <script>
 'use strict';
@@ -483,7 +483,7 @@ $('heroStats').innerHTML=[['出道',yearsActive+'年'],['舞台',A.events.filter
 
 
 /* now */
-$('nowGrid').innerHTML=H.now.map((n,ni)=>'<article class="card now"><div class="img'+(n.image2&&document.documentElement.dataset.view!=='home'?' duo':'')+'">'+(n.image2&&document.documentElement.dataset.view!=='home'?'<img src="'+esc(n.image2)+'" alt="" loading="lazy">':'')+(n.image?'<img src="'+esc(n.image)+'" alt="'+esc(n.title)+'" loading="lazy">':'')+'</div><div class="body"><span class="badge live">'+esc(n.kind)+'</span><h3>'+esc(n.title)+'</h3><p class="ja">'+esc(n.ja)+'</p><p class="role">饰 '+esc(n.role)+'</p><ul class="lines">'+n.lines.map(l=>'<li>'+esc(l)+'</li>').join('')+'</ul>'+(n.note?'<p class="note">'+esc(n.note)+'</p>':'')+'<div class="lk">'+n.links.map(([t,u])=>ext(u,t+' ↗')).join('')+'</div><a class="now-primary" href="detail.html?id='+['e78','e77'][ni]+'">查看完整资料</a></div></article>').join('');
+$('nowGrid').innerHTML=H.now.map((n,ni)=>'<article class="card now"><div class="img'+(n.image2&&document.documentElement.dataset.view!=='home'?' duo':'')+'">'+(n.image2&&document.documentElement.dataset.view!=='home'?'<img src="'+esc(n.image2)+'" alt="" loading="lazy">':'')+(n.image?'<img src="'+esc(n.image)+'" alt="'+esc(n.title)+'" loading="lazy">':'')+'</div><div class="body"><span class="badge live">'+esc(n.kind)+'</span><h3>'+esc(n.title)+'</h3><p class="ja">'+esc(n.ja)+'</p><p class="role">饰 '+esc(n.role)+'</p><ul class="lines">'+n.lines.map(l=>'<li>'+esc(l)+'</li>').join('')+'</ul>'+(n.note?'<p class="note">'+esc(n.note)+'</p>':'')+'<div class="lk">'+n.links.map(([t,u])=>ext(u,t+' ↗')).join('')+'</div><a class="now-primary" href="detail.html?id='+['e78','e77'][ni]+'">看完整介绍</a></div></article>').join('');
 $('recent').innerHTML=H.recent.map(r=>'<a class="card rc" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer"><div class="t">'+(r.image&&r.imageBg?'<div style="width:100%;height:100%;background:url(&quot;'+esc(r.image)+'&quot;) '+esc(r.imageBg)+' no-repeat"></div>':r.image?'<img src="'+esc(r.image)+'" alt="" loading="lazy">':'東')+'</div><div><span>刚结束 · '+esc(r.date)+'</span><b>'+esc(r.title)+'</b><span>饰 '+esc(r.role)+'</span></div></a>').join('');
 
 /* upcoming：从编年档案自动读取未来/进行中的条目 */
@@ -492,7 +492,7 @@ const NOWK=['陽伝'];const upKey=t=>{const b=(t.match(/^《(.+?)》/)||[])[1];r
 const up0=A.events.filter(e=>e.date>today).filter(e=>!/联动|轨迹展|感謝の宴|放送|配信/.test(e.title)).filter(e=>!NOWK.some(k=>e.title.includes(k))).sort((a,b)=>a.date.localeCompare(b.date));
 const upSeen={};const up=[];up0.forEach(e=>{const k=upKey(e.title);if(upSeen[k]){upSeen[k]._more=(upSeen[k]._more||0)+1;upSeen[k]._last=e.date;return}upSeen[k]=e;up.push(e)});up.splice(document.documentElement.dataset.view==='home'&&MOB?3:5);
 const UPK=up.map(e=>upKey(e.title));
-$('cal').innerHTML=up.length?up.map(e=>{const live=e.date<=today;const [y,m,d]=e.date.split('-');return '<a class="card ev'+(live?' live':'')+'" href="detail.html?id='+encodeURIComponent(e.id)+'"><div class="dt"><div class="m">'+(live?'进行中':(+m)+'月')+'</div><div class="d">'+(live?'●':(+d))+'</div><div class="y">'+y+'</div></div><div><span class="c">'+esc(e.category)+(e.end?' · 至 '+fmt(e.end):'')+'</span><b>'+esc(e.title)+'</b><p>'+(e._more?'另有 '+e._more+' 场相关活动（至 '+fmt(e._last)+'）':esc(e.role&&e.role!=='本人'?'饰 '+e.role:e.japanese))+'</p></div></a>'}).join(''):'<div class="empty">暂无已公布的未来日程</div>';
+$('cal').innerHTML=up.length?up.map(e=>{const live=e.date<=today;const [y,m,d]=e.date.split('-');return '<a class="card ev'+(live?' live':'')+'" href="detail.html?id='+encodeURIComponent(e.id)+'"><div class="dt"><div class="m">'+(live?'进行中':(+m)+'月')+'</div><div class="d">'+(live?'●':(+d))+'</div><div class="y">'+y+'</div></div><div><span class="c">'+esc(e.category)+(e.end?' · 至 '+fmt(e.end):'')+'</span><b>'+esc(e.title)+'</b><p>'+(e._more?'另有 '+e._more+' 场相关活动（至 '+fmt(e._last)+'）':esc(e.role&&e.role!=='本人'?'饰 '+e.role:e.japanese))+'</p></div></a>'}).join(''):'<div class="empty">暂时还没有新公布的日程</div>';
 
 /* news */
 const SHOPRE=/amazon\.|rakuten|mercari|fujisan|hmv\.co|7net|suruga|yahoo|tower\.jp/;/* 动态 = 某天公布了什么（出演决定、解禁、开卖、活动公布等）；演出当天、杂志发售这类去即将到来和分类页 */const NEWS=H.news.slice();const NEWSH=NEWS;const tags=['全部',...[...new Set(NEWSH.map(n=>n.tag))].filter(t=>t!=='SNS'),...(NEWSH.some(n=>n.tag==='SNS')?['SNS']:[])];let curTag='全部';
@@ -539,7 +539,7 @@ function drawGoods(){
   const list=category.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
   $('goodsResults').textContent=list.length+' 条周边 · 按时间从新到旧';
   const cut=gt==='全部'&&!gexp&&list.length>8;
-  $('goodsGrid').innerHTML=(cut?list.slice(0,8):list).map(gcard).join('')+(cut?'<button class="gmore" data-gmore="1">展开全部 '+list.length+' 件</button>':'')||'<div class="empty">这个分类暂无记录。</div>';
+  $('goodsGrid').innerHTML=(cut?list.slice(0,8):list).map(gcard).join('')+(cut?'<button class="gmore" data-gmore="1">展开全部 '+list.length+' 件</button>':'')||'<div class="empty">这里暂时还是空的。</div>';
 }
 document.addEventListener('click',event=>{
   const category=event.target.closest('[data-gt]'),status=event.target.closest('[data-gstatus]');
@@ -598,6 +598,6 @@ const st=$('roleStrip');$('rPrev').onclick=()=>st.scrollBy({left:-st.clientWidth
 <script src="assets/visit.js?v=1203a" defer></script>
 <script src="assets/role-preview.js?v=1122b"></script>
 <script src="assets/browse-state.js?v=1120r13"></script>
-<script src="assets/navigation.js?v=1208a"></script>
+<script src="assets/navigation.js?v=1208c"></script>
 </body>
 </html>

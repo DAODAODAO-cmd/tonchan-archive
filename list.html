@@ -125,8 +125,8 @@ footer a{color:var(--sage)}
   <main id="out"></main>
 </div>
 <footer><div class="wrap">东启介资讯站 · 非官方</div></footer>
-<script src="data/archive.js?v=1208a"></script>
-<script src="data/hub.js?v=1208b"></script>
+<script src="data/archive.js?v=1208c"></script>
+<script src="data/hub.js?v=1208c"></script>
 <script src="assets/media-index.js?v=1120r13"></script><script src="assets/media.js?v=1208b"></script><script src="assets/audio.js?v=1122ze"></script><script src="assets/editorial-images.js?v=1120u"></script>
 <script>
 'use strict';
@@ -180,7 +180,7 @@ function draw(){if(window._lg!==g){window.sbf='全部';window._lg=g}document.bod
     const S=window.ARCHIVE_AUDIO,kind=window.sbf||'全部';
     $('chips').innerHTML=[['全部','全部'],...Object.entries(S.labels)].map(([k,t])=>'<button class="'+(kind===k?'on':'')+'" data-sbf="'+k+'">'+esc(t)+'</button>').join('');
     const list=S.entries.filter(e=>(kind==='全部'||e.formats.includes(kind))&&match(e.title+' '+e.sources.map(s=>[s.record.japanese,s.record.note,...(s.record.points||[])].join(' ')).join(' ')));
-    $('desc').textContent=list.length+' 组音像 · 不同版本和图片分别保留';
+    $('desc').textContent=list.length+' 组音像，每个版本分开放';
     html=grouped(list.map(e=>({...e,_d:e.date})),entry=>{const images=S.pictures(entry),im=images[0];return '<article class="card audio-card"><a class="img" href="'+esc(S.url(entry))+'">'+(im?'<img src="'+esc(S.imageUrl(im))+'" alt="'+esc(entry.title)+'" loading="lazy">':'<div class="ph"><b>'+esc(entry.title)+'</b></div>')+'</a><div class="b"><span class="audio-format">'+entry.formats.map(k=>esc(S.labels[k])).join(' · ')+'</span><div class="meta">'+fmt(entry.date)+' · '+images.length+' 张图片</div><h3><a href="'+esc(S.url(entry))+'">'+esc(entry.title)+'</a></h3><a class="goods-detail" href="'+esc(S.url(entry))+'">版本与图片</a></div></article>'},false,'grid');
   }
   else if(g==='schedule'){$('desc').textContent='正在进行和接下来的安排。';let L=A.events.filter(e=>e.date>=today||(e.end&&e.end>=today)).filter(e=>match(e.title+e.japanese));L.forEach(e=>e._d=e.date);L.sort((a,b)=>a.date.localeCompare(b.date));html=grouped(L,tlrow,true,'tl')}
@@ -198,6 +198,6 @@ if(location.hash){setTimeout(()=>{const el=document.getElementById(decodeURIComp
 <script>(function(){var g=new URLSearchParams(location.search).get('g')||'all';document.querySelectorAll('.tabbar a[data-g]').forEach(function(a){if(a.dataset.g===g&&!a.classList.contains('main'))a.classList.add('on')});document.querySelectorAll('.tabbar a[data-g]').forEach(function(a){a.addEventListener('click',function(e){if(window.go){e.preventDefault();history.replaceState(null,'',a.href);window.go(a.dataset.g)}})})})();</script>
 <script src="assets/visit.js?v=1203a" defer></script>
 <script src="assets/browse-state.js?v=1120r13"></script>
-<script src="assets/navigation.js?v=1208a"></script>
+<script src="assets/navigation.js?v=1208c"></script>
 <script>document.addEventListener('load',function(e){var i=e.target;if(!i||i.tagName!=='IMG'||!i.closest('.card .img')||i.closest('.quad'))return;var b=i.parentNode.getBoundingClientRect();if(!b.width||!b.height||!i.naturalWidth)return;var r=Math.log((i.naturalWidth/i.naturalHeight)/(b.width/b.height));if(Math.abs(r)>0.28){i.style.objectFit='contain';i.style.objectPosition='center';i.style.position='relative';i.style.zIndex='1';if(!i.parentNode.querySelector('.bgblur')){var d=document.createElement('div');d.className='bgblur';d.style.backgroundImage='url("'+i.currentSrc+'")';i.parentNode.insertBefore(d,i)}}},true)</script></body>
 </html>
