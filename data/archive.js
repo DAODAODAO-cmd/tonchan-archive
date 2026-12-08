@@ -40489,6 +40489,595 @@ window.ARCHIVE = {
     "2026"
    ],
    "dateLabel": "2026 公开"
+  },
+  {
+   "id": "DydTnl7KTvg",
+   "title": "这期聊的歌：'Empty Chairs At Empty Tables' Michael Ball | Les Misérables（The Shows Must Go On!）",
+   "channel": "The Shows Must Go On!",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=DydTnl7KTvg",
+   "source": "https://www.youtube.com/watch?v=DydTnl7KTvg",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#1",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/DydTnl7KTvg/hqdefault.jpg",
+   "contentDate": "2021-01-10",
+   "years": [
+    "2021"
+   ],
+   "dateLabel": "2021 公开"
+  },
+  {
+   "id": "kfnMvo87fQU",
+   "title": "这期聊的歌：\"Waving Through a Window\" from the DEAR EVAN HANSEN Original Broadway Cast Recording（Dear Evan Hansen）",
+   "channel": "Dear Evan Hansen",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=kfnMvo87fQU",
+   "source": "https://www.youtube.com/watch?v=kfnMvo87fQU",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#4",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/kfnMvo87fQU/hqdefault.jpg",
+   "contentDate": "2021-04-10",
+   "years": [
+    "2021"
+   ],
+   "dateLabel": "2021 公开"
+  },
+  {
+   "id": "CHDlDYHAynA",
+   "title": "这期聊的歌：[2017 뮤지컬 마타하리] '평범한 일상(Ordinary Lives)' MV_임슬옹（EMK MUSICAL）",
+   "channel": "EMK MUSICAL",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=CHDlDYHAynA",
+   "source": "https://www.youtube.com/watch?v=CHDlDYHAynA",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#5",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/CHDlDYHAynA/hqdefault.jpg",
+   "contentDate": "2021-05-10",
+   "years": [
+    "2021"
+   ],
+   "dateLabel": "2021 公开"
+  },
+  {
+   "id": "ify_2XIkBaI",
+   "title": "这期聊的歌：96,000 - In The Heights Motion Picture Soundtrack (Official Audio)（Atlantic Records）",
+   "channel": "Atlantic Records",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ify_2XIkBaI",
+   "source": "https://www.youtube.com/watch?v=ify_2XIkBaI",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#6",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/ify_2XIkBaI/hqdefault.jpg",
+   "contentDate": "2021-06-10",
+   "years": [
+    "2021"
+   ],
+   "dateLabel": "2021 公开"
+  },
+  {
+   "id": "vYtpKBNTCB8",
+   "title": "这期聊的歌：Frankie Valli - My Eyes Adored You (Official Audio)（RHINO）",
+   "channel": "RHINO",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=vYtpKBNTCB8",
+   "source": "https://www.youtube.com/watch?v=vYtpKBNTCB8",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#7",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/vYtpKBNTCB8/hqdefault.jpg",
+   "contentDate": "2021-07-10",
+   "years": [
+    "2021"
+   ],
+   "dateLabel": "2021 公开"
+  },
+  {
+   "id": "7T57kzGQGto",
+   "title": "这期聊的歌：'Circle of Life' in 360º | THE LION KING on Broadway（Disney On Broadway）",
+   "channel": "Disney On Broadway",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=7T57kzGQGto",
+   "source": "https://www.youtube.com/watch?v=7T57kzGQGto",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#8",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/7T57kzGQGto/hqdefault.jpg",
+   "contentDate": "2021-08-10",
+   "years": [
+    "2021"
+   ],
+   "dateLabel": "2021 公开"
+  },
+  {
+   "id": "jrrQ8TX57aY",
+   "title": "这期聊的歌：FROZEN Australia | Jemma Rix performs ‘Let It Go’（Disney On Broadway）",
+   "channel": "Disney On Broadway",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=jrrQ8TX57aY",
+   "source": "https://www.youtube.com/watch?v=jrrQ8TX57aY",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#9",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/jrrQ8TX57aY/hqdefault.jpg",
+   "contentDate": "2021-09-10",
+   "years": [
+    "2021"
+   ],
+   "dateLabel": "2021 公开"
+  },
+  {
+   "id": "RpPp0xu2O9o",
+   "title": "这期聊的歌：'And You Don't Even Know It' - Full Song From Everybody's Talking About Jamie（Amazon Prime Video UK & IE）",
+   "channel": "Amazon Prime Video UK & IE",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=RpPp0xu2O9o",
+   "source": "https://www.youtube.com/watch?v=RpPp0xu2O9o",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#10",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/RpPp0xu2O9o/hqdefault.jpg",
+   "contentDate": "2021-10-10",
+   "years": [
+    "2021"
+   ],
+   "dateLabel": "2021 公开"
+  },
+  {
+   "id": "Wk008ADh4iY",
+   "title": "这期聊的歌：The Greatest Showman Cast - The Other Side (Official Audio)（Atlantic Records）",
+   "channel": "Atlantic Records",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Wk008ADh4iY",
+   "source": "https://www.youtube.com/watch?v=Wk008ADh4iY",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#11",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/Wk008ADh4iY/hqdefault.jpg",
+   "contentDate": "2021-11-10",
+   "years": [
+    "2021"
+   ],
+   "dateLabel": "2021 公开"
+  },
+  {
+   "id": "nBfmAZaGyRM",
+   "title": "这期聊的歌：Disney's NEWSIES - Santa Fe: Alan Menken and Jeremy Jordan（Disney On Broadway）",
+   "channel": "Disney On Broadway",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=nBfmAZaGyRM",
+   "source": "https://www.youtube.com/watch?v=nBfmAZaGyRM",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#12",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/nBfmAZaGyRM/hqdefault.jpg",
+   "contentDate": "2021-12-10",
+   "years": [
+    "2021"
+   ],
+   "dateLabel": "2021 公开"
+  },
+  {
+   "id": "1LlWBhYiwvU",
+   "title": "这期聊的歌：『モーツァルト！』♪僕こそ音楽／井上 芳雄＆山崎 育三郎（TohoChannel）",
+   "channel": "TohoChannel",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=1LlWBhYiwvU",
+   "source": "https://www.youtube.com/watch?v=1LlWBhYiwvU",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#13",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/1LlWBhYiwvU/hqdefault.jpg",
+   "contentDate": "2022-01-10",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022 公开"
+  },
+  {
+   "id": "-rQMzwzjwd8",
+   "title": "这期聊的歌：『モーツァルト！』歌唱披露／古川雄大 ♪「僕こそ音楽」（TohoChannel）",
+   "channel": "TohoChannel",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=-rQMzwzjwd8",
+   "source": "https://www.youtube.com/watch?v=-rQMzwzjwd8",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#13",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/-rQMzwzjwd8/hqdefault.jpg",
+   "contentDate": "2022-01-10",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022 公开"
+  },
+  {
+   "id": "2P5ZX24O0U4",
+   "title": "这期聊的歌：Rachel Zegler, Ansel Elgort - Balcony Scene (Tonight)（DisneyMusicVEVO）",
+   "channel": "DisneyMusicVEVO",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=2P5ZX24O0U4",
+   "source": "https://www.youtube.com/watch?v=2P5ZX24O0U4",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#14",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/2P5ZX24O0U4/hqdefault.jpg",
+   "contentDate": "2022-02-10",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022 公开"
+  },
+  {
+   "id": "QgxPtRinb0o",
+   "title": "这期聊的歌：映画『ウエスト・サイド・ストーリー』本予告「Tonight（トゥナイト）」編（20世紀スタジオ 公式チャンネル）",
+   "channel": "20世紀スタジオ 公式チャンネル",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=QgxPtRinb0o",
+   "source": "https://www.youtube.com/watch?v=QgxPtRinb0o",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#14",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/QgxPtRinb0o/hqdefault.jpg",
+   "contentDate": "2022-02-10",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022 公开"
+  },
+  {
+   "id": "AaD4gIJeadc",
+   "title": "这期聊的歌：『デスノート THE MUSICAL』2020 「デスノート」MV（ホリプロステージ）",
+   "channel": "ホリプロステージ Horipro Stage",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=AaD4gIJeadc",
+   "source": "https://www.youtube.com/watch?v=AaD4gIJeadc",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#16",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/AaD4gIJeadc/hqdefault.jpg",
+   "contentDate": "2022-04-10",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022 公开"
+  },
+  {
+   "id": "g0TU5wWTrzA",
+   "title": "这期聊的歌：ミュージカル『メリー・ポピンズ』2022 製作発表 歌唱披露ダイジェスト（ホリプロステージ）",
+   "channel": "ホリプロステージ Horipro Stage",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=g0TU5wWTrzA",
+   "source": "https://www.youtube.com/watch?v=g0TU5wWTrzA",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#17",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/g0TU5wWTrzA/hqdefault.jpg",
+   "contentDate": "2022-05-10",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022 公开"
+  },
+  {
+   "id": "tGdyBLWO-Sw",
+   "title": "这期聊的歌：Seasons of Love 字幕あり　RENT来日公演2020（RENT来日公演）",
+   "channel": "ブロードウェイミュージカルRENT来日公演",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=tGdyBLWO-Sw",
+   "source": "https://www.youtube.com/watch?v=tGdyBLWO-Sw",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#18",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/tGdyBLWO-Sw/hqdefault.jpg",
+   "contentDate": "2022-06-10",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022 公开"
+  },
+  {
+   "id": "e9BLw4W5KU8",
+   "title": "这期聊的歌：Elvis Presley - Heartbreak Hotel (Official Audio)（ElvisPresleyVEVO）",
+   "channel": "ElvisPresleyVEVO",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=e9BLw4W5KU8",
+   "source": "https://www.youtube.com/watch?v=e9BLw4W5KU8",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#19",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/e9BLw4W5KU8/hqdefault.jpg",
+   "contentDate": "2022-07-10",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022 公开"
+  },
+  {
+   "id": "7pBIWfTaqa8",
+   "title": "这期聊的歌：映画『エルヴィス』日本版予告（ワーナー ブラザース 公式チャンネル）",
+   "channel": "ワーナー ブラザース 公式チャンネル",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=7pBIWfTaqa8",
+   "source": "https://www.youtube.com/watch?v=7pBIWfTaqa8",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#19",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/7pBIWfTaqa8/hqdefault.jpg",
+   "contentDate": "2022-07-10",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022 公开"
+  },
+  {
+   "id": "clXp-9YwTwM",
+   "title": "这期聊的歌：劇団四季：ノートルダムの鐘：ナンバー集（劇団四季）",
+   "channel": "shikichannel",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=clXp-9YwTwM",
+   "source": "https://www.youtube.com/watch?v=clXp-9YwTwM",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#20",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/clXp-9YwTwM/hqdefault.jpg",
+   "contentDate": "2022-08-10",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022 公开"
+  },
+  {
+   "id": "maSCHLdLL2A",
+   "title": "这期聊的歌：『Miss Saigon』♪世界が終わる夜のように／知念里奈＆上野哲也（TohoChannel）",
+   "channel": "TohoChannel",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=maSCHLdLL2A",
+   "source": "https://www.youtube.com/watch?v=maSCHLdLL2A",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#21",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/maSCHLdLL2A/hqdefault.jpg",
+   "contentDate": "2022-09-10",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022 公开"
+  },
+  {
+   "id": "5cs31efyESg",
+   "title": "这期聊的歌：修行（劇団四季）",
+   "channel": "Shiki Theatre Company - Topic",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=5cs31efyESg",
+   "source": "https://www.youtube.com/watch?v=5cs31efyESg",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#23",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/5cs31efyESg/hqdefault.jpg",
+   "contentDate": "2022-11-10",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022 公开"
+  },
+  {
+   "id": "ywFbpDjpZno",
+   "title": "这期聊的歌：The Rum Tum Tugger | Cats the Musical（Cats The Musical）",
+   "channel": "Cats The Musical",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ywFbpDjpZno",
+   "source": "https://www.youtube.com/watch?v=ywFbpDjpZno",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#24",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/ywFbpDjpZno/hqdefault.jpg",
+   "contentDate": "2022-12-10",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022 公开"
+  },
+  {
+   "id": "sZlVmhL2R0g",
+   "title": "这期聊的歌：The Beautiful Game（Andrew Lloyd Webber）",
+   "channel": "Andrew Lloyd Webber - Topic",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=sZlVmhL2R0g",
+   "source": "https://www.youtube.com/watch?v=sZlVmhL2R0g",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#26",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/sZlVmhL2R0g/hqdefault.jpg",
+   "contentDate": "2023-02-10",
+   "years": [
+    "2023"
+   ],
+   "dateLabel": "2023 公开"
+  },
+  {
+   "id": "9pJyzab9gPk",
+   "title": "这期聊的歌：ブロードウェイ・ミュージカル『ドリームガールズ』舞台映像ダイジェスト（梅田芸術劇場）",
+   "channel": "梅田芸術劇場チャンネル Umeda Arts Theater",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=9pJyzab9gPk",
+   "source": "https://www.youtube.com/watch?v=9pJyzab9gPk",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#27",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/9pJyzab9gPk/hqdefault.jpg",
+   "contentDate": "2023-03-10",
+   "years": [
+    "2023"
+   ],
+   "dateLabel": "2023 公开"
+  },
+  {
+   "id": "pOkdPKCkM6U",
+   "title": "这期聊的歌：ミュージカル『ジキル＆ハイド』ダイジェスト映像2023（ホリプロステージ）",
+   "channel": "ホリプロステージ Horipro Stage",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=pOkdPKCkM6U",
+   "source": "https://www.youtube.com/watch?v=pOkdPKCkM6U",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#28",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/pOkdPKCkM6U/hqdefault.jpg",
+   "contentDate": "2023-04-10",
+   "years": [
+    "2023"
+   ],
+   "dateLabel": "2023 公开"
+  },
+  {
+   "id": "Xjv8vNCfdUA",
+   "title": "这期聊的歌：tick, tick... BOOM! | \"Sunday\" Official Song Clip（Netflix）",
+   "channel": "Still Watching Netflix",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Xjv8vNCfdUA",
+   "source": "https://www.youtube.com/watch?v=Xjv8vNCfdUA",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#29",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/Xjv8vNCfdUA/hqdefault.jpg",
+   "contentDate": "2023-05-10",
+   "years": [
+    "2023"
+   ],
+   "dateLabel": "2023 公开"
+  },
+  {
+   "id": "doYnUJ1AC6w",
+   "title": "这期聊的歌：ミュージカル『スクールオブロック』（2023）舞台映像ダイジェスト（ホリプロステージ）",
+   "channel": "ホリプロステージ Horipro Stage",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=doYnUJ1AC6w",
+   "source": "https://www.youtube.com/watch?v=doYnUJ1AC6w",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#33",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/doYnUJ1AC6w/hqdefault.jpg",
+   "contentDate": "2023-09-10",
+   "years": [
+    "2023"
+   ],
+   "dateLabel": "2023 公开"
+  },
+  {
+   "id": "qq6X-SXIGWA",
+   "title": "这期聊的歌：뮤지컬 '윌리엄과 윌리엄의 윌리엄들' 프레스콜（연합뉴스 K-Culture NOW）",
+   "channel": "K-Culture NOW by 연합뉴스",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=qq6X-SXIGWA",
+   "source": "https://www.youtube.com/watch?v=qq6X-SXIGWA",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#35",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/qq6X-SXIGWA/hqdefault.jpg",
+   "contentDate": "2023-11-10",
+   "years": [
+    "2023"
+   ],
+   "dateLabel": "2023 公开"
+  },
+  {
+   "id": "AoON1CyhQAM",
+   "title": "这期聊的歌：\"Defying Gravity\" - Wicked 20th Anniversary Edition（WICKED The Musical）",
+   "channel": "WICKED The Musical",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=AoON1CyhQAM",
+   "source": "https://www.youtube.com/watch?v=AoON1CyhQAM",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#36",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/AoON1CyhQAM/hqdefault.jpg",
+   "contentDate": "2023-12-10",
+   "years": [
+    "2023"
+   ],
+   "dateLabel": "2023 公开"
+  },
+  {
+   "id": "HA-04wUnmeA",
+   "title": "这期聊的歌：劇団四季：ウィキッド：2023年東京公演プロモーションVTR（劇団四季）",
+   "channel": "shikichannel",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=HA-04wUnmeA",
+   "source": "https://www.youtube.com/watch?v=HA-04wUnmeA",
+   "playlists": [],
+   "rel": "聴活引用｜《东启介と聴活♪》#36",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/HA-04wUnmeA/hqdefault.jpg",
+   "contentDate": "2023-12-10",
+   "years": [
+    "2023"
+   ],
+   "dateLabel": "2023 公开"
   }
  ],
  "playlists": [
