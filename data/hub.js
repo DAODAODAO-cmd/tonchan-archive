@@ -6205,7 +6205,7 @@ window.HUB = {
    "date": "2026-12-11",
    "price": "500日元（含税）· 扭蛋随机",
    "publisher": "刀剣乱舞 2.5茶屋",
-   "image": "assets/img/ext/088d1677b1bf9481.jpg",
+   "image": "assets/img/ext/chaya-puzzle-card.jpg",
    "points": [
     "2.5茶屋原创扭蛋，用《陽伝》13振刀剑男士的照片做，烛台切光忠在其中",
     "亚克力材质，约48×48mm；随机一个，不能挑，每个附一条珠链",
@@ -6216,9 +6216,14 @@ window.HUB = {
    "work": "刀舞",
    "items": [
     {
-     "t": "全13种（含烛台切光忠）",
-     "img": "assets/img/ext/088d1677b1bf9481.jpg",
-     "href": "assets/img/ext/088d1677b1bf9481.jpg"
+     "t": "烛台切光忠",
+     "img": "assets/img/ext/chaya-puzzle-mitsutada.jpg",
+     "href": "assets/img/ext/chaya-puzzle-mitsutada.jpg"
+    },
+    {
+     "t": "全13种",
+     "img": "assets/img/ext/chaya-puzzle-card.jpg",
+     "href": "assets/img/ext/chaya-puzzle-card.jpg"
     }
    ]
   },

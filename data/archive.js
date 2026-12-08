@@ -24803,7 +24803,7 @@ window.ARCHIVE = {
      "url": "https://pbs.twimg.com/media/HYgV2vbboAEKL_Y?format=jpg&name=orig",
      "caption": "原创扭蛋：亚克力拼图钥匙扣（全13种）",
      "source": "https://x.com/touken_2_5chaya/status/2128776331210973441",
-     "asset": "x088d1677b1bf9481"
+     "asset": "xchayapuzzlecard"
     }
    ],
    "videos": [
@@ -43831,7 +43831,8 @@ window.ARCHIVE = {
   "xe411d79b32c76067": "assets/img/ext/e411d79b32c76067.jpg",
   "xd3a941ff76025cd2": "assets/img/ext/d3a941ff76025cd2.jpg",
   "xabc5878c84aee319": "assets/img/ext/abc5878c84aee319.jpg",
-  "x088d1677b1bf9481": "assets/img/ext/088d1677b1bf9481.jpg"
+  "x088d1677b1bf9481": "assets/img/ext/088d1677b1bf9481.jpg",
+  "xchayapuzzlecard": "assets/img/ext/chaya-puzzle-card.jpg"
  },
  "biliLeads": [
   {
