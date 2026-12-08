@@ -574,10 +574,10 @@ window.ARCHIVE = {
    "dateKind": "发售期（约）",
    "images": [
     {
-     "url": "https://tshop.r10s.jp/booksdream/cabinet/racoon_332/b00net6e54.jpg?_ex=500x500",
-     "caption": "商品图",
+     "url": "https://tshop.r10s.jp/book/cabinet/5705/2000002445705.jpg",
+     "caption": "封面",
      "source": "",
-     "asset": "x8dfcda575ef2c976",
+     "asset": "x0f066e35eb097a4a",
      "resolution": ""
     }
    ],
@@ -2040,10 +2040,10 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://tshop.r10s.jp/booksupply/cabinet/04216212/683/9784331803370.jpg?_ex=500x500",
-     "caption": "商品图",
+     "url": "https://tshop.r10s.jp/book/cabinet/3370/9784331803370.jpg",
+     "caption": "封面",
      "source": "",
-     "asset": "xa3f507cb37462e14",
+     "asset": "xc255f7e618490561",
      "resolution": ""
     }
    ],
@@ -2381,6 +2381,13 @@ window.ARCHIVE = {
    "dateKind": "day",
    "images": [
     {
+     "url": "https://tshop.r10s.jp/book/cabinet/1068/4910022631068.jpg",
+     "caption": "封面",
+     "source": "",
+     "asset": "x9f99288e47e3b37d",
+     "resolution": ""
+    },
+    {
      "url": "https://prtimes.jp/i/7006/2599/resize/d7006-2599-796770-0.jpg",
      "caption": "新闻稿照片",
      "source": "https://prtimes.jp/main/html/rd/p/000002599.000007006.html",
@@ -2477,10 +2484,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/1414322_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/1064/4910074151064.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/1281682085/b/1414322/",
-     "asset": "xc67eb2cbf436ff84"
+     "source": "",
+     "asset": "xca8779dcea40c380",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -2504,10 +2512,11 @@ window.ARCHIVE = {
    "dateKind": "day",
    "images": [
     {
-     "url": "https://prtimes.jp/i/7006/2689/resize/d7006-2689-646494-1.jpg",
-     "caption": "封面：宫崎秋人×东启介",
-     "source": "https://prtimes.jp/main/html/rd/p/000002689.000007006.html",
-     "asset": "xbfacbad7ff7ccbf2"
+     "url": "https://tshop.r10s.jp/book/cabinet/1975/9784047341975_1_2.jpg",
+     "caption": "封面",
+     "source": "",
+     "asset": "x3072d3375a85d93c",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -4057,10 +4066,10 @@ window.ARCHIVE = {
    "dateKind": "发售期（约）",
    "images": [
     {
-     "url": "https://cdn.suruga-ya.jp/database/pics_light/game/zsome15041.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/3639/9784331803639.jpg",
      "caption": "封面",
-     "source": "https://www.suruga-ya.jp/",
-     "asset": "x8d9f9f03643465c2",
+     "source": "",
+     "asset": "x92c0ee442f56627c",
      "resolution": ""
     }
    ],
@@ -4412,6 +4421,13 @@ window.ARCHIVE = {
    "dateKind": "day",
    "images": [
     {
+     "url": "https://tshop.r10s.jp/book/cabinet/7656/9784047347656.jpg",
+     "caption": "封面",
+     "source": "",
+     "asset": "x11929f2410812db0",
+     "resolution": ""
+    },
+    {
      "url": "https://prtimes.jp/i/7006/3498/resize/d7006-3498-963629-0.jpg",
      "caption": "新闻稿照片",
      "source": "https://prtimes.jp/main/html/rd/p/000003498.000007006.html",
@@ -4626,10 +4642,10 @@ window.ARCHIVE = {
    "dateKind": "发售期（约）",
    "images": [
     {
-     "url": "https://tshop.r10s.jp/neowing-r/cabinet/item_img_1144/neobk-2130555.jpg?_ex=500x500",
-     "caption": "商品图",
+     "url": "https://tshop.r10s.jp/book/cabinet/3691/9784331803691.jpg",
+     "caption": "封面",
      "source": "",
-     "asset": "x4b75f278563825de",
+     "asset": "xb1441c3c3cedbd67",
      "resolution": ""
     }
    ],
@@ -5172,10 +5188,10 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://tshop.r10s.jp/neowing-r/cabinet/item_img_1164/neobk-2160754.jpg?_ex=500x500",
-     "caption": "商品图",
+     "url": "https://tshop.r10s.jp/book/cabinet/3783/9784331803783.jpg",
+     "caption": "封面",
      "source": "",
-     "asset": "x3279460f0fad4bb5",
+     "asset": "xfca33ff8bf8ded3b",
      "resolution": ""
     }
    ],
@@ -5253,6 +5269,13 @@ window.ARCHIVE = {
    "origin": "PR TIMES",
    "dateKind": "day",
    "images": [
+    {
+     "url": "https://tshop.r10s.jp/book/cabinet/0186/4910158030186.gif",
+     "caption": "封面",
+     "source": "",
+     "asset": "x90f61916319e1e9b",
+     "resolution": ""
+    },
     {
      "url": "https://prtimes.jp/i/11710/688/resize/d11710-688-910038-0.jpg",
      "caption": "新闻稿照片",
@@ -5614,10 +5637,10 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://tshop.r10s.jp/neowing-r/cabinet/item_img_1184/neobk-2191855.jpg?_ex=500x500",
-     "caption": "商品图",
+     "url": "https://tshop.r10s.jp/book/cabinet/3844/9784331803844.jpg",
+     "caption": "封面",
      "source": "",
-     "asset": "x77d0f3cf31514634",
+     "asset": "xb382cb7fbac1c8af",
      "resolution": ""
     }
    ],
@@ -5789,10 +5812,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/1636610_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0483/4910020630483.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/265/b/1636610/",
-     "asset": "x8fce6e600c1e3fd2"
+     "source": "",
+     "asset": "xaa6e60094bbcdf79",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -6542,10 +6566,10 @@ window.ARCHIVE = {
    "dateKind": "发售期（约）",
    "images": [
     {
-     "url": "https://tshop.r10s.jp/kaitoriouji/cabinet/202303061540/4331803996.jpg?_ex=500x500",
-     "caption": "商品图",
+     "url": "https://tshop.r10s.jp/book/cabinet/3998/9784331803998.jpg",
+     "caption": "封面",
      "source": "",
-     "asset": "x9e7fb364282a78a7",
+     "asset": "x42efd841f79cf295",
      "resolution": ""
     }
    ],
@@ -7153,10 +7177,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/1740301_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/1287/4910163551287.gif",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/1281690560/b/list/?limit=30&year=2018",
-     "asset": "xd06ca5d501b3cac8"
+     "source": "",
+     "asset": "x83eadcb1ce0407aa",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -7649,10 +7674,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/1792540_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0490/4910020630490.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/265/b/1792540/",
-     "asset": "xa047096085cbbcbd"
+     "source": "",
+     "asset": "x5f2aca6dcdf824a4",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -8550,10 +8576,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/1910145_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0104/4910018570104.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/159/b/1910145/",
-     "asset": "x93218e62cd9262d4"
+     "source": "",
+     "asset": "x21346334d6abfe67",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -8577,10 +8604,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/1921638_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0205/4910180750205.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/2475/b/1921638/",
-     "asset": "xdc6e0efe86ac8eec"
+     "source": "",
+     "asset": "x6bd104f983918ad7",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -9573,10 +9601,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2020493_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/1002/4910018571002.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/159/b/2020493/",
-     "asset": "xfd5a11256011b357"
+     "source": "",
+     "asset": "x0ba6135801be89fc",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -9973,6 +10002,13 @@ window.ARCHIVE = {
    "origin": "2026.11.17补充",
    "dateKind": "发售期（约）",
    "images": [
+    {
+     "url": "https://tshop.r10s.jp/book/cabinet/8379/9784047358379.jpg",
+     "caption": "封面",
+     "source": "",
+     "asset": "xec999ebe88d66732",
+     "resolution": ""
+    },
     {
      "url": "https://nicovideo.cdn.nimg.jp/thumbnails/37740891/37740891.49896194",
      "caption": "官方拍摄花絮视频封面",
@@ -10418,10 +10454,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2064401_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0210/4910018570210.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/159/b/2064401/",
-     "asset": "x6673e729a18b593b"
+     "source": "",
+     "asset": "x7ea4105d8e4f1874",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -10445,10 +10482,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2064643_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0210/4910180390210.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/2475/b/2064643/",
-     "asset": "x58bd942a2ab6c2e1"
+     "source": "",
+     "asset": "xdedf0247773c8a2c",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -10752,10 +10790,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2075835_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0319/4910018570319.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/159/b/2075835/",
-     "asset": "x314ef63cd03f3d31"
+     "source": "",
+     "asset": "xe2c2c296dbaee9bd",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -10779,10 +10818,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2076043_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0319/4910180390319.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/2475/b/2076043/",
-     "asset": "xf8abbc5d475e8c6f"
+     "source": "",
+     "asset": "xa3397d7189779c3e",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -11141,10 +11181,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2085905_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0418/4910018570418.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/159/b/2085905/",
-     "asset": "x9d6fa534a38e1bc7"
+     "source": "",
+     "asset": "xd7b367ddb49e5f06",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -13365,10 +13406,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2223752_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0424/4910165170424_1_4.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/1776/b/2223752/",
-     "asset": "x0e769fd152c1a1bc"
+     "source": "",
+     "asset": "xa2291e9da43e5e51",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -16547,10 +16589,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2423250_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0937/4910018570937_1_2.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/159/b/2423250/",
-     "asset": "x004d27a82d03a30c"
+     "source": "",
+     "asset": "x393286d82d40d3aa",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -18353,10 +18396,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2466443_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0142/4910018570142_1_2.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/159/b/2466443/",
-     "asset": "x2085b24b1e0792c0"
+     "source": "",
+     "asset": "xd9e2e2d0e1a19b34",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -19421,10 +19465,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2496490_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0449/4910018570449_1_2.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/159/b/2496490/",
-     "asset": "x69ce30e0372bd76b"
+     "source": "",
+     "asset": "x7706a5f03ec6bcb5",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -20845,10 +20890,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2613062_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0258/4910080090258_1_2.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/1281683473/b/2613062/",
-     "asset": "x8dee3630b4500183"
+     "source": "",
+     "asset": "x11444d0be9e7d1bc",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -23299,11 +23345,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://cdn.pash-up.jp/thum/60000/60000139/60000139-p.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0962/4912074150962_1_2.jpg",
      "caption": "封面",
-     "source": "https://pash-up.jp/content/60000139",
-     "asset": "3fdf94b07bfdfa6c",
-     "resolution": "200 × 253"
+     "source": "",
+     "asset": "x36630f44c7fd72f1",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -45744,7 +45790,37 @@ window.ARCHIVE = {
   "x20dcac42b99f131b": "assets/img/ext/20dcac42b99f131b.jpg",
   "x68c08834ffbfa70a": "assets/img/ext/68c08834ffbfa70a.jpg",
   "x069a9d367cae996d": "assets/img/ext/069a9d367cae996d.jpg",
-  "x768fa370c33f187a": "assets/img/ext/768fa370c33f187a.jpg"
+  "x768fa370c33f187a": "assets/img/ext/768fa370c33f187a.jpg",
+  "x0f066e35eb097a4a": "assets/img/ext/0f066e35eb097a4a.jpg",
+  "xc255f7e618490561": "assets/img/ext/c255f7e618490561.jpg",
+  "x9f99288e47e3b37d": "assets/img/ext/9f99288e47e3b37d.jpg",
+  "xca8779dcea40c380": "assets/img/ext/ca8779dcea40c380.jpg",
+  "x3072d3375a85d93c": "assets/img/ext/3072d3375a85d93c.jpg",
+  "x92c0ee442f56627c": "assets/img/ext/92c0ee442f56627c.jpg",
+  "x11929f2410812db0": "assets/img/ext/11929f2410812db0.jpg",
+  "xb1441c3c3cedbd67": "assets/img/ext/b1441c3c3cedbd67.jpg",
+  "xfca33ff8bf8ded3b": "assets/img/ext/fca33ff8bf8ded3b.jpg",
+  "x90f61916319e1e9b": "assets/img/ext/90f61916319e1e9b.gif",
+  "xb382cb7fbac1c8af": "assets/img/ext/b382cb7fbac1c8af.jpg",
+  "xaa6e60094bbcdf79": "assets/img/ext/aa6e60094bbcdf79.jpg",
+  "x42efd841f79cf295": "assets/img/ext/42efd841f79cf295.jpg",
+  "x83eadcb1ce0407aa": "assets/img/ext/83eadcb1ce0407aa.gif",
+  "x5f2aca6dcdf824a4": "assets/img/ext/5f2aca6dcdf824a4.jpg",
+  "x21346334d6abfe67": "assets/img/ext/21346334d6abfe67.jpg",
+  "x6bd104f983918ad7": "assets/img/ext/6bd104f983918ad7.jpg",
+  "x0ba6135801be89fc": "assets/img/ext/0ba6135801be89fc.jpg",
+  "xec999ebe88d66732": "assets/img/ext/ec999ebe88d66732.jpg",
+  "x7ea4105d8e4f1874": "assets/img/ext/7ea4105d8e4f1874.jpg",
+  "xdedf0247773c8a2c": "assets/img/ext/dedf0247773c8a2c.jpg",
+  "xe2c2c296dbaee9bd": "assets/img/ext/e2c2c296dbaee9bd.jpg",
+  "xa3397d7189779c3e": "assets/img/ext/a3397d7189779c3e.jpg",
+  "xd7b367ddb49e5f06": "assets/img/ext/d7b367ddb49e5f06.jpg",
+  "xa2291e9da43e5e51": "assets/img/ext/a2291e9da43e5e51.jpg",
+  "x393286d82d40d3aa": "assets/img/ext/393286d82d40d3aa.jpg",
+  "xd9e2e2d0e1a19b34": "assets/img/ext/d9e2e2d0e1a19b34.jpg",
+  "x7706a5f03ec6bcb5": "assets/img/ext/7706a5f03ec6bcb5.jpg",
+  "x11444d0be9e7d1bc": "assets/img/ext/11444d0be9e7d1bc.jpg",
+  "x36630f44c7fd72f1": "assets/img/ext/36630f44c7fd72f1.jpg"
  },
  "biliLeads": [
   {
