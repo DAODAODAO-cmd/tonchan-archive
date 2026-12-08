@@ -25036,11 +25036,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://zasshi.tv/wp/wp-content/uploads/2026/11/stagestars_vol34_cover_00_1.jpg",
-     "caption": "封面",
-     "source": "https://zasshi.tv/products/62998/",
-     "asset": "9a6bda52c3306f52",
-     "resolution": "500 × 500"
+     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2918770_l.jpg",
+     "caption": "封面（加藤大悟、石川凌雅）",
+     "source": "https://www.fujisan.co.jp/product/1281703514/b/2918770/",
+     "asset": "xd27c1cbb4f2b06f1",
+     "resolution": ""
     },
     {
      "url": "https://pbs.twimg.com/media/HYmlzaLa0AEGhNA?format=jpg&name=orig",
@@ -25054,7 +25054,7 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "活动／作品",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/9a6bda52c3306f52.jpg"
+   "cardPhoto": "assets/img/ext/d27c1cbb4f2b06f1.jpg"
   },
   {
    "id": "e105",
@@ -45820,7 +45820,8 @@ window.ARCHIVE = {
   "xd9e2e2d0e1a19b34": "assets/img/ext/d9e2e2d0e1a19b34.jpg",
   "x7706a5f03ec6bcb5": "assets/img/ext/7706a5f03ec6bcb5.jpg",
   "x11444d0be9e7d1bc": "assets/img/ext/11444d0be9e7d1bc.jpg",
-  "x36630f44c7fd72f1": "assets/img/ext/36630f44c7fd72f1.jpg"
+  "x36630f44c7fd72f1": "assets/img/ext/36630f44c7fd72f1.jpg",
+  "xd27c1cbb4f2b06f1": "assets/img/ext/d27c1cbb4f2b06f1.jpg"
  },
  "biliLeads": [
   {
