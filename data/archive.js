@@ -24922,25 +24922,25 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://pbs.twimg.com/media/HXdcq9YaYAAvaqT?format=jpg&name=orig",
-     "caption": "刀舞官方X为本期采访配的东启介单人照",
-     "source": "https://x.com/stage_touken/status/2127960970941038714",
-     "asset": "xd3a941ff76025cd2",
-     "resolution": "510 × 680"
-    },
-    {
      "url": "https://img.fujisan.co.jp/images/products/backnumbers/2855408_o.jpg",
      "caption": "封面",
      "source": "",
      "asset": "x37bdef6269e16071",
      "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HXdcq9YaYAAvaqT?format=jpg&name=orig",
+     "caption": "刀舞官方X为本期采访配的东启介单人照",
+     "source": "https://x.com/stage_touken/status/2127960970941038714",
+     "asset": "xd3a941ff76025cd2",
+     "resolution": "510 × 680"
     }
    ],
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/ext/d3a941ff76025cd2.jpg"
+   "cardPhoto": "assets/img/ext/37bdef6269e16071.jpg"
   },
   {
    "id": "mag_stage34",
@@ -24959,25 +24959,25 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://pbs.twimg.com/media/HYmlzaLa0AEGhNA?format=jpg&name=orig",
-     "caption": "TV指南PERSON官方X发售日放出的东启介内页局部",
-     "source": "https://x.com/TVguidePERSON/status/2128414728922026262",
-     "asset": "xabc5878c84aee319",
-     "resolution": "4032 × 3024"
-    },
-    {
      "url": "https://zasshi.tv/wp/wp-content/uploads/2026/11/stagestars_vol34_cover_00_1.jpg",
      "caption": "封面",
      "source": "https://zasshi.tv/products/62998/",
      "asset": "9a6bda52c3306f52",
      "resolution": "500 × 500"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HYmlzaLa0AEGhNA?format=jpg&name=orig",
+     "caption": "TV指南PERSON官方X发售日放出的东启介内页局部",
+     "source": "https://x.com/TVguidePERSON/status/2128414728922026262",
+     "asset": "xabc5878c84aee319",
+     "resolution": "4032 × 3024"
     }
    ],
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/ext/abc5878c84aee319.jpg"
+   "cardPhoto": "assets/img/9a6bda52c3306f52.jpg"
   },
   {
    "id": "e105",
