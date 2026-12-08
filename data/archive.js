@@ -574,10 +574,10 @@ window.ARCHIVE = {
    "dateKind": "发售期（约）",
    "images": [
     {
-     "url": "https://tshop.r10s.jp/book/cabinet/5705/2000002445705.jpg",
+     "url": "https://tshop.r10s.jp/booksdream/cabinet/racoon_332/b00net6e54.jpg?_ex=500x500",
      "caption": "封面",
      "source": "",
-     "asset": "x0f066e35eb097a4a",
+     "asset": "x8dfcda575ef2c976",
      "resolution": ""
     }
    ],
