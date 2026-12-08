@@ -6097,10 +6097,10 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://tshop.r10s.jp/hmvjapan/cabinet/8742000/8740876.jpg?_ex=500x500",
-     "caption": "商品图",
+     "url": "https://tshop.r10s.jp/book/cabinet/3936/9784331803936.jpg",
+     "caption": "封面",
      "source": "",
-     "asset": "x12edb85c543b71c6",
+     "asset": "x768fa370c33f187a",
      "resolution": ""
     }
    ],
@@ -13205,10 +13205,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2213666_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0326/4910180390326_1_3.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/2475/b/2213666/",
-     "asset": "xe92b156154905927"
+     "source": "",
+     "asset": "x46ec5a6a6ff90fbb",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -14210,10 +14211,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2295085_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/1026/4910180391026_1_2.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/2475/b/2295085/",
-     "asset": "x47dd76d7db1a583a"
+     "source": "",
+     "asset": "x24ec3f55e31e9c8e",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -16882,10 +16884,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2433554_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/1033/4910180391033_1_2.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/2475/b/2433554/",
-     "asset": "x0262e657e9b4874b"
+     "source": "",
+     "asset": "x20dcac42b99f131b",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -19505,10 +19508,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2509150_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/0548/4910180390548_1_3.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/2475/b/2509150/",
-     "asset": "xa15f4cc72da4f656"
+     "source": "",
+     "asset": "x68c08834ffbfa70a",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -20197,10 +20201,11 @@ window.ARCHIVE = {
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/2579463_n.jpg",
+     "url": "https://tshop.r10s.jp/book/cabinet/1149/4910018571149_1_2.jpg",
      "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/159/b/2579463/",
-     "asset": "xb65a11fd497f0d22"
+     "source": "",
+     "asset": "x069a9d367cae996d",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -45733,7 +45738,13 @@ window.ARCHIVE = {
   "xabc5878c84aee319": "assets/img/ext/abc5878c84aee319.jpg",
   "x088d1677b1bf9481": "assets/img/ext/088d1677b1bf9481.jpg",
   "xchayapuzzlecard": "assets/img/ext/chaya-puzzle-card.jpg",
-  "xa25af42dbed5e483": "assets/img/ext/a25af42dbed5e483.jpg"
+  "xa25af42dbed5e483": "assets/img/ext/a25af42dbed5e483.jpg",
+  "x46ec5a6a6ff90fbb": "assets/img/ext/46ec5a6a6ff90fbb.jpg",
+  "x24ec3f55e31e9c8e": "assets/img/ext/24ec3f55e31e9c8e.jpg",
+  "x20dcac42b99f131b": "assets/img/ext/20dcac42b99f131b.jpg",
+  "x68c08834ffbfa70a": "assets/img/ext/68c08834ffbfa70a.jpg",
+  "x069a9d367cae996d": "assets/img/ext/069a9d367cae996d.jpg",
+  "x768fa370c33f187a": "assets/img/ext/768fa370c33f187a.jpg"
  },
  "biliLeads": [
   {
