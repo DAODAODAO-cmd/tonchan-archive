@@ -1175,7 +1175,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://cdn.suruga-ya.jp/database/pics_light/game/g3134726.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "",
      "asset": "ecd4b627b909ec41",
      "resolution": "358 × 512"
@@ -1737,7 +1737,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://www.marv.jp/assets/img/common/ogp.png",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.marv.jp/titles/st/756/",
      "asset": "58daa6ea467942ec",
      "resolution": "1200 × 630"
@@ -2282,7 +2282,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://www.marv.jp/assets/img/common/ogp.png",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.marv.jp/titles/st/763/",
      "asset": "58daa6ea467942ec",
      "resolution": "1200 × 630"
@@ -2382,7 +2382,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://prtimes.jp/i/7006/2599/resize/d7006-2599-796770-0.jpg",
-     "caption": "新闻稿配图",
+     "caption": "新闻稿照片",
      "source": "https://prtimes.jp/main/html/rd/p/000002599.000007006.html",
      "asset": "x91e1c6b9b48bb8c5",
      "resolution": ""
@@ -2544,7 +2544,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://www.marv.jp/assets/img/common/ogp.png",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.marv.jp/titles/st/766/",
      "asset": "58daa6ea467942ec",
      "resolution": "1200 × 630"
@@ -2950,7 +2950,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "",
-   "note": "廣済堂ベストムック345号。卷头SPECIAL全21页「東 啓介の引き寄せる力。」长篇专访＋拍摄；与植田圭辅对谈；超宽海报；附录DVD「23人ガチトーク&素顔70分」收录东启介单人及与植田圭辅对谈。亚马逊：https://www.amazon.co.jp/dp/4331803503",
+   "note": "廣済堂ベストムック345号。卷头21页特辑「東 啓介の引き寄せる力。」，有长篇专访和拍摄，还和植田圭辅对谈，附超宽海报。附录DVD「23人ガチトーク&素顔70分」里有他的单人部分和与植田圭辅的对谈。",
    "status": "",
    "origin": "2026.11.17补充",
    "dateKind": "发售日",
@@ -3745,7 +3745,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://prtimes.jp/i/7006/3171/resize/d7006-3171-888438-0.jpg",
-     "caption": "新闻稿配图",
+     "caption": "新闻稿照片",
      "source": "https://prtimes.jp/main/html/rd/p/000003171.000007006.html",
      "asset": "x98259191f339e834",
      "resolution": ""
@@ -4031,7 +4031,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://prtimes.jp/i/2535/1102/resize/d2535-1102-767873-0.jpg",
-     "caption": "新闻稿配图",
+     "caption": "新闻稿照片",
      "source": "https://prtimes.jp/main/html/rd/p/000001102.000002535.html",
      "asset": "x8e69d69f9be6f54b",
      "resolution": ""
@@ -4407,7 +4407,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://prtimes.jp/i/7006/3498/resize/d7006-3498-963629-0.jpg",
-     "caption": "新闻稿配图",
+     "caption": "新闻稿照片",
      "source": "https://prtimes.jp/main/html/rd/p/000003498.000007006.html",
      "asset": "x498e7fe834c351bf",
      "resolution": ""
@@ -4798,7 +4798,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://www.4gamers.com.tw/news/detail/33308/toukenranbu-stage-yoshihiko-aramaki-and-keisuke-higashi-taiwan-fans-event",
-   "note": "2017年10月1日在台北诚品表演厅举办的舞台《刀剑乱舞》义传 晓之独眼龙中文字幕放映会，东启介（烛台切光忠）和荒牧庆彦（山姥切国广）作为嘉宾出席，这是两人第一次来台湾，见面会门票几乎秒空。两人以本人身份登台，不是以角色身份。主办：永恒信念、ACCESS BRIGHT；协办：蝴蝶数位娱乐。\n\n流程：开场两人向观众问好 → 放映中文字幕版 → 约30分钟问答。\n·被问到《虚传 燃烧的本能寺》“军议”场景里吃很多零食、舞台上的茶壶里是不是真的有茶，他开玩笑答“没有”。\n·他不参加下一部作品，鼓励大家继续支持其他刀剑男士。\n·当天穿着刀舞服装师特意为他印的“ずんだ餅”（毛豆麻糬）特制T恤。\n\n因很多人没能参加，10月14日台北、10月15日高雄加开放映（沿用10月1日的字幕）。舞台《刀剑乱舞》官方博客事先公布了这场活动，官方X在活动结束当晚发文感谢台湾观众的热烈欢迎（https://x.com/stage_touken/status/914487706922622976）。来源：4Gamers 2017年10月6日报道（撰文：汤包）。",
+   "note": "2017年10月1日，台北诚品表演厅的刀舞《义传 晓之独眼龙》中文字幕放映会。他和荒牧庆彦（山姥切国广）一起来当嘉宾，两人都是第一次来台湾，见面会的票几乎一开卖就没了。这次是以本人身份登台，不是扮成角色。\n\n先是两人上台打招呼，接着放映中文字幕版，最后有大约30分钟的问答。有人问《虚传》“军议”那场戏桌上的茶壶里是不是真的有茶，他笑着说“没有”。他没有参加下一部作品，所以特别拜托大家继续支持其他刀剑男士。那天他穿的是刀舞服装老师专门给他印的“ずんだ餅”（毛豆麻糬）T恤。\n\n很多人没抢到票，之后10月14日在台北、15日在高雄又加开了放映（字幕沿用10月1日那版）。当晚刀舞官方X也发文谢谢台湾观众的热情。",
    "status": "",
    "origin": "2026.12.02补充",
    "dateKind": "活动日",
@@ -4857,7 +4857,13 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "文章",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/ext/8f1bb8f826bf9137.jpg"
+   "cardPhoto": "assets/img/ext/8f1bb8f826bf9137.jpg",
+   "links": [
+    [
+     "刀舞官方X",
+     "https://x.com/stage_touken/status/914487706922622976"
+    ]
+   ]
   },
   {
    "id": "e20",
@@ -4937,7 +4943,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "http://www.vivi.tv/topics/2017/10/5226/",
-   "note": "讲谈社《ViVi》官网NET ViVi。聊爱用单反拍照（两年前开始，照片都存在CD-R里）、高中因膝伤放弃网球后被朋友推荐进事务所、出道作就是网球王子音乐剧，以及想“多方面活跃”、开始上芭蕾和爵士舞工作坊。原页面已下线。",
+   "note": "讲谈社《ViVi》的网站NET ViVi。聊到两年前开始玩单反，照片都存在CD-R里；高中膝盖受伤放弃网球，被朋友推荐去了现在的事务所，出道作就是网球王子音乐剧；还说想“多方面活跃”，已经开始去上芭蕾和爵士舞的课。",
    "status": "",
    "origin": "2026.11.26补充",
    "dateKind": "文章发布日期",
@@ -5040,7 +5046,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://www.fujisan.co.jp/product/1281683345/b/1647030/",
-   "note": "《メンフィス》相关，与久保田秀敏、多和田秀弥、藤田玲等同版面。",
+   "note": "《孟菲斯》的版面，和久保田秀敏、多和田秀弥、藤田玲等人在一起。",
    "status": "",
    "origin": "Fujisan 过刊目录",
    "dateKind": "发售日",
@@ -5243,7 +5249,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://prtimes.jp/i/11710/688/resize/d11710-688-910038-0.jpg",
-     "caption": "新闻稿配图",
+     "caption": "新闻稿照片",
      "source": "https://prtimes.jp/main/html/rd/p/000000688.000011710.html",
      "asset": "x6c45c9a9e3280941",
      "resolution": ""
@@ -5270,7 +5276,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://jprime.ismcdn.jp/mwimgs/3/7/-/img_37839af8add1c2224806b703276c5061720274.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.jprime.jp/articles/-/11125?page=2",
      "asset": "73d7efd3110f67fd",
      "resolution": "1280 × 854"
@@ -6892,7 +6898,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://www.joqr.co.jp/article/images/asasute.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.joqr.co.jp/article/detail/316_216.php",
      "asset": "ab117ace7229276a",
      "resolution": "600 × 306"
@@ -7817,7 +7823,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://magazine.stagebook.jp/wp-content/uploads/2019/04/re-ColorofLife_01.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://magazine.stagebook.jp/interview/coloroflife",
      "asset": "6546cfa7e2c4a967",
      "resolution": "600 × 345"
@@ -7839,7 +7845,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://www.fujisan.co.jp/product/1747/b/1809064/",
-   "note": "《Color of Life》相关。",
+   "note": "《Color of Life》的版面。",
    "status": "",
    "origin": "Fujisan 过刊目录",
    "dateKind": "发售日",
@@ -8233,14 +8239,14 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://www.asahi.co.jp/refollower/",
-   "note": "朝日电视台与ABC播出日期不同；ABC为10月13日。跨午夜的实际日历日期也可能不同。 WEBザテレビジョン剧照及本人评论：https://thetv.jp/news/detail/208481/",
+   "note": "朝日电视台和ABC的播出日期不一样，ABC是10月13日；深夜档跨过零点，日历上的日期也可能差一天。",
    "status": "",
    "origin": "",
    "dateKind": "朝日电视台标注放送日",
    "images": [
     {
      "url": "https://www.asahi.co.jp/refollower/img/common/og02.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.asahi.co.jp/refollower/",
      "asset": "ca7d6ca21822657c",
      "resolution": "1200 × 630"
@@ -8274,7 +8280,13 @@ window.ARCHIVE = {
    "roleName": "安平胜成",
    "cardPoster": "assets/img/ext/ac1275d7a1e5759c.jpg",
    "cardPhoto": "assets/img/ext/4a796d833f09eb35.jpg",
-   "cardPhotoPos": "58% 30%"
+   "cardPhotoPos": "58% 30%",
+   "links": [
+    [
+     "WEBザテレビジョン剧照与本人评论",
+     "https://thetv.jp/news/detail/208481/"
+    ]
+   ]
   },
   {
    "id": "e95",
@@ -8294,14 +8306,14 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://ideanews.jp/wp-content/uploads/2019/10/01-00_アイキャッチ用_B5A8527_ok-700x335.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://ideanews.jp/archives/77471",
      "asset": "fe640ae962efe408",
      "resolution": "700 × 335"
     },
     {
      "url": "https://ideanews.jp/wp-content/uploads/2019/10/02-00_アイキャッチ用_B5A8639_ok-700x335.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://ideanews.jp/archives/77477",
      "asset": "b1956a48818119da",
      "resolution": "700 × 335"
@@ -8330,7 +8342,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://talc-images.s3.ap-northeast-1.amazonaws.com/public/events/fe4XeIeCS86YSBaqFF7DN3LfqXKXuwCdDRLMa8MJ.jpeg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.artandlive.net/events/musical-vampire",
      "asset": "7413652e46c92398",
      "resolution": "280 × 396"
@@ -8442,7 +8454,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://prtimes.jp/i/50435/3/resize/d50435-3-810070-0.png",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://prtimes.jp/main/html/rd/p/000000003.000050435.html",
      "asset": "4730daac59dbd897",
      "resolution": "650 × 358"
@@ -8587,7 +8599,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://media.eiga.com/images/movie/91657/photo/f64a09ceb60f2c8d.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://eiga.com/movie/91657/",
      "asset": "d123543fd8772264",
      "resolution": "800 × 533"
@@ -8760,7 +8772,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://www.joqr.co.jp/article/images/asasute.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.joqr.co.jp/article/detail/316_216.php",
      "asset": "ab117ace7229276a",
      "resolution": "600 × 306"
@@ -8789,7 +8801,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://www.amuse.co.jp/assets/img/og.gif?v=20260701",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.amuse.co.jp/about/stage/?k=ホイッスル・ダウン・ザ・ウィンド&y1=2020&y2=2020",
      "asset": "32dbc546f5959808",
      "resolution": "1200 × 630"
@@ -9621,7 +9633,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://prtimes.jp/main/html/rd/p/000005644.000001355.html",
-   "note": "WOWOW发布（PR TIMES）；同文也刊于シアターテイメントNEWS：https://theatertainment.jp/japanese-play/64798/",
+   "note": "WOWOW发布的新闻稿（PR TIMES），シアターテイメントNEWS也登了同一篇。",
    "status": "发布方原文已定位",
    "origin": "2026.11.18补充",
    "dateKind": "文章发布日期（发布方元数据）",
@@ -9651,7 +9663,13 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "文章",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "シアターテイメントNEWS",
+     "https://theatertainment.jp/japanese-play/64798/"
+    ]
+   ]
   },
   {
    "id": "web_eg24286",
@@ -9724,14 +9742,14 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://ideanews.jp/wp-content/uploads/2020/10/01-00_アイキャッチ用_200918GB_DSC00493_h-700x335.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://ideanews.jp/archives/97810",
      "asset": "a10d36b11b71e9f4",
      "resolution": "700 × 335"
     },
     {
      "url": "https://ideanews.jp/wp-content/uploads/2020/10/02-00_アイキャッチ用_200918GB_DSC00465-700x335.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://ideanews.jp/archives/97821",
      "asset": "ade1102285eb6629",
      "resolution": "700 × 335"
@@ -10028,14 +10046,14 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw033.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/405/",
      "asset": "161086235bd7c112",
      "resolution": "1120 × 692"
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw034.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/406/",
      "asset": "6a7e5f5ea08bfb7e",
      "resolution": "1120 × 692"
@@ -10114,14 +10132,14 @@ window.ARCHIVE = {
    "crew": "主办：WOWOW",
    "key": "",
    "url": "https://enterstage.jp/articles/78407",
-   "note": "2020年11月28日在东京・山野Hall昼夜两场（14:00／18:00），25岁这年的第一场个人音乐会，标题意为“新的东启介”。舞台上挂着一座大钟，按“过去・现在・未来”串起曲目；观众全员戴面罩入场。2020年9月12日公布举办（WOWOW新闻稿：https://prtimes.jp/main/html/rd/p/000005600.000001355.html），SPICE演出报道：https://spice.eplus.jp/articles/279348 同期还有产经マチ★ソワ专访「存在意義を示していきたい」前后编（原页面已下线）。",
+   "note": "2020年11月28日在东京山野Hall，下午两点、晚上六点各一场。这是他25岁的第一场个人音乐会，标题就是“新的东启介”。舞台上挂着一座大钟，曲目按“过去・现在・未来”串起来，观众全员戴着面罩入场。9月12日WOWOW宣布举办。同一时期产经マチ★ソワ还做过一篇前后编专访「存在意義を示していきたい」。",
    "status": "",
    "origin": "",
    "dateKind": "公演日",
    "images": [
     {
      "url": "https://enterstage.jp/wp/wp-content/uploads/2020/12/78407_2.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://enterstage.jp/articles/78407",
      "asset": "44f109bbf2d8a9f2",
      "resolution": "758 × 568"
@@ -10196,7 +10214,7 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "活动／作品",
    "playlistLinks": [],
-   "setlistNote": "夜场曲目，据エンタステージ演出报道整理；个人音乐会，全部由东启介演唱。",
+   "setlistNote": "晚场曲目，照エンタステージ的演出报道列出；个人音乐会，全部由他演唱。",
    "setlistSource": "https://enterstage.jp/articles/78407",
    "setlist": [
     [
@@ -10271,7 +10289,17 @@ window.ARCHIVE = {
      ""
     ]
    ],
-   "setlistMark": false
+   "setlistMark": false,
+   "links": [
+    [
+     "WOWOW新闻稿",
+     "https://prtimes.jp/main/html/rd/p/000005600.000001355.html"
+    ],
+    [
+     "SPICE演出报道",
+     "https://spice.eplus.jp/articles/279348"
+    ]
+   ]
   },
   {
    "id": "pr_tvzmonthly2102",
@@ -10291,7 +10319,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://prtimes.jp/i/7006/7896/resize/d7006-7896-629999-0.jpg",
-     "caption": "新闻稿配图",
+     "caption": "新闻稿照片",
      "source": "https://prtimes.jp/main/html/rd/p/000007896.000007006.html",
      "asset": "x40db3af7081dc118",
      "resolution": ""
@@ -10499,7 +10527,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw048.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/428/",
      "asset": "c2bc9ad068971741",
      "resolution": "1120 × 692"
@@ -10833,7 +10861,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw057.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/429/",
      "asset": "c2bc9ad068971741",
      "resolution": "1120 × 692"
@@ -11306,7 +11334,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw065.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/430/",
      "asset": "c2bc9ad068971741",
      "resolution": "1120 × 692"
@@ -11336,7 +11364,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://fujinkoronmw.ismcdn.jp/mwimgs/3/4/-/img_34b7c2191979cf1e5c0e22d5e8d05664398057.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://fujinkoron.jp/articles/-/3491?display=full",
      "asset": "f4ce284135c7bf8c",
      "resolution": "1000 × 563"
@@ -11365,7 +11393,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://lp.p.pia.jp/shared/materials/462f1eb9-3f13-4b77-8910-fd89a0be6320/origin.JPG",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://lp.p.pia.jp/article/series/176438/176443/index.html",
      "asset": "53326c7cef3b7ca4",
      "resolution": "1200 × 800"
@@ -11458,7 +11486,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://media.townwork.net/uploads/2021/03/OGP-1.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://townwork.net/magazine/job/workstyle/109719/",
      "asset": "4ebbc07f25d1150e",
      "resolution": "620 × 325"
@@ -11600,7 +11628,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw070.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/431/",
      "asset": "c2bc9ad068971741",
      "resolution": "1120 × 692"
@@ -11650,7 +11678,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw081.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/432/",
      "asset": "c2bc9ad068971741",
      "resolution": "1120 × 692"
@@ -11700,7 +11728,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw091.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/433/",
      "asset": "c2bc9ad068971741",
      "resolution": "1120 × 692"
@@ -11796,7 +11824,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://prtimes.jp/i/6568/1400/resize/d6568-1400-120502-0.jpg",
-     "caption": "新闻稿配图",
+     "caption": "新闻稿照片",
      "source": "https://prtimes.jp/main/html/rd/p/000001400.000006568.html",
      "asset": "x5f219e6e909df3d1",
      "resolution": ""
@@ -11893,7 +11921,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw099.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/434/",
      "asset": "c2bc9ad068971741",
      "resolution": "1120 × 692"
@@ -11969,7 +11997,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw108-.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/435/",
      "asset": "c2bc9ad068971741",
      "resolution": "1120 × 692"
@@ -12073,7 +12101,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw116.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/436/",
      "asset": "c2bc9ad068971741",
      "resolution": "1120 × 692"
@@ -12178,7 +12206,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw129-.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/437/",
      "asset": "c2bc9ad068971741",
      "resolution": "1120 × 692"
@@ -12307,7 +12335,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw136.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/438/",
      "asset": "c2bc9ad068971741",
      "resolution": "1120 × 692"
@@ -12355,7 +12383,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw268.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/450/",
      "asset": "e74a3d5bf8079be7",
      "resolution": "1120 × 692"
@@ -12405,7 +12433,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw147-.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/439/",
      "asset": "c2bc9ad068971741",
      "resolution": "1120 × 692"
@@ -12511,7 +12539,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://prcdn.freetls.fastly.net/release_image/60459/56/60459-56-7de5a1004b14d0ee9500acb264249071-1706x960.jpg",
-     "caption": "新闻稿配图",
+     "caption": "新闻稿照片",
      "source": "https://prtimes.jp/main/html/rd/p/000000056.000060459.html",
      "asset": "x23ebeefcef5cd503",
      "resolution": ""
@@ -12587,7 +12615,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw158-.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/440/",
      "asset": "e74a3d5bf8079be7",
      "resolution": "1120 × 692"
@@ -13063,7 +13091,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://more.hpplus.jp/odekake/entame/73966",
-   "note": "集英社《MORE》网站在《Fight Song》播出期间的三回连载专访第2回，三篇同日刊出。原页面已打不开。\n\n·配音和演戏：舞台和电视剧只是肢体表现不同，表演的根本是一样的；只用声音演戏最难，要先“踩一下刹车”留出间隔，好让听众理解，再“踩油门”。最近演了NHK广播剧《六个说谎的大学生》。\n·转折点：2017年音乐剧《红花侠》遇到导演石丸幸子，在技术和内心上都被“彻底打磨”。之前在2.5次元舞台上学会了“型”，但内心没跟上。2018年第一次在石丸导演下担任主演的摇滚音乐剧《5DAYS 边境的罗密欧与朱丽叶》，最后约10分钟要一个人边哭边演完哈瓦尔从想死到选择活下去的转变，第一次体验到“替一个人活一遍”的感觉；石丸导演对他说“最后就看东了”，哭完又要他“别拖着情绪，向前看！”\n·帝剧：出道时定下“30岁前站上帝国剧场”，2019年凭《吸血鬼之舞》在24岁提前实现；2020年站上日生剧场《Whistle Down the Wind》。因疫情延期的《泽西男孩》定在2022年秋上演，说没想到自己能进这个“必须真能唱”的阵容。\n·目标：“舞台和影视两边都做”的实现率现在“大概2%”，舞台排到两三年后，影视常常临时定档，日程很难兼顾。工作中最看重的是“感谢”。最大的目标是成为像三浦春马那样连接影视和音乐剧的“桥梁”。\n摄影：齐藤晴香；采访撰文：中川薰。",
+   "note": "集英社《MORE》网站在《Fight Song》播出期间做的三回连载，这是第2回，三篇同一天刊出。\n\n他觉得舞台和电视剧只是身体表现的差别，演戏的根本是一样的；最难的是只用声音演，要先“踩一下刹车”留出间隔让听的人消化，再“踩油门”，最近刚演了NHK广播剧《六个说谎的大学生》。\n\n说到转折点，是2017年《红花侠》遇到导演石丸幸子，技术和内心都被“彻底打磨”了一遍：以前在2.5次元舞台学会了“型”，内心却没跟上。2018年他第一次在石丸导演手下当主演，摇滚音乐剧《5DAYS 边境的罗密欧与朱丽叶》最后大约10分钟要一个人边哭边演，演哈瓦尔从想死到决定活下去，第一次有了“替一个人活了一遍”的感觉。石丸导演跟他说“最后就看东了”，哭完又要他“别拖着情绪，往前看！”\n\n出道时他给自己定的目标是“30岁前站上帝国剧场”，结果2019年靠《吸血鬼之舞》24岁就做到了，2020年又站上日生剧场的《Whistle Down the Wind》。因为疫情延期的《泽西男孩》定在2022年秋天，他说没想到自己能进这个“必须真的会唱”的阵容。\n\n至于“舞台和影视两边都做”，他说现在大概只做到2%：舞台排到两三年后，影视常常临时才定，日程很难兼顾。工作上最看重的是“感谢”。最大的目标，是像三浦春马那样，成为连起影视和音乐剧的“桥梁”。\n\n摄影：齐藤晴香　采访・撰文：中川薰",
    "status": "发布方原文已定位",
    "origin": "2026.11.27补充",
    "dateKind": "刊登日",
@@ -13100,7 +13128,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://more.hpplus.jp/odekake/entame/73965",
-   "note": "集英社《MORE》网站三回连载专访第1回，三篇同日刊出。原页面已打不开。\n\n·烏丸薫：一句话说是“不按常理出牌”的角色，看不出是好人还是坏人；问春树要钱其实是想帮他，比如做了饭就说“做好了，收你〇日元”，让人讨厌不起来。台词里“……”很多，他心里想的不太说出口，却意外地看得很清楚；会越演越让人改观，“我自己每次拿到新剧本也被薰耍得团团转”。\n·乐器：薰是鼓手。他学过吉他和钢琴，打鼓是第一次，起初非常难，练了大概三次总算像样。\n·共演：和间宫祥太朗互称“间宫さん”“東くん”，拍摄初期还不太熟，但觉得对方很温柔；和菊池风磨只在摄影棚打过招呼。\n·契机：高中时因伤放弃网球。当时朋友间传着看《MEN'S NON-NO》，封底登了现在经纪公司的试镜消息，介绍的是音乐剧《网球王子》。朋友指着说“你换个地方继续打网球不就好了”，他想着能找到新梦想就值得一试，于是走上了演员之路，“网球生涯比当年想象的还长”（笑）。\n摄影：齐藤晴香；采访撰文：中川薰。",
+   "note": "集英社《MORE》网站的三回连载，这是第1回，三篇同一天刊出。\n\n他形容烏丸薫是“不按常理出牌”的人，看不出是好人还是坏人。问春树要钱其实是想帮他，比如做了饭就说“做好了，收你〇日元”，让人讨厌不起来。薰的台词里“……”很多，心里想的不太说出口，其实把周围看得很清楚，会越看越改观，“我自己每次拿到新剧本也被薰耍得团团转”。\n\n薰是鼓手。他学过吉他和钢琴，打鼓还是第一次，一开始非常难，练了大概三次总算有模有样。和间宫祥太朗互相叫“间宫さん”“東くん”，拍摄刚开始还不太熟，但觉得对方很温柔；菊池风磨只在摄影棚打过一次招呼。\n\n他高中时因为受伤放弃了网球。那时候朋友之间会传着看《MEN'S NON-NO》，有一期封底登了现在事务所的试镜消息，介绍的正好是音乐剧《网球王子》。朋友指着说“你换个地方继续打网球不就好了”，他觉得能找到新的梦想就值得试试，就这样走上了演员这条路，“结果打网球的年头比当年想的还长”（笑）。\n\n摄影：齐藤晴香　采访・撰文：中川薰",
    "status": "发布方原文已定位",
    "origin": "2026.11.27补充",
    "dateKind": "刊登日",
@@ -13137,7 +13165,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://more.hpplus.jp/odekake/entame/73967",
-   "note": "集英社《MORE》网站三回连载专访第3回，三篇同日刊出。原页面已打不开。\n\n·家人：疫情前常回老家，也常全家旅行。2020年后回不去，母亲节和父亲生日就用视频通话送上“现场弹唱”，唱的是吉田山田的《日々》。以前都是亲手送花；妈妈很高兴，但没说“谢谢”（笑）。\n·打气歌：一直在听RADWIMPS，尤其是《25コ目の染色体》，会想起当年拼命努力的自己，把眼前的烦闷清零。\n·即兴作曲：在朋友家被要求用两个指定词即兴写5首歌，结果只写出1首，全程被朋友录了视频。看野田洋次郎在直播里即兴作曲，觉得“专业的果然厉害”；心愿是能和尊敬的歌手合作一次，“能出演MV就心满意足了”。\n·书法：2021年2月上尾上右近的NHK-FM节目《KABUKI TUNE》时，被递了毛笔，用竖排写了本名，从此又迷上书法，在家琢磨新签名。新年会写书法，有时画水墨画（松、梅、龙、虎），画完拍照就揉掉扔了。想正式学水墨画，对油画也有兴趣；祖父是彩铅画和水彩画画家，他从小看着有浓淡的画长大。\n摄影：齐藤晴香；采访撰文：中川薰。",
+   "note": "集英社《MORE》网站的三回连载，这是第3回，三篇同一天刊出。\n\n疫情前他常回老家，也常和家人一起旅行。2020年以后回不去了，母亲节和爸爸生日就在视频通话里“现场弹唱”当礼物，唱的是吉田山田的《日々》。以前都是亲手送花。妈妈很高兴，不过没说“谢谢”（笑）。\n\n低落时听的歌一直是RADWIMPS，尤其是《25コ目の染色体》，听了会想起当年拼命努力的自己，把眼前的烦闷清掉。有一次在朋友家，被要求用两个指定的词即兴写5首歌，结果只写出1首，还全程被朋友录了下来。看野田洋次郎在直播里即兴作曲，他觉得“专业的果然厉害”；心愿是能和尊敬的歌手合作一次，“能出演MV就心满意足了”。\n\n2021年2月上尾上右近的NHK-FM节目《KABUKI TUNE》时被递了一支毛笔，他用竖排写了本名，从此又迷上书法，在家琢磨新签名。新年会写字，有时也画水墨画，松、梅、龙、虎都画过，画完拍张照就揉掉扔了。他想正经学一次水墨画，对油画也有兴趣。爷爷是画彩铅画和水彩画的画家，他从小看着那些有浓淡的画长大。\n\n摄影：齐藤晴香　采访・撰文：中川薰",
    "status": "发布方原文已定位",
    "origin": "2026.11.27补充",
    "dateKind": "刊登日",
@@ -13273,7 +13301,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw170-.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/441/",
      "asset": "e74a3d5bf8079be7",
      "resolution": "1120 × 692"
@@ -13333,7 +13361,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://www.fujisan.co.jp/product/1776/b/2223752/",
-   "note": "《ファイトソング》相关。",
+   "note": "《Fight Song》的版面。",
    "status": "",
    "origin": "Fujisan 过刊目录",
    "dateKind": "发售日",
@@ -13382,7 +13410,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw177.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/442/",
      "asset": "e74a3d5bf8079be7",
      "resolution": "1120 × 692"
@@ -13405,7 +13433,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://natalie.mu/stage/news/467783",
-   "note": "BS-TBS音乐节目《Sound Inn S》与billboard classics合作的音乐会，2022年3月27日在东京中野SUNPLAZA HALL举行。演唱：小池彻平、佐藤隆纪（LE VELVETS）、爱希丽香、樱井玲香、东启介；演奏：东京爱乐乐团与“Sound Inn S” Special Band；音乐总监・指挥：斋藤猫（斎藤ネコ）。\n\n电视播出：BS-TBS《Sound Inn S》分3次播出，2022年4月16日、5月21日、6月18日（均为周六）。\n·4月：与佐藤隆纪合唱「二人の男」\n·5月：独唱「Waving Through a Window」（《致埃文·汉森》）\n·6月：独唱「僕こそ音楽」（《莫扎特！》），全员合唱「民衆の歌」「One Day More」（《悲惨世界》）\n\n本人评论：能参加这场交响流行音乐会，打心底觉得开心；能和这么多乐团成员一起唱音乐剧歌曲，是很幸福的时光；希望大家也能享受各种乐器的音色，更加喜欢音乐剧。\n节目每集介绍：https://bs.tbs.co.jp/music/sis/episode/",
+   "note": "BS-TBS音乐节目《Sound Inn S》和billboard classics合办的音乐会，2022年3月27日在东京中野SUNPLAZA HALL。唱歌的是小池彻平、佐藤隆纪（LE VELVETS）、爱希丽香、樱井玲香和他，东京爱乐乐团加上“Sound Inn S” Special Band伴奏，音乐总监兼指挥是斋藤猫（斎藤ネコ）。\n\n之后BS-TBS分三次播出：4月16日他和佐藤隆纪合唱「二人の男」；5月21日独唱《致埃文·汉森》的「Waving Through a Window」；6月18日独唱《莫扎特！》的「僕こそ音楽」，最后全员唱了《悲惨世界》的「民衆の歌」「One Day More」。\n\n他说能参加这场交响流行音乐会真的打心底开心，和这么多乐团成员一起唱音乐剧的歌，是很幸福的时光，也希望大家享受各种乐器的音色，更喜欢音乐剧。",
    "status": "",
    "origin": "补充检索",
    "dateKind": "活动日",
@@ -13541,8 +13569,14 @@ window.ARCHIVE = {
      "全員"
     ]
    ],
-   "setlistNote": "按BS-TBS节目公布的3次播出曲目整理，可能不是音乐会的完整曲目和演出顺序。",
-   "setlistSource": "https://bs.tbs.co.jp/music/sis/episode/"
+   "setlistNote": "这里列的是电视播出的部分，现场完整曲目和顺序不一定是这样。",
+   "setlistSource": "https://bs.tbs.co.jp/music/sis/episode/",
+   "links": [
+    [
+     "BS-TBS节目介绍",
+     "https://bs.tbs.co.jp/music/sis/episode/"
+    ]
+   ]
   },
   {
    "id": "bro_202204",
@@ -13603,7 +13637,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw190.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/443/",
      "asset": "e74a3d5bf8079be7",
      "resolution": "1120 × 692"
@@ -13685,7 +13719,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw202.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/444/",
      "asset": "e74a3d5bf8079be7",
      "resolution": "1120 × 692"
@@ -13713,7 +13747,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://www.mcdonalds.co.jp/company/news/2022/0420a/",
-   "note": "关西电视台深夜剧（关西地方台，全3话），第2话客串：与打工主妇寿惠约会的“谜之帅哥”，真实身份是寿惠的儿子豪太。本人评论见マイナビニュース：https://news.mynavi.jp/article/20220524-2349986/",
+   "note": "关西电视台的深夜剧，一共3集。他在第2集客串，演和打工主妇寿惠约会的“谜之帅哥”，结果真实身份是寿惠的儿子豪太。",
    "status": "",
    "origin": "",
    "dateKind": "本人出演集实际播出日",
@@ -13758,7 +13792,13 @@ window.ARCHIVE = {
    "workRoma": "BUSHI MAC",
    "roleName": "神秘男子",
    "cardPoster": "assets/img/ext/5dc1f4c387a0c06d.jpg",
-   "cardPhoto": "assets/img/ext/8052610af60a02d2.jpg"
+   "cardPhoto": "assets/img/ext/8052610af60a02d2.jpg",
+   "links": [
+    [
+     "マイナビニュース本人评论",
+     "https://news.mynavi.jp/article/20220524-2349986/"
+    ]
+   ]
   },
   {
    "id": "bro_202206",
@@ -13797,7 +13837,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://www.fujitv.co.jp/nanbaMG5/",
-   "note": "富士电视台水10剧，主演间宫祥太朗。东启介与鈴之助饰“最后的敌人”，从第8话（6月8日）起出演，第9话6月15日、最终第10话6月22日，均为周三22:00。出演发表（模特新闻，2022.6.8）：https://mdpr.jp/news/3193141",
+   "note": "富士电视台水10剧，间宫祥太朗主演。他和鈴之助演“最后的敌人”，从第8集（6月8日）开始出场，第9集6月15日，大结局第10集6月22日，都是周三晚上10点。",
    "status": "",
    "origin": "",
    "dateKind": "本人登场集播出日",
@@ -13830,7 +13870,13 @@ window.ARCHIVE = {
    "workRoma": "NANBA MG5",
    "roleName": "小暮翔",
    "cardPhoto": "assets/img/ext/fef4cdee630ee751.jpg",
-   "cardPoster": "assets/img/ext/ff137e2332ec47f8.jpg"
+   "cardPoster": "assets/img/ext/ff137e2332ec47f8.jpg",
+   "links": [
+    [
+     "出演发表（模特新闻）",
+     "https://mdpr.jp/news/3193141"
+    ]
+   ]
   },
   {
    "id": "m445",
@@ -13865,7 +13911,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw211.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/445/",
      "asset": "e74a3d5bf8079be7",
      "resolution": "1120 × 692"
@@ -13907,7 +13953,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw221.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/446/",
      "asset": "e74a3d5bf8079be7",
      "resolution": "1120 × 692"
@@ -13988,7 +14034,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw227.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/447/",
      "asset": "e74a3d5bf8079be7",
      "resolution": "1120 × 692"
@@ -14186,7 +14232,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "chaser",
    "url": "https://www.tv-tokyo.co.jp/chasergame/",
-   "note": "电视台标注9月8日24:30；实际日历为9月9日00:30。 东京电视台「木ドラ24」，主演渡边圭祐。东启介饰「Dynamic Dream」的平面设计师・动画演出鱼川贵央：创作上是天才，却不和周围沟通、处于孤立。官方角色页：https://www.tv-tokyo.co.jp/chasergame/cast/",
+   "note": "电视台写的是9月8日24:30，日历上其实是9月9日凌晨0:30。东京电视台“木ドラ24”，渡边圭祐主演。他演「Dynamic Dream」的平面设计师兼动画演出鱼川贵央，创作上是天才，却不太和身边的人沟通，有点被孤立。",
    "status": "",
    "origin": "",
    "dateKind": "官方标注首播日",
@@ -14231,7 +14277,13 @@ window.ARCHIVE = {
    "roleRoma": "UOKAWA TAKAHIRO",
    "workRoma": "CHASER GAME",
    "roleName": "鱼川贵央",
-   "cardPhoto": "assets/img/ext/57807d9de7a0158e.jpg"
+   "cardPhoto": "assets/img/ext/57807d9de7a0158e.jpg",
+   "links": [
+    [
+     "官方角色页",
+     "https://www.tv-tokyo.co.jp/chasergame/cast/"
+    ]
+   ]
   },
   {
    "id": "mag_rm_24909671",
@@ -14287,7 +14339,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw246.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/448/",
      "asset": "e74a3d5bf8079be7",
      "resolution": "1120 × 692"
@@ -14476,7 +14528,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw260.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/449/",
      "asset": "e74a3d5bf8079be7",
      "resolution": "1120 × 692"
@@ -14506,7 +14558,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/Xmas_sam2_1027.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/498/",
      "asset": "17abe3b44f178635",
      "resolution": "1120 × 692"
@@ -14626,7 +14678,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw268.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/450/",
      "asset": "e74a3d5bf8079be7",
      "resolution": "1120 × 692"
@@ -14660,7 +14712,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw269.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/380/",
      "asset": "e7350f7e11a8ace5",
      "resolution": "1120 × 692"
@@ -14689,7 +14741,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw271.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/382/",
      "asset": "82647b4d242ce32c",
      "resolution": "1120 × 692"
@@ -14741,7 +14793,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/mtsw282.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/451/",
      "asset": "e74a3d5bf8079be7",
      "resolution": "1120 × 692"
@@ -14805,7 +14857,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/R_Xmas_sam_2.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/491/",
      "asset": "b3749f1b43b908db",
      "resolution": "1120 × 692"
@@ -14920,7 +14972,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://grand-arts.com/wp/wp-content/uploads/2022/09/ogp.png",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://grand-arts.com/works/stage/2022the_beautiful_game/",
      "asset": "fb0c7de1716e431b",
      "resolution": "1200 × 630"
@@ -15007,7 +15059,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/01/ZZZ4517.jpg",
-     "caption": "文章内配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/768/",
      "asset": "x46c047a7c3239ee0",
      "resolution": ""
@@ -15076,7 +15128,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://www.joqr.co.jp/wp/wp-content/uploads/2c0ef5721408793e3cfbc6a00f53a6a6-1024x576.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.joqr.co.jp/ag/article/79018/",
      "asset": "f8f3bec6db717a05",
      "resolution": "1024 × 576"
@@ -15154,7 +15206,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/02/higashi_026_01-scaled.jpg",
-     "caption": "文章内配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/1569/",
      "asset": "xc95387684f4dc769",
      "resolution": ""
@@ -15451,7 +15503,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/03/higashi_26_01-scaled.jpeg",
-     "caption": "文章内配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/2814/",
      "asset": "x70e2cbf3cd358e60",
      "resolution": ""
@@ -15606,7 +15658,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/04/★ITB_1243-scaled.jpg",
-     "caption": "文章内配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/3566/",
      "asset": "x503f61f2e771ae38",
      "resolution": ""
@@ -15744,7 +15796,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/05/TTB_20201006_02579r-scaled.jpg",
-     "caption": "文章内配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/4355/",
      "asset": "xb83e6d0c4928bdf2",
      "resolution": ""
@@ -16019,7 +16071,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/06/『リトル・マーメイド』新メインビジュアル-scaled.jpg",
-     "caption": "文章内配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/4904/",
      "asset": "x2c036d76913c0727",
      "resolution": ""
@@ -16244,7 +16296,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/07/①撮影：下坂敦俊_04A1381-scaled.jpg",
-     "caption": "文章内配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/5690/",
      "asset": "xf50e95b7d9eb9d7a",
      "resolution": ""
@@ -16281,7 +16333,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/07/★_ZZZ8329_01.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/5909/",
      "asset": "ad80807c2c471c14",
      "resolution": "2055 × 1368"
@@ -16346,14 +16398,14 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/07/★_ZZZ8436_01.jpg",
-     "caption": "文章内配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/5909/",
      "asset": "x1f486e2858250beb",
      "resolution": ""
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/07/★_ZZZ8329_01.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/5909/",
      "asset": "ad80807c2c471c14",
      "resolution": "2055 × 1368"
@@ -16635,7 +16687,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://prcdn.freetls.fastly.net/release_image/83415/22/83415-22-3e4b55dacc0701874e4fffca59a0b40c-1145x730.jpg",
-     "caption": "新闻稿配图",
+     "caption": "新闻稿照片",
      "source": "https://prtimes.jp/main/html/rd/p/000000022.000083415.html",
      "asset": "x045bc79d5e39e73c",
      "resolution": ""
@@ -16673,7 +16725,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://www.asahi.co.jp/marumaruchan/img/common/og.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.asahi.co.jp/marumaruchan/cast/",
      "asset": "7dbead054605c749",
      "resolution": "1200 × 630"
@@ -16983,7 +17035,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/09/higashi_33_01.jpg",
-     "caption": "文章内配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/6680/",
      "asset": "xf16b92c068c34196",
      "resolution": ""
@@ -17266,7 +17318,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/09/TA_0131.jpg",
-     "caption": "文章内配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/6981/",
      "asset": "xee03680dd81a0095",
      "resolution": ""
@@ -17344,7 +17396,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://prcdn.freetls.fastly.net/release_image/3392/1234/3392-1234-e35a15cc62844d562405e60eb4ff71e5-1800x2700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://prtimes.jp/main/html/rd/p/000001234.000003392.html",
      "asset": "f9be3d375cdc7c68",
      "resolution": "840 × 1260"
@@ -17716,7 +17768,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/10/ウィリアム3009604_image2_1.jpg",
-     "caption": "文章内配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/7210/",
      "asset": "xdeec51b1052b12b4",
      "resolution": ""
@@ -18337,7 +18389,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2023/12/②撮影：荒井-健_RA40701.jpg",
-     "caption": "文章内配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/7866/",
      "asset": "xbcb86c31869ae326",
      "resolution": ""
@@ -18772,7 +18824,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://matisowa.jp/wp-content/uploads/2024/01/R_AAA0132-1.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/8189/",
      "asset": "4ddbe858ec009526",
      "resolution": "2055 × 1269"
@@ -18794,7 +18846,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": false,
    "url": "https://natalie.mu/stage/news/556670",
-   "note": "带着相机从善光寺走到涩温泉，濑户康史担任旅行向导。 BS-TBS官方公告（2024-01-12）：https://bs.tbs.co.jp/information/1319.html",
+   "note": "带着相机从善光寺一路走到涩温泉，濑户康史当旅行向导。",
    "status": "已结束",
    "origin": "音乐自然 Natalie 新闻",
    "dateKind": "day",
@@ -18822,7 +18874,13 @@ window.ARCHIVE = {
     }
    ],
    "videos": [],
-   "sub": "旅行"
+   "sub": "旅行",
+   "links": [
+    [
+     "BS-TBS公告",
+     "https://bs.tbs.co.jp/information/1319.html"
+    ]
+   ]
   },
   {
    "id": "bro_202402",
@@ -18873,7 +18931,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://theatergirl.jp/?p=43819",
-   "note": "THEATER GIRL 前编2024-02-07，后编2024-02-08：https://theatergirl.jp/?p=43821",
+   "note": "THEATER GIRL的专访，前编2024年2月7日、后编2月8日。",
    "status": "发布方原文已定位",
    "origin": "2026.11.18补充",
    "dateKind": "文章发布日期（发布方元数据）",
@@ -18896,7 +18954,13 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "文章",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "后编",
+     "https://theatergirl.jp/?p=43821"
+    ]
+   ]
   },
   {
    "id": "web_spice326077",
@@ -18938,7 +19002,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://yomi.otemachi-hall.com/event/musical_showwe_are_musicvol1.html",
-   "note": "全企划2月23–25日，読売大手町ホール，ワタナベエンターテインメント所属五人（东启介、愛加あゆ、豊原江理佳、斎藤瑠希、加藤大悟）各日不同主题。DAY1（23日18:00）由愛加・豊原・斎藤主演，嘉宾上口耕平、森崎ウィン，东启介与加藤大悟也作为嘉宾登场。全嘉宾公布：https://enterstage.jp/articles/132410",
+   "note": "2月23日到25日在読売大手町ホール，渡边娱乐的五个人（东启介、愛加あゆ、豊原江理佳、斎藤瑠希、加藤大悟）每天一个主题。DAY1（23日18:00）是愛加・豊原・斎藤的场，嘉宾有上口耕平、森崎ウィン，他和加藤大悟也作为嘉宾上台。",
    "status": "",
    "origin": "补充检索",
    "dateKind": "活动日",
@@ -18968,7 +19032,13 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "全部嘉宾公布",
+     "https://enterstage.jp/articles/132410"
+    ]
+   ]
   },
   {
    "id": "s160",
@@ -18981,21 +19051,21 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://matisowa.jp/8189/",
-   "note": "东启介主场。14:00嘉宾为事务所后辈加藤大悟；18:00嘉宾为《Ragtime》共演的遥海——东启介个人演唱会首位女性嘉宾，有二重唱。后续vol.2所指的前作。全嘉宾公布：https://enterstage.jp/articles/132410",
+   "note": "他的主场。14:00那场的嘉宾是事务所后辈加藤大悟；18:00是《Ragtime》共演的遥海，他的个人演唱会第一次请女性嘉宾，两人还合唱了。之后vol.2说的“上一次”就是这场。",
    "status": "",
    "origin": "补充检索",
    "dateKind": "活动日",
    "images": [
     {
      "url": "https://matisowa.jp/wp-content/uploads/2024/01/R_AAA0074-scaled.jpg",
-     "caption": "文章内配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/8189/",
      "asset": "x3431eee6968a609e",
      "resolution": ""
     },
     {
      "url": "https://matisowa.jp/wp-content/uploads/2024/01/R_AAA0132-1.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://matisowa.jp/8189/",
      "asset": "4ddbe858ec009526",
      "resolution": "2055 × 1269"
@@ -19011,7 +19081,13 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "全部嘉宾公布",
+     "https://enterstage.jp/articles/132410"
+    ]
+   ]
   },
   {
    "id": "mag_mc_19690225",
@@ -19060,7 +19136,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://lp.p.pia.jp/shared/materials/6f417877-cb83-4ec0-b9eb-3a7b4b8ab930/origin.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://lp.p.pia.jp/article/news/338691/index.html?detail=true",
      "asset": "ffd53202a499f0af",
      "resolution": "1200 × 449"
@@ -19082,7 +19158,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://zasshi.tv/products/35361/",
-   "note": "3,300日元（含税）· B4，附明信片2种＋透明文件夹。发售纪念活动：涩谷／池袋。 2024年1月12日发表，2月29日发售，32页，可当大开本写真集。收录橙色针织、街头风、不对称黑色套装、粉×金西装、神社和服约会感、蓝色水中画面等。TVガイドWeb：https://www.tvguide.or.jp/news/news-2659764/",
+   "note": "3,300日元（含税），B4，附两种明信片和一个透明文件夹，在涩谷、池袋办了发售纪念活动。2024年1月12日公布，2月29日发售，一共32页，当成大开本写真集看也行。橙色针织、街头风、不对称的黑色套装、粉金西装、神社里像约会的和服，还有蓝色水中的画面。",
    "status": "出版社官网确认",
    "origin": "2026.11.17补充",
    "dateKind": "发售日",
@@ -19161,7 +19237,13 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "TVガイドWeb",
+     "https://www.tvguide.or.jp/news/news-2659764/"
+    ]
+   ]
   },
   {
    "id": "bro_202403",
@@ -19277,7 +19359,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://prcdn.freetls.fastly.net/release_image/6568/2536/6568-2536-bfcef47a22f9f78b94dac2d35ceca23c-1000x1280.jpg",
-     "caption": "新闻稿配图",
+     "caption": "新闻稿照片",
      "source": "https://prtimes.jp/main/html/rd/p/000002536.000006568.html",
      "asset": "x82505610038dedd9",
      "resolution": ""
@@ -19667,7 +19749,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://prcdn.freetls.fastly.net/release_image/13972/2514/13972-2514-2fff6c4c14c3e3e15feeb5dc7d50dfee-800x565.jpg",
-     "caption": "新闻稿配图",
+     "caption": "新闻稿照片",
      "source": "https://prtimes.jp/main/html/rd/p/000002514.000013972.html",
      "asset": "x19b03d62b1d1c77d",
      "resolution": ""
@@ -19716,7 +19798,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": false,
    "url": "https://natalie.mu/stage/play/702",
-   "note": "中川晃教、藤冈正明、东启介、大山真志四人巡演。 大阪Billboard Live 2024年6月1日–2日：https://www.billboard-live.com/osaka/show?event_id=ev-14651 8月31日かつしかシンフォニーヒルズ终场公演于2024年11月16日在日テレプラス电视放送（全26曲，约2小时，报道：https://natalie.mu/stage/news/597716）。东启介谈放送：想拿出比去年中野サンプラザ公演更成长的样子。",
+   "note": "中川晃教、藤冈正明、东启介、大山真志四个人的巡演，6月1日–2日在大阪Billboard Live。8月31日かつしかシンフォニーヒルズ的终场，2024年11月16日在日テレプラス播出，全26首、约两小时。说到播出，他说想让大家看到比去年中野サンプラザ那场更成长的自己。",
    "status": "已结束",
    "origin": "音乐自然 Natalie 公演资料",
    "dateKind": "day",
@@ -19781,6 +19863,16 @@ window.ARCHIVE = {
      "title": "楽天チケット：东京场宣传｜JBBコンサート2024 in 東京",
      "url": "https://www.youtube.com/watch?v=k-5CNUaVL3U"
     }
+   ],
+   "links": [
+    [
+     "大阪Billboard Live",
+     "https://www.billboard-live.com/osaka/show?event_id=ev-14651"
+    ],
+    [
+     "Natalie播出报道",
+     "https://natalie.mu/stage/news/597716"
+    ]
    ]
   },
   {
@@ -19847,7 +19939,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://www.watanabepro.co.jp/ogp.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.watanabepro.co.jp/liveinfo/18537/",
      "asset": "3d336b8f10129cc8",
      "resolution": "1200 × 630"
@@ -20122,7 +20214,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://engekisengen.com/genre/dance-performance/98349/",
-   "note": "同一篇官方专访也刊在：https://spice.eplus.jp/articles/332709、https://enterstage.jp/articles/161227、https://theatertainment.jp/cast-staff/132646/",
+   "note": "同一篇官方专访在几家媒体都登了。",
    "status": "",
    "origin": "补充检索",
    "dateKind": "文章发布日期（发布方元数据）",
@@ -20161,7 +20253,21 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "文章",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "SPICE",
+     "https://spice.eplus.jp/articles/332709"
+    ],
+    [
+     "エンタステージ",
+     "https://enterstage.jp/articles/161227"
+    ],
+    [
+     "シアターテイメントNEWS",
+     "https://theatertainment.jp/cast-staff/132646/"
+    ]
+   ]
   },
   {
    "id": "pr_voicefriend24",
@@ -20174,7 +20280,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": false,
    "url": "https://prtimes.jp/main/html/rd/p/000000460.000023227.html",
-   "note": "和金の国 桃泽健辅合作的沉浸式声音企划，在文喫三家店陆续开展。 东启介声演，金の国・桃泽健辅脚本的书店沉浸式语音导览。文喫 六本木 10/28–11/18、文喫 栄 11/22–12/8、文喫 福冈天神 12/13–12/26；10月16日开票；有东启介拍摄新图和桃泽手绘插画的原创周边。官方发表：https://x.com/voice_friend_jp/status/1844558590230884784",
+   "note": "和《金之国》的桃泽健辅一起做的书店沉浸式声音企划：他配音，桃泽健辅写剧本。文喫六本木10/28–11/18、文喫荣11/22–12/8、文喫福冈天神12/13–12/26，10月16日开始卖票。还有他拍的新照片和桃泽手绘插画的原创周边。",
    "status": "",
    "origin": "PR TIMES",
    "dateKind": "day",
@@ -20187,7 +20293,13 @@ window.ARCHIVE = {
      "resolution": ""
     }
    ],
-   "videos": []
+   "videos": [],
+   "links": [
+    [
+     "官方X",
+     "https://x.com/voice_friend_jp/status/1844558590230884784"
+    ]
+   ]
   },
   {
    "id": "s162",
@@ -20200,7 +20312,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://www.watanabepro.co.jp/liveinfo/19072/",
-   "note": "I’M A SHOW，15:00／19:00，音乐监督深泽惠梨香。嘉宾：《DEATH TAKES A HOLIDAY》共演的内藤大希（独唱《So Close》，与东启介合唱HY《366日》）。曲目包括：Let It Sing（VIOLET）、Corner of the Sky（PIPPIN）、Cry for Me（泽西男孩）、Go the Distance、ハクナ・マタタ、自由を求めて（Wicked）、有心论（RADWIMPS）、Beautiful（Christina Aguilera）、本人作词新曲《ものがたり》、Automatic（宇多田光）、丸の内サディスティック（椎名林檎），正篇以原创曲《こえ》收尾，安可《陽ざしの中へ》（钟楼怪人）。Natalie现场报道：https://natalie.mu/stage/news/597399",
+   "note": "I’M A SHOW，15:00和19:00两场，音乐监督深泽惠梨香。嘉宾是《DEATH TAKES A HOLIDAY》的共演内藤大希，独唱了《So Close》，还和他合唱了HY的《366日》。唱了Let It Sing（VIOLET）、Corner of the Sky（PIPPIN）、Cry for Me（泽西男孩）、Go the Distance、ハクナ・マタタ、自由を求めて（Wicked）、有心论（RADWIMPS）、Beautiful（Christina Aguilera）、自己作词的新歌《ものがたり》、Automatic（宇多田光）、丸の内サディスティック（椎名林檎），正篇用原创曲《こえ》收尾，安可是《钟楼怪人》的《陽ざしの中へ》。",
    "status": "",
    "origin": "补充检索",
    "dateKind": "活动日",
@@ -20214,7 +20326,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://www.watanabepro.co.jp/ogp.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.watanabepro.co.jp/liveinfo/19072/",
      "asset": "3d336b8f10129cc8",
      "resolution": "1200 × 630"
@@ -20258,7 +20370,13 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "Natalie现场报道",
+     "https://natalie.mu/stage/news/597399"
+    ]
+   ]
   },
   {
    "id": "s164",
@@ -20278,7 +20396,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://theatertainment.jp/wp-content/uploads/2024/10/0T0A9841.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://theatertainment.jp/japanese-play/133100/",
      "asset": "7be9e3302a953358",
      "resolution": "1200 × 800"
@@ -20391,7 +20509,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "",
-   "note": "另有增刊特别版；东启介、有泽樟太郎、甲斐翔真、松下优也。 2423号：四人各自单人采访＋查理组、劳拉组双卡对谈。anan官方X：https://x.com/anan_mag/status/1859154722306798025",
+   "note": "还有增刊特别版，东启介、有泽樟太郎、甲斐翔真、松下优也四个人。2423号里四人各有单人采访，另外是查理组、劳拉组的双人对谈。",
    "status": "乐天图书商品目录确认",
    "origin": "2026.11.17补充",
    "dateKind": "发售日",
@@ -20420,7 +20538,13 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "anan官方X",
+     "https://x.com/anan_mag/status/1859154722306798025"
+    ]
+   ]
   },
   {
    "id": "mag_mc_82956306",
@@ -20520,7 +20644,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://tv-tokyo.imgix.net/txcms/media/release/content/c9/0d/9385f691788a79678d524adb9e64.jpg?auto=format,compress",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.tv-tokyo.co.jp/information/202411/4768.html",
      "asset": "5447a3d44f3782bb",
      "resolution": "3000 × 843"
@@ -20779,7 +20903,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://astage-ent.com/wp/wp-content/uploads/2024/12/IMG_6652ans2.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.astage-ent.com/stage-musical/i266546.html",
      "asset": "ecf4d145ca991cc8",
      "resolution": "600 × 400"
@@ -20808,7 +20932,7 @@ window.ARCHIVE = {
    "images": [
     {
      "url": "https://cdn.image.st-hatena.com/image/scale/508e95e26584d0b4d70413604096febc62102c40/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FM%2FMTJapan%2F20250110%2F20250110171457.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.musicaltheaterjapan.com/entry/2501-3",
      "asset": "6b7044b44863673f",
      "resolution": "1300 × 731"
@@ -20830,7 +20954,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://ranran-entame.com/ranran/102550.html",
-   "note": "两位查理的对谈，分前后两篇。后篇：https://ranran-entame.com/ranran/102572.html",
+   "note": "两位查理的对谈，分前后两篇。",
    "status": "",
    "origin": "2026.11.21补充",
    "dateKind": "发布日",
@@ -20851,7 +20975,13 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "后篇",
+     "https://ranran-entame.com/ranran/102572.html"
+    ]
+   ]
   },
   {
    "id": "e67",
@@ -20934,14 +21064,14 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://theatergirl.jp/?p=59201",
-   "note": "THEATER GIRL。 后编（2025-01-29）：https://theatergirl.jp/?p=59203",
+   "note": "THEATER GIRL的专访，后编2025年1月29日刊出。",
    "status": "发布方原文已定位",
    "origin": "公开检索补充",
    "dateKind": "文章发布日期（发布方元数据）",
    "images": [
     {
      "url": "https://theatergirl.jp/wp-content/uploads/2025/01/1119_キンキーブーツ-0030.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://theatergirl.jp/?p=59201",
      "asset": "49e4889f00c208ce",
      "resolution": "1200 × 800"
@@ -20950,7 +21080,13 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "文章",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "后编",
+     "https://theatergirl.jp/?p=59203"
+    ]
+   ]
   },
   {
    "id": "mag_sparkle59",
@@ -21261,7 +21397,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://ogimage.blog.st-hatena.com/6802418398513148452/6802418398529815452/1754977546",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://soundimagine.hatenablog.com/entry/2025/03/16/000000",
      "asset": "789f9f3bf62de45c",
      "resolution": "1200 × 630"
@@ -21446,7 +21582,7 @@ window.ARCHIVE = {
    "crew": "导演／编舞：杰里·米切尔",
    "key": "kinky",
    "url": "https://www.fujitv.co.jp/events/stage/kinkyboots/index.html",
-   "note": " 2024年6月21日主演发表当天，事务所官方X发布他来事务所的照片：https://x.com/WatanabeEnt/status/1804065936887943392",
+   "note": "2024年6月21日公布主演那天，事务所官方X发了他来事务所的照片。",
    "status": "",
    "origin": "",
    "dateKind": "作品首演日",
@@ -21636,7 +21772,13 @@ window.ARCHIVE = {
    "workRoma": "KINKY BOOTS",
    "roleName": "查理",
    "cardPhoto": "assets/img/ext/845ca0d0cc3fbe0b.jpg",
-   "cardPhotoBg": "55% 10% / auto 170%"
+   "cardPhotoBg": "55% 10% / auto 170%",
+   "links": [
+    [
+     "事务所官方X",
+     "https://x.com/WatanabeEnt/status/1804065936887943392"
+    ]
+   ]
   },
   {
    "id": "bro_202505",
@@ -21801,7 +21943,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": false,
    "url": "https://natalie.mu/stage/play/3241",
-   "note": "渡边娱乐25周年纪念音乐会，事务所艺人共同出演。 公演于2025年9月在BS富士电视放送（报道：https://natalie.mu/stage/news/638510）。",
+   "note": "渡边娱乐25周年纪念音乐会，事务所的艺人一起出演。2025年9月在BS富士播出。",
    "status": "已结束",
    "origin": "音乐自然 Natalie 公演资料",
    "dateKind": "day",
@@ -21841,6 +21983,12 @@ window.ARCHIVE = {
      "title": "事务所官方：音乐会后台花絮（INSPi 北拍摄）｜【WE25th】ワタナベ25thコンサート 裏側の様子を公開！",
      "url": "https://www.youtube.com/watch?v=rBB-3WZu0sk"
     }
+   ],
+   "links": [
+    [
+     "Natalie播出报道",
+     "https://natalie.mu/stage/news/638510"
+    ]
    ]
   },
   {
@@ -21869,7 +22017,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://www.tokai-tv.com/oppan/ogp.png",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.tokai-tv.com/oppan/",
      "asset": "557f1259b60bb978",
      "resolution": "1200 × 630"
@@ -22097,7 +22245,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://www.cottonclubjapan.co.jp/jp/sp/artists/keisuke-higashi/images/special_HigashiKeisuke.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://www.cottonclubjapan.co.jp/jp/sp/artists/keisuke-higashi/",
      "asset": "f141a6a0cde187e0",
      "resolution": "1600 × 2426"
@@ -22209,7 +22357,7 @@ window.ARCHIVE = {
    "crew": "导演：藤田俊太郎",
    "key": "jersey",
    "url": "https://www.tohostage.com/jersey/",
-   "note": "作品至9月30日，东启介本人的最终出演日须按分卡表；粉丝整理记9月29日。",
+   "note": "公演到9月30日，他本人的最后一场要看分卡表，一般记作9月29日。",
    "status": "",
    "origin": "",
    "dateKind": "作品首演日",
@@ -22294,7 +22442,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://natalie.mu/stage/news/634015",
-   "note": "オクタヴィア・レコード发行，2CD，收录2024年8月31日东京终场公演现场音源。 约90分钟。DISC1：Big Girls Don’t Cry、Beggin’、Can’t Take My Eyes Off Of You、銀色の道、Stand by Me、Route 66、明日があるさ、黄昏のビギン、また君に恋してる、ACT SHOW、September；DISC2：Twilight Zone/Twilight Tone、グッド・ナイト・ベイビー、You Are Everything、夢で逢えたら、アイドル、Yesterday、恋のダイヤル6700、Who Loves You、Bohemian Rhapsody、I Want You Back、Habit、夜空ノムコウ。亚马逊：https://www.amazon.co.jp/dp/B0FKBN1S6M",
+   "note": "オクタヴィア・レコード发行，2CD，收的是2024年8月31日东京终场的现场录音，约90分钟。DISC1：Big Girls Don’t Cry、Beggin’、Can’t Take My Eyes Off Of You、銀色の道、Stand by Me、Route 66、明日があるさ、黄昏のビギン、また君に恋してる、ACT SHOW、September；DISC2：Twilight Zone/Twilight Tone、グッド・ナイト・ベイビー、You Are Everything、夢で逢えたら、アイドル、Yesterday、恋のダイヤル6700、Who Loves You、Bohemian Rhapsody、I Want You Back、Habit、夜空ノムコウ。",
    "status": "发布方原文已定位",
    "origin": "2026.11.18补充",
    "dateKind": "发售／配信日",
@@ -22436,7 +22584,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": false,
    "url": "https://natalie.mu/stage/play/3962",
-   "note": "嘉宾出演（日替）；以官方公告为准。",
+   "note": "嘉宾出演，每天的嘉宾不同。",
    "status": "已结束",
    "origin": "音乐自然 Natalie 公演资料",
    "dateKind": "day",
@@ -22536,7 +22684,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://masaaki-fujioka.com/assets/fujiokamasaaki/ogp.png",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://masaaki-fujioka.com/contents/965414",
      "asset": "fcbbaad8ee9613da",
      "resolution": "1200 × 630"
@@ -22563,7 +22711,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://kaidankagura.wixsite.com/sumu2025",
-   "note": "新宿シアターモリエール，全公演2025年11月12日–16日。东启介出演11月13日（木）连续两场：⑤15:30 东启介×湖月わたる、⑥19:00 东启介×咲妃みゆ。企划・演出朴璐美，原作・脚本藤泽文翁，约60分钟。之后有付费配信：前半5场（含⑤东启介×湖月）2025年12月27日起、后半5场（含⑥东启介×咲妃）2026年1月3日起，各限时1周（ZAIKO），另有24小时“见逃し”票（已结束）。日程：https://spice.eplus.jp/articles/341145 ；官方X：https://x.com/kaidankagura",
+   "note": "新宿シアターモリエール，2025年11月12日–16日。他在11月13日（四）连演两场：⑤15:30和湖月わたる，⑥19:00和咲妃みゆ。企划・演出朴璐美，原作・脚本藤泽文翁，一场大约60分钟。后来有付费配信：含⑤的前半5场2025年12月27日起、含⑥的后半5场2026年1月3日起，各看一周（ZAIKO），另外还有24小时的补看票（已结束）。",
    "status": "",
    "origin": "",
    "dateKind": "本人出演日",
@@ -22602,7 +22750,17 @@ window.ARCHIVE = {
    ],
    "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "SPICE日程",
+     "https://spice.eplus.jp/articles/341145"
+    ],
+    [
+     "官方X",
+     "https://x.com/kaidankagura"
+    ]
+   ]
   },
   {
    "id": "bro_202512",
@@ -22731,7 +22889,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://bs.tbs.co.jp/utsukushii/archives/arch260204.html",
-   "note": "21:00，BS-TBS；公开节目页。",
+   "note": "BS-TBS，晚上9点。",
    "status": "",
    "origin": "补充检索",
    "dateKind": "节目播出日",
@@ -22745,7 +22903,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://bs.tbs.co.jp/utsukushii/img/common/ogp.png",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://bs.tbs.co.jp/utsukushii/archives/arch260204.html",
      "asset": "7e0afb85b71c632a",
      "resolution": "1200 × 630"
@@ -23029,7 +23187,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://bluelock-movie.jp/assets/img/ogp_image3.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://bluelock-movie.jp/",
      "asset": "37a94da506481fff",
      "resolution": "1200 × 630"
@@ -24240,7 +24398,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://televi-kun.net/wp/book_archive/1152/",
-   "note": "关联作品刊物：十二支同盟、角色关系与骑士资料特集。官网目录未列东启介本人专访。",
+   "note": "《麦斯》的特集号，有十二支同盟、角色关系和骑士资料。目录上没写他的单独专访。",
    "status": "发行方资料确认",
    "origin": "原始发布页",
    "dateKind": "发售日",
@@ -24433,7 +24591,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://www.stage-toukenranbu.jp/wp-content/themes/touken_2021/assets/og/hiden4_ogp.jpg",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://stage-toukenranbu.jp/stage/",
      "asset": "9786558cbccb766f",
      "resolution": "1200 × 630"
@@ -24861,7 +25019,7 @@ window.ARCHIVE = {
     },
     {
      "url": "https://prcdn.freetls.fastly.net/release_image/6568/3537/6568-3537-1eddf834bf77b7f27dc01c1fd0d3bd19-3900x2600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-     "caption": "文章配图",
+     "caption": "报道照片",
      "source": "https://prtimes.jp/main/html/rd/p/000003537.000006568.html",
      "asset": "b4ccb520b19a2bb1",
      "resolution": "1890 × 1260"

@@ -12,7 +12,7 @@
   if(top)top.innerHTML=Object.entries(paths).map(([k,u])=>`<a href="${u}"${current===k?' aria-current="page"':''}>${labels[k]}</a>`).join('')+'<a href="list.html?g=all">演艺年表</a><a href="blog.html"'+(page==='blog'?' aria-current="page"':'')+'>博客存档</a>';
   const icons={home:'<path d="M3 11 12 4l9 7M6 9v11h12V9M10 20v-6h4v6"/>',now:'<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 11h16"/>',works:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>',goods:'<path d="M5 8h14l1 12H4zM9 8V6a3 3 0 0 1 6 0v2"/>',more:'<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>'};
   const nav=document.createElement('nav');nav.className='mobile-nav';nav.setAttribute('aria-label','主要导航');
-  nav.innerHTML=['home','now','works','goods','more'].map(k=>k==='more'?`<button type="button" aria-label="更多资料入口" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[k]}</svg><span>更多</span></button>`:`<a href="${paths[k]}"${current===k?' aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${icons[k]}</svg><span>${k==='goods'?'收藏':labels[k]}</span></a>`).join('');
+  nav.innerHTML=['home','now','works','goods','more'].map(k=>k==='more'?`<button type="button" aria-label="更多入口" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[k]}</svg><span>更多</span></button>`:`<a href="${paths[k]}"${current===k?' aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${icons[k]}</svg><span>${k==='goods'?'收藏':labels[k]}</span></a>`).join('');
   document.body.append(nav);
   const dialog=document.createElement('dialog');dialog.className='archive-menu';dialog.setAttribute('aria-labelledby','archive-menu-title');
   const menuGroups=[
@@ -44,7 +44,7 @@
       ['官方渠道','本人账号与FC入口',paths.about+'#links']
     ]]
   ];
-  dialog.innerHTML='<h2 id="archive-menu-title">更多</h2><p class="menu-intro">按想找的资料进入</p>'+menuGroups.map(([title,links])=>'<section class="menu-group"><h3>'+esc(title)+'</h3><div class="menu-links">'+links.map(([t,d,u])=>`<a href="${u}">${esc(t)}<small>${esc(d)}</small></a>`).join('')+'</div></section>').join('')+'<button class="menu-close" type="button">关闭</button>';
+  dialog.innerHTML='<h2 id="archive-menu-title">更多</h2><p class="menu-intro">想找什么，从这里进</p>'+menuGroups.map(([title,links])=>'<section class="menu-group"><h3>'+esc(title)+'</h3><div class="menu-links">'+links.map(([t,d,u])=>`<a href="${u}">${esc(t)}<small>${esc(d)}</small></a>`).join('')+'</div></section>').join('')+'<button class="menu-close" type="button">关闭</button>';
   document.body.append(dialog);
   const more=nav.querySelector('button');
   more.onclick=()=>{dialog.showModal();more.setAttribute('aria-expanded','true')};
