@@ -4271,14 +4271,7 @@ window.ARCHIVE = {
    "status": "乐天图书商品目录确认",
    "origin": "2026.11.17补充",
    "dateKind": "发售日",
-   "images": [
-    {
-     "url": "https://img.fujisan.co.jp/images/products/backnumbers/1507612_l.jpg",
-     "caption": "封面",
-     "source": "https://www.fujisan.co.jp/product/2475/b/1507612/",
-     "asset": "xc747f1e32cded092"
-    }
-   ],
+   "images": [],
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
