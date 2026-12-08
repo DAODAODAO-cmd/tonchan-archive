@@ -24809,6 +24809,36 @@ window.ARCHIVE = {
    "playlistLinks": []
   },
   {
+   "id": "mag_televikun2701",
+   "date": "2026-11-27",
+   "end": "",
+   "category": "杂志",
+   "title": "《てれびくん》2027年1月号",
+   "japanese": "てれびくん 2027年1月号",
+   "role": "《假面骑士麦斯》关联刊物",
+   "crew": "",
+   "key": "",
+   "url": "https://televi-kun.net/wp/book_archive/1162/",
+   "note": "小学馆的儿童特摄杂志正刊，2,090日元（含税）。封面主打麦斯的两个新形态；附录有《麦斯》超立体图鉴，收录麦斯和十二支同盟的骑士。另外还有宝可梦、哥斯拉、勇者斗恶龙等附录，一共7种。",
+   "status": "",
+   "origin": "2026.12.08补充",
+   "dateKind": "发售日",
+   "images": [
+    {
+     "url": "https://televi-kun.net/wp/wp-content/uploads/2026/11/20261126035816-scaled.jpg",
+     "caption": "封面",
+     "source": "https://televi-kun.net/wp/book_archive/1162/",
+     "asset": "xa25af42dbed5e483",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "pending": false,
+   "kind": "活动／作品",
+   "playlistLinks": [],
+   "links": []
+  },
+  {
    "id": "u_mayu_day1",
    "date": "2026-11-29",
    "end": "",
@@ -45702,7 +45732,8 @@ window.ARCHIVE = {
   "xd3a941ff76025cd2": "assets/img/ext/d3a941ff76025cd2.jpg",
   "xabc5878c84aee319": "assets/img/ext/abc5878c84aee319.jpg",
   "x088d1677b1bf9481": "assets/img/ext/088d1677b1bf9481.jpg",
-  "xchayapuzzlecard": "assets/img/ext/chaya-puzzle-card.jpg"
+  "xchayapuzzlecard": "assets/img/ext/chaya-puzzle-card.jpg",
+  "xa25af42dbed5e483": "assets/img/ext/a25af42dbed5e483.jpg"
  },
  "biliLeads": [
   {
