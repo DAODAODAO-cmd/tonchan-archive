@@ -15198,6 +15198,13 @@ window.ARCHIVE = {
    "dateKind": "文章发布日期",
    "images": [
     {
+     "url": "https://matisowa.jp/wp-content/uploads/2023/02/higashi_026_01-scaled.jpg",
+     "caption": "这期的东启介",
+     "source": "https://matisowa.jp/1569/",
+     "asset": "xc95387684f4dc769",
+     "resolution": ""
+    },
+    {
      "url": "https://matisowa.jp/wp-content/uploads/2023/02/higashi_23sam_0206.jpg",
      "caption": "2023年连载题图（东启介）",
      "source": "https://matisowa.jp/1569/",
@@ -15211,13 +15218,6 @@ window.ARCHIVE = {
      "source": "https://www.youtube.com/watch?v=EcMsPSkyTgM",
      "asset": "x292fcc7db5551fde",
      "resolution": ""
-    },
-    {
-     "url": "https://matisowa.jp/wp-content/uploads/2023/02/higashi_026_01-scaled.jpg",
-     "caption": "报道照片",
-     "source": "https://matisowa.jp/1569/",
-     "asset": "xc95387684f4dc769",
-     "resolution": ""
     }
    ],
    "videos": [
@@ -15229,7 +15229,7 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "文章",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/ext/chokatsu-2023-p.jpg"
+   "cardPhoto": "assets/img/ext/c95387684f4dc769.jpg"
   },
   {
    "id": "nat_pp_entas23",
