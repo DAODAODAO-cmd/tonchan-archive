@@ -4761,9 +4761,19 @@ window.HUB = {
      "hiddenFromCharacterCatalogue": true
     },
     {
-     "t": "个人生写真",
-     "img": "assets/img/ext/3d1d84418aa7352b.jpg",
-     "href": "assets/img/ext/3d1d84418aa7352b.jpg",
+     "t": "个人生写真 A",
+     "img": "assets/img/ext/f76587e106707eee.jpg",
+     "href": "assets/img/ext/f76587e106707eee.jpg",
+     "id": "hiden-4333",
+     "group": "角色款",
+     "note": "刀剑男士各有 A、B 两版，每版为 L 判两枚组；全系列共 26 款。",
+     "source": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4333",
+     "price": "400日元（含税）"
+    },
+    {
+     "t": "个人生写真 B",
+     "img": "assets/img/ext/324a3d0b01a7a1c2.jpg",
+     "href": "assets/img/ext/324a3d0b01a7a1c2.jpg",
      "id": "hiden-4333",
      "group": "角色款",
      "note": "刀剑男士各有 A、B 两版，每版为 L 判两枚组；全系列共 26 款。",
@@ -4772,8 +4782,8 @@ window.HUB = {
     },
     {
      "t": "刀帐生写真",
-     "img": "assets/img/ext/c8515b5652fcd27f.jpg",
-     "href": "assets/img/ext/c8515b5652fcd27f.jpg",
+     "img": "assets/img/ext/6064076aaf313d46.jpg",
+     "href": "assets/img/ext/6064076aaf313d46.jpg",
      "id": "hiden-4329",
      "group": "角色款",
      "note": "L 判两枚组，全系列 13 款。",
@@ -4823,8 +4833,8 @@ window.HUB = {
     },
     {
      "t": "祝装亚克力立牌（半身）",
-     "img": "assets/img/ext/499b92bcd576b80b.jpg",
-     "href": "assets/img/ext/499b92bcd576b80b.jpg",
+     "img": "assets/img/ext/c03c8591e6e33be9.jpg",
+     "href": "assets/img/ext/c03c8591e6e33be9.jpg",
      "id": "hiden-4610",
      "group": "大阪追加",
      "note": "祝装版半身立牌，可选角色，全13款；本体约55×85mm，底座约50×50mm。",
@@ -4833,8 +4843,8 @@ window.HUB = {
     },
     {
      "t": "个人生写真（大阪追加款）",
-     "img": "assets/img/ext/96a4ad7ce94a1457.jpg",
-     "href": "assets/img/ext/96a4ad7ce94a1457.jpg",
+     "img": "assets/img/ext/bc17d9b606f7c6fe.jpg",
+     "href": "assets/img/ext/bc17d9b606f7c6fe.jpg",
      "id": "hiden-4609",
      "group": "大阪追加",
      "note": "L判两枚组，全13款。涉及剧情，官方商品图打了码。",
@@ -4843,8 +4853,8 @@ window.HUB = {
     },
     {
      "t": "亚克力立牌（全身，大阪追加款）",
-     "img": "assets/img/ext/7ae0242119bd3365.jpg",
-     "href": "assets/img/ext/7ae0242119bd3365.jpg",
+     "img": "assets/img/ext/42bb5fa8913ca3dc.jpg",
+     "href": "assets/img/ext/42bb5fa8913ca3dc.jpg",
      "id": "hiden-4608",
      "group": "大阪追加",
      "note": "全13款；本体约40×100mm，底座约50×70mm。涉及剧情，官方图打码。",
@@ -4853,8 +4863,8 @@ window.HUB = {
     },
     {
      "t": "亚克力立牌（半身，大阪追加款）",
-     "img": "assets/img/ext/7c9ad1c07e228e7c.jpg",
-     "href": "assets/img/ext/7c9ad1c07e228e7c.jpg",
+     "img": "assets/img/ext/45230bc19b901045.jpg",
+     "href": "assets/img/ext/45230bc19b901045.jpg",
      "id": "hiden-4607",
      "group": "大阪追加",
      "note": "全13款；本体约55×85mm，底座约50×50mm。涉及剧情，官方图打码。",
@@ -4903,8 +4913,8 @@ window.HUB = {
     },
     {
      "t": "亚克力立牌",
-     "img": "assets/img/ext/b8177270691f284c.jpg",
-     "href": "assets/img/ext/b8177270691f284c.jpg",
+     "img": "assets/img/ext/bd5c7d440d1f16a8.jpg",
+     "href": "assets/img/ext/bd5c7d440d1f16a8.jpg",
      "id": "hiden-4315",
      "group": "角色款",
      "note": "可选角色款，全 13 款；本体约 55×85mm，底座约 50×50mm。",
@@ -4912,9 +4922,19 @@ window.HUB = {
      "price": "1,200日元（含税）"
     },
     {
-     "t": "变换卡 A／B",
-     "img": "assets/img/hiden-goods/4313.jpg",
-     "href": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4313",
+     "t": "变换卡 A",
+     "img": "assets/img/ext/055dbed9c1fdbbab.jpg",
+     "href": "assets/img/ext/055dbed9c1fdbbab.jpg",
+     "id": "hiden-4313",
+     "group": "角色款",
+     "note": "各角色有 A、B 两版，全系列 26 款；约 100×146mm。",
+     "source": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4313",
+     "price": "700日元（含税）"
+    },
+    {
+     "t": "变换卡 B",
+     "img": "assets/img/ext/2855197679f03121.jpg",
+     "href": "assets/img/ext/2855197679f03121.jpg",
      "id": "hiden-4313",
      "group": "角色款",
      "note": "各角色有 A、B 两版，全系列 26 款；约 100×146mm。",
@@ -4923,8 +4943,8 @@ window.HUB = {
     },
     {
      "t": "编成画面钥匙扣",
-     "img": "assets/img/hiden-goods/4311.jpg",
-     "href": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4311",
+     "img": "assets/img/ext/3b67a97c4c3d7d29.jpg",
+     "href": "assets/img/ext/3b67a97c4c3d7d29.jpg",
      "id": "hiden-4311",
      "group": "角色款",
      "note": "编成画面风设计，附钢丝环；全 13 款，约 39×100mm。",
@@ -4943,8 +4963,8 @@ window.HUB = {
     },
     {
      "t": "丝带围巾",
-     "img": "assets/img/hiden-goods/4307.jpg",
-     "href": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4307",
+     "img": "assets/img/ext/19a795d2556412a6.jpg",
+     "href": "assets/img/ext/19a795d2556412a6.jpg",
      "id": "hiden-4307",
      "group": "角色款",
      "note": "角色配色款，全 13 款；聚酯材质，约 75×1100mm。",
@@ -4964,8 +4984,8 @@ window.HUB = {
     },
     {
      "t": "角色挂饰",
-     "img": "assets/img/hiden-goods/4303.jpg",
-     "href": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4303",
+     "img": "assets/img/ext/4cd9f30d65efde99.jpg",
+     "href": "assets/img/ext/4cd9f30d65efde99.jpg",
      "id": "hiden-4303",
      "group": "角色款",
      "note": "含金属、亚克力及流苏部件，全 13 款；流苏全长约 100mm。",
@@ -5006,8 +5026,8 @@ window.HUB = {
     },
     {
      "t": "燭台切套组",
-     "img": "assets/img/ext/b734089501b02d9e.jpg",
-     "href": "assets/img/ext/b734089501b02d9e.jpg",
+     "img": "assets/img/ext/e285bec031a4b119.jpg",
+     "href": "assets/img/ext/e285bec031a4b119.jpg",
      "id": "hiden-4287",
      "group": "通贩套组",
      "note": "烛台切光忠角色套组，仅限通贩；会场不售。含单品款、套组限定商品及特典。",
@@ -6070,8 +6090,8 @@ window.HUB = {
    "items": [
     {
      "t": "烫金个人生写真",
-     "img": "assets/img/ext/8176a1e302ef60d0.jpg",
-     "href": "assets/img/ext/8176a1e302ef60d0.jpg"
+     "img": "assets/img/ext/89fb32c3db9858de.jpg",
+     "href": "assets/img/ext/89fb32c3db9858de.jpg"
     },
     {
      "t": "刀帐生写真",
