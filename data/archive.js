@@ -2744,7 +2744,7 @@ window.ARCHIVE = {
     }
    ],
    "videos": [],
-   "pending": true,
+   "pending": false,
    "kind": "活动／作品",
    "playlistLinks": []
   },
@@ -7263,7 +7263,7 @@ window.ARCHIVE = {
     }
    ],
    "videos": [],
-   "pending": true,
+   "pending": false,
    "kind": "活动／作品",
    "playlistLinks": []
   },
@@ -10306,17 +10306,24 @@ window.ARCHIVE = {
    "date": "2020-12-16",
    "end": "",
    "category": "杂志",
-   "title": "《月刊ザテレビジョン》新春特大号（2021年2月号）｜写真",
+   "title": "《月刊ザテレビジョン》新春特大号（2021年2月号）｜写真页",
    "japanese": "月刊ザテレビジョン 2021年2月号",
    "role": "",
    "crew": "",
    "key": false,
    "url": "https://prtimes.jp/main/html/rd/p/000007896.000007006.html",
-   "note": "电子版还多加了他的写真页。",
+   "note": "2020年12月16日发售，封面是关8。有他的写真页，电子版还多加了几页。同一期还有《我家女儿交不到男朋友!!》菅野美穗和滨边美波的专题。",
    "status": "",
    "origin": "PR TIMES",
    "dateKind": "day",
    "images": [
+    {
+     "url": "https://cdn.kdkw.jp/cover_1000/322002/322002001569.webp",
+     "caption": "封面",
+     "source": "https://www.kadokawa.co.jp/product/322002001569/",
+     "asset": "xee4572a1b8d67fbd",
+     "resolution": "783 × 1000"
+    },
     {
      "url": "https://prtimes.jp/i/7006/7896/resize/d7006-7896-629999-0.jpg",
      "caption": "新闻稿照片",
@@ -10326,36 +10333,13 @@ window.ARCHIVE = {
     }
    ],
    "videos": [],
-   "kind": "magazine"
-  },
-  {
-   "id": "mag_mc_51489420",
-   "date": "2020-12-16",
-   "end": "",
-   "category": "杂志",
-   "title": "《月刊ザテレビジョン》2021年2月号｜东启介写真页",
-   "japanese": "月刊ザテレビジョン 首都圏版 2021年2月号",
-   "role": "",
-   "crew": "",
-   "key": "",
-   "url": "https://www.kadokawa.co.jp/product/322002001569/",
-   "note": "2020年12月16日发售，封面关8。有东启介的写真页，电子版还加了页数。同一期有《我家女儿交不到男朋友!!》菅野美穗和滨边美波的专题。",
-   "status": "",
-   "origin": "2026.11.17补充",
-   "dateKind": "发售期（约）",
-   "images": [
-    {
-     "url": "https://cdn.kdkw.jp/cover_1000/322002/322002001569.webp",
-     "caption": "封面",
-     "source": "https://www.kadokawa.co.jp/product/322002001569/",
-     "asset": "xee4572a1b8d67fbd",
-     "resolution": "783 × 1000"
-    }
-   ],
-   "videos": [],
-   "pending": true,
-   "kind": "活动／作品",
-   "playlistLinks": []
+   "kind": "magazine",
+   "links": [
+    [
+     "角川商品页",
+     "https://www.kadokawa.co.jp/product/322002001569/"
+    ]
+   ]
   },
   {
    "id": "bro_202101",
@@ -10883,8 +10867,8 @@ window.ARCHIVE = {
    "role": "",
    "crew": "",
    "key": "",
-   "url": "",
-   "note": "",
+   "url": "https://jisin.jp/entertainment/interview/1953466/",
+   "note": "《我家女儿交不到男朋友!!》播出期间的采访。演整骨师渉周一，是编剧北川悦吏子照着他写的角色，他说自己和渉一样直来直去、温柔。3月要演《身在高地》的Benny，第一次挑战rap。受去年个人音乐会启发，想唱各种类型的歌、自己作曲，也想先让更多人记住自己的名字。",
    "status": "",
    "origin": "2026.11.17补充",
    "dateKind": "发售期（约）",
@@ -10898,7 +10882,7 @@ window.ARCHIVE = {
     }
    ],
    "videos": [],
-   "pending": true,
+   "pending": false,
    "kind": "活动／作品",
    "playlistLinks": []
   },
@@ -10912,8 +10896,8 @@ window.ARCHIVE = {
    "role": "",
    "crew": "",
    "key": "",
-   "url": "",
-   "note": "",
+   "url": "https://fujinkoron.jp/articles/-/3294",
+   "note": "他说在演员培训班时一直被说演技弱，于是把唱歌当成自己的武器，走上音乐剧这条路。编剧北川悦吏子在舞台上听过他的声音，给了他《我家女儿交不到男朋友!!》里被母女俩同时喜欢的整骨师一角，他说压力很大。摄影：小林ばく。",
    "status": "",
    "origin": "2026.11.17补充",
    "dateKind": "发售期（约）",
@@ -10927,9 +10911,15 @@ window.ARCHIVE = {
     }
    ],
    "videos": [],
-   "pending": true,
+   "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "妇人公论网站采访",
+     "https://fujinkoron.jp/articles/-/3491"
+    ]
+   ]
   },
   {
    "id": "tv_toppa210225",
@@ -10976,7 +10966,7 @@ window.ARCHIVE = {
    "key": "",
    "url": "https://www.bilibili.com/video/BV1tU4y1p7JS/",
    "note": "B站有人搬运了“20210226 ZIP 东启介部分”，大约5分钟。那时他正在演日テレ水剧《我家女儿交不到男朋友!!》。",
-   "status": "发布方原文已定位",
+   "status": "",
    "origin": "2026.11.19补充",
    "dateKind": "放送日（据搬运标题）",
    "images": [
@@ -10994,7 +10984,7 @@ window.ARCHIVE = {
      "url": "https://www.bilibili.com/video/BV1tU4y1p7JS/"
     }
    ],
-   "pending": true,
+   "pending": false,
    "kind": "活动／作品",
    "playlistLinks": [],
    "sub": "综艺"
@@ -13244,7 +13234,7 @@ window.ARCHIVE = {
     }
    ],
    "videos": [],
-   "pending": true,
+   "pending": false,
    "kind": "活动／作品",
    "playlistLinks": []
   },
@@ -15022,7 +15012,7 @@ window.ARCHIVE = {
     }
    ],
    "videos": [],
-   "pending": true,
+   "pending": false,
    "kind": "活动／作品",
    "playlistLinks": []
   },
