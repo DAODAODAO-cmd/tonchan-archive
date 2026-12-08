@@ -4307,19 +4307,25 @@ window.HUB = {
   },
   {
    "id": "we_bromide_all",
-   "date": "2026-11-01",
+   "date": "2026-12-01",
    "title": "WE官方生写真 历月一览",
    "status": "已结束",
    "price": "每月4张一套（L判）",
-   "image": "assets/img/ext/e65e91da7c009505.jpg",
+   "image": "assets/img/ext/8db4843f4c3acdf5.jpg",
    "points": [
-    "7net官方商品图，每月一张四张合拍，共73个月",
-    "不是每个月都有他：2026年10月阵容里没有他",
-    "点小图看大图"
+    "7net官方商品图，每月一张四张合拍，2016年10月到2026年12月一共74期",
+    "2026年12月是最后一期，这期印了感谢留言",
+    "不是每个月都有他：2026年10月那期就没有他"
    ],
    "url": "list.html?g=goods",
    "publisher": "WE SHOP／ワタナベ商店",
    "items": [
+    {
+     "t": "2026.12",
+     "img": "assets/img/ext/8db4843f4c3acdf5.jpg",
+     "href": "assets/img/ext/8db4843f4c3acdf5.jpg",
+     "detailUrl": "detail.html?id=bro_202612"
+    },
     {
      "t": "2026.11",
      "img": "assets/img/ext/e65e91da7c009505.jpg",
