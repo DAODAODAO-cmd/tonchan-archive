@@ -558,35 +558,6 @@ window.ARCHIVE = {
    ]
   },
   {
-   "id": "mag_rm_59553811",
-   "date": "2014-10",
-   "end": "",
-   "category": "杂志",
-   "title": "《月刊Cheek》2014年11月号",
-   "japanese": "月刊Cheek 2014年11月号",
-   "role": "",
-   "crew": "",
-   "key": "",
-   "url": "",
-   "note": "",
-   "status": "",
-   "origin": "2026.11.17补充",
-   "dateKind": "发售期（约）",
-   "images": [
-    {
-     "url": "https://tshop.r10s.jp/booksdream/cabinet/racoon_332/b00net6e54.jpg?_ex=500x500",
-     "caption": "封面",
-     "source": "",
-     "asset": "x8dfcda575ef2c976",
-     "resolution": ""
-    }
-   ],
-   "videos": [],
-   "pending": true,
-   "kind": "活动／作品",
-   "playlistLinks": []
-  },
-  {
    "end": "2014-10-24",
    "crew": "",
    "key": "",
@@ -8205,35 +8176,6 @@ window.ARCHIVE = {
    "videos": [],
    "kind": "bromide",
    "end": ""
-  },
-  {
-   "id": "s158",
-   "date": "2019-09-03",
-   "end": "",
-   "category": "广播／音声",
-   "title": "《Radio iNEWS》",
-   "japanese": "ラジオiNEWS",
-   "role": "当期主持：东启介",
-   "crew": "",
-   "key": "",
-   "url": "https://twfan.net/user/923437529428197376/old/2",
-   "note": "18:15–19:00。",
-   "status": "官方推文存档线索",
-   "origin": "补充检索",
-   "dateKind": "节目播出日",
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/EDh2dBlVUAEpqXm.jpg",
-     "caption": "节目官方推特图",
-     "source": "https://pbs.twimg.com/media/EDh2dBlVUAEpqXm.jpg",
-     "asset": "xe200478df6871bc4",
-     "resolution": ""
-    }
-   ],
-   "videos": [],
-   "pending": true,
-   "kind": "音声",
-   "playlistLinks": []
   },
   {
    "id": "bro_201910",
@@ -16238,42 +16180,6 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "文章",
-   "playlistLinks": []
-  },
-  {
-   "id": "mag_rm_64080758",
-   "date": "2023-07-03",
-   "end": "",
-   "category": "杂志",
-   "title": "《TV指南PLUS》vol.51",
-   "japanese": "TVガイドPLUS vol.51",
-   "role": "",
-   "crew": "",
-   "key": "",
-   "url": "",
-   "note": "",
-   "status": "",
-   "origin": "2026.11.17补充",
-   "dateKind": "发售日",
-   "images": [
-    {
-     "url": "https://m.media-amazon.com/images/I/61TL27fNPUL.jpg",
-     "caption": "封面",
-     "source": "",
-     "asset": "x0a27d24f035726e5",
-     "resolution": ""
-    },
-    {
-     "url": "https://tshop.r10s.jp/book/cabinet/6466/9784867016466_1_3.jpg?downsize=600:*",
-     "caption": "封面",
-     "source": "",
-     "asset": "xfecdb87218693ba6",
-     "resolution": ""
-    }
-   ],
-   "videos": [],
-   "pending": true,
-   "kind": "活动／作品",
    "playlistLinks": []
   },
   {
