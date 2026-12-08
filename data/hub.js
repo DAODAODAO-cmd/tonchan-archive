@@ -247,7 +247,8 @@ window.HUB = {
    "tag": "SNS",
    "title": "本人X：刀舞《陽伝》大阪首日顺利结束",
    "text": "谢谢来看戏的大家，说“大阪终于开始了，让你们久等了”，之后每一场都会好好演。",
-   "url": "https://x.com/keisuke_higashi/status/2129551561328345315"
+   "url": "https://x.com/keisuke_higashi/status/2129551561328345315",
+   "event": "u_kiseki_os1"
   },
   {
    "date": "2026-12-06",
