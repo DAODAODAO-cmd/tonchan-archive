@@ -4371,7 +4371,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "",
-   "note": "Ray 2017年9月号，封面是白石麻衣。",
+   "note": "2.5次元舞台演员特辑，鈴木拡樹、北村諒、植田圭輔、染谷俊之、宮崎秋人、东启介、小澤廉、松田凌八个人登场。封面是白石麻衣。",
    "status": "",
    "origin": "2026.11.17补充",
    "dateKind": "发售日",
@@ -4385,9 +4385,15 @@ window.ARCHIVE = {
     }
    ],
    "videos": [],
-   "pending": true,
+   "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "Ray编辑部官方X",
+     "https://x.com/mag_ray/status/887927923541286913"
+    ]
+   ]
   },
   {
    "id": "pr_starcre5",
@@ -6085,7 +6091,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "",
-   "note": "鈴木拡樹・太田基裕完全SPECIAL。",
+   "note": "鈴木拡樹・太田基裕完全SPECIAL。书里的“时代を作る俳優たちの声”大特集有他，同期还有北园涼、荒木宏文、赤澤遼太郎等。",
    "status": "",
    "origin": "2026.11.17补充",
    "dateKind": "发售日",
@@ -6099,7 +6105,7 @@ window.ARCHIVE = {
     }
    ],
    "videos": [],
-   "pending": true,
+   "pending": false,
    "kind": "活动／作品",
    "playlistLinks": []
   },
