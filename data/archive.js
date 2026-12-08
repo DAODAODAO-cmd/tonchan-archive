@@ -24086,10 +24086,6 @@ window.ARCHIVE = {
      "url": "https://www.youtube.com/watch?v=ZIDtxK5c_3w"
     },
     {
-     "title": "第13集《斬って回せ！両刃の剣！》完整版（B站中字）｜【中日字幕13/完整】麦斯强化武器首战！羊犬双打&鸡小弟变身！麦斯第13集《劈斩回转吧！双刃之剑！》",
-     "url": "https://www.bilibili.com/video/BV1XyCNzfEVU/"
-    },
-    {
      "title": "宣传影像合集，含红猫（华武利）介绍十二支骑士的PV（B站中字）｜【中日字幕】麦斯兔升华先行公开！十二支用了稀人的冷冻睡眠！前代麦斯新台词！红猫大人的十二支骑士介绍PV",
      "url": "https://www.bilibili.com/video/BV1PECNzmEUm/"
     },
@@ -24222,14 +24218,6 @@ window.ARCHIVE = {
     {
      "title": "【新番組】「仮面ライダーマイス」スペシャルティザー！",
      "url": "https://www.nicovideo.jp/watch/sm46625219"
-    },
-    {
-     "title": "第1话《十二支的故事》B站中字｜【中日字幕01-EX】麦斯衍生剧 十二支十色 第1集 十二生肖的故事",
-     "url": "https://www.bilibili.com/video/BV1cw1NzjEmX/"
-    },
-    {
-     "title": "第7话《完美男友检定～岭高华武利篇～》B站中字｜【中日字幕07-EX】麦斯十二支十色 第7集 完美男神测验 岭高华武利篇",
-     "url": "https://www.bilibili.com/video/BV1Da1az6ESt/"
     },
     {
      "title": "十二支小剧场5–8（个人汉化，B站）｜[个人汉化]假面骑士麦斯 十二支小剧场5~8",
@@ -39212,6 +39200,1295 @@ window.ARCHIVE = {
    "asset": "xac16ff36189f152e",
    "duration": "27:22",
    "available": true
+  },
+  {
+   "id": "BV1Bs411z78R",
+   "title": "正片＋making＋日替（B站搬运）",
+   "channel": "鬼邪高总长中毒ing",
+   "type": "幕后／拍摄",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1Bs411z78R/",
+   "source": "https://www.bilibili.com/video/BV1Bs411z78R/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/bcc6e61bf0042a9db231b2eca8ddaddcfb3ca325.jpg",
+   "uploadDate": "2016-04-11",
+   "duration": "318:39",
+   "years": [
+    "2016"
+   ],
+   "dateLabel": "2016.04.11 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV15E41187rg",
+   "title": "《あくP 秘密の座談怪》第5段（B站搬运）",
+   "channel": "碳酸水汽",
+   "type": "采访／发布会",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV15E41187rg/",
+   "source": "https://www.bilibili.com/video/BV15E41187rg/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/e7dd05226284c96fc1710ef3269ce55b19e8ca8b.jpg",
+   "uploadDate": "2019-10-31",
+   "duration": "58:20",
+   "years": [
+    "2019"
+   ],
+   "dateLabel": "2019.10.31 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1bs411k73o",
+   "title": "BS富士《JapaconWonderland》刀ミュ＆刀ステ特别篇 2016.8.15（中字，B站）",
+   "channel": "手癌组",
+   "type": "节目／其他",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1bs411k73o/",
+   "source": "https://www.bilibili.com/video/BV1bs411k73o/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/e113d98438867305c372a0ba66b46dca3b50ce69.jpg",
+   "uploadDate": "2016-08-21",
+   "duration": "17:21",
+   "years": [
+    "2016"
+   ],
+   "dateLabel": "2016.08.21 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1ys41147qQ",
+   "title": "舞台片段（B站搬运）",
+   "channel": "君影相思",
+   "type": "节目／其他",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1ys41147qQ/",
+   "source": "https://www.bilibili.com/video/BV1ys41147qQ/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/8abfe902066b70a159ef112610442f7dea0a5b7e.jpg",
+   "uploadDate": "2016-10-18",
+   "duration": "7:12",
+   "years": [
+    "2016"
+   ],
+   "dateLabel": "2016.10.18 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1Yx411r7hi",
+   "title": "再演 CM（B站搬运）",
+   "channel": "Vvvvvvvise",
+   "type": "预告／宣传",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1Yx411r7hi/",
+   "source": "https://www.bilibili.com/video/BV1Yx411r7hi/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/1ef10d9f28090bcc7d907fb98f67a40b0392f3e7.jpg",
+   "uploadDate": "2017-03-17",
+   "duration": "3:00",
+   "years": [
+    "2017"
+   ],
+   "dateLabel": "2017.03.17 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1Kx41127Ad",
+   "title": "再演 Blu-ray/DVD CM（B站搬运）",
+   "channel": "PPPPPPP酱",
+   "type": "预告／宣传",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1Kx41127Ad/",
+   "source": "https://www.bilibili.com/video/BV1Kx41127Ad/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/c821747d1f4227dfbf4e0faaa78f8a16cb40df26.jpg",
+   "uploadDate": "2017-02-10",
+   "duration": "1:00",
+   "years": [
+    "2017"
+   ],
+   "dateLabel": "2017.02.10 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1tx411h7dC",
+   "title": "日テレプラス 密着特番 后篇（B站搬运）",
+   "channel": "君影相思",
+   "type": "节目／其他",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1tx411h7dC/",
+   "source": "https://www.bilibili.com/video/BV1tx411h7dC/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/6cd90148994f55b5ae93d7befd1b1b110dcb3f92.jpg",
+   "uploadDate": "2017-06-19",
+   "duration": "26:16",
+   "years": [
+    "2017"
+   ],
+   "dateLabel": "2017.06.19 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1RW411j7xo",
+   "title": "BOX特典03：东启介×铃木拡树（B站搬运）",
+   "channel": "alosky",
+   "type": "节目／其他",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1RW411j7xo/",
+   "source": "https://www.bilibili.com/video/BV1RW411j7xo/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/7d12aae00eb4e737a3216768b832e03ddfc67026.jpg",
+   "uploadDate": "2018-02-18",
+   "duration": "12:17",
+   "years": [
+    "2018"
+   ],
+   "dateLabel": "2018.02.18 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1gW411Y7T7",
+   "title": "原声CD 歌曲（B站搬运）",
+   "channel": "白九曜",
+   "type": "演出／歌唱",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1gW411Y7T7/",
+   "source": "https://www.bilibili.com/video/BV1gW411Y7T7/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/7f37ca17ee788d7853f3bcaa9d069cc9fde15e71.jpg",
+   "uploadDate": "2017-12-03",
+   "duration": "6:07",
+   "years": [
+    "2017"
+   ],
+   "dateLabel": "2017.12.03 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1Mt411y74S",
+   "title": "宣传短片 2018.11.12（B站搬运）",
+   "channel": "iyomaki",
+   "type": "预告／宣传",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1Mt411y74S/",
+   "source": "https://www.bilibili.com/video/BV1Mt411y74S/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/6207be3bf0c9e64b9d8023cec6d6fcafd52b5e95.jpg",
+   "uploadDate": "2018-11-22",
+   "duration": "0:16",
+   "years": [
+    "2018"
+   ],
+   "dateLabel": "2018.11.22 B站上传",
+   "available": true
+  },
+  {
+   "id": "X8RxZ3OzFf8",
+   "title": "【中村雅俊45th周年公演】中村雅俊评论视频（ローチケ，作品宣传）",
+   "channel": "ローチケチャンネル",
+   "type": "预告／宣传",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=X8RxZ3OzFf8",
+   "source": "https://www.youtube.com/watch?v=X8RxZ3OzFf8",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/X8RxZ3OzFf8/hqdefault.jpg",
+   "contentDate": "2019-07-06",
+   "years": [
+    "2019"
+   ],
+   "dateLabel": "2019 公开"
+  },
+  {
+   "id": "BV1nDnEz9En9",
+   "title": "第2话（B站搬运，全10话合集P2）",
+   "channel": "石田奈奈丶",
+   "type": "剧集cut",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1nDnEz9En9/?p=2",
+   "source": "https://www.bilibili.com/video/BV1nDnEz9En9/?p=2",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/1b4088eab667a775a4a878b51cc15d0ae054b0a0.jpg",
+   "uploadDate": "2025-09-27",
+   "duration": "235:50",
+   "years": [
+    "2025"
+   ],
+   "dateLabel": "2025.09.27 B站上传",
+   "available": true
+  },
+  {
+   "id": "68JpcZXOmfQ",
+   "title": "官方预告",
+   "channel": "musical jmf",
+   "type": "预告／宣传",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=68JpcZXOmfQ",
+   "source": "https://www.youtube.com/watch?v=68JpcZXOmfQ",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/68JpcZXOmfQ/hqdefault.jpg",
+   "contentDate": "2022-01-28",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022 公开"
+  },
+  {
+   "id": "BV1g44y1G72a",
+   "title": "4月16日播出完整版（和佐藤隆纪合唱「二人の男」，B站搬运）｜Sound Inn 2022.04.16",
+   "channel": "samuraihong_X",
+   "type": "演出／歌唱",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1g44y1G72a/",
+   "source": "https://www.bilibili.com/video/BV1g44y1G72a/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/ca545a9394cb6b92ecacaade58c28c33d56b85e3.jpg",
+   "uploadDate": "2022-04-17",
+   "duration": "29:31",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022.04.17 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1b94y1U7FB",
+   "title": "5月21日播出完整版（独唱「Waving Through a Window」，B站搬运）｜Sound Inn S - 2022.05.21",
+   "channel": "samuraihong_X",
+   "type": "演出／歌唱",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1b94y1U7FB/",
+   "source": "https://www.bilibili.com/video/BV1b94y1U7FB/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/9c981b47f0b8a696ad89f1eba273067c9a013a02.jpg",
+   "uploadDate": "2022-05-21",
+   "duration": "29:16",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022.05.21 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV17Y4y157Fa",
+   "title": "樱井玲香粉丝搬运的播出版，分2P（B站搬运）｜【桜井玲香】2022.05.21「Sound Inn“S”」特別版ミュージカルスターズ シンフォニーポップス コンサート",
+   "channel": "前田幻羽Official_ATC",
+   "type": "演出／歌唱",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV17Y4y157Fa/",
+   "source": "https://www.bilibili.com/video/BV17Y4y157Fa/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/57cf28d87a4bcc36de96c1dd365f29891ea99112.jpg",
+   "uploadDate": "2022-05-21",
+   "duration": "58:27",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022.05.21 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1x34y157W9",
+   "title": "6月18日播出，樱井玲香相关段落，约12分钟（B站搬运）｜【桜井玲香】 Sound Inn S 2022-06-18",
+   "channel": "胡萝卜在坂道",
+   "type": "节目／其他",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1x34y157W9/",
+   "source": "https://www.bilibili.com/video/BV1x34y157W9/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/cbf1c378a55a7261610b3e784d81b211d767e80b.jpg",
+   "uploadDate": "2022-06-19",
+   "duration": "11:50",
+   "years": [
+    "2022"
+   ],
+   "dateLabel": "2022.06.19 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1RM4y1Q7Ps",
+   "title": "文化放送特番 全程（B站搬运）",
+   "channel": "实力懵逼",
+   "type": "广播／音声",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1RM4y1Q7Ps/",
+   "source": "https://www.bilibili.com/video/BV1RM4y1Q7Ps/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/17ae48d460cb6973811ff1cacf384df1d228685a.jpg",
+   "uploadDate": "2023-02-04",
+   "duration": "89:20",
+   "years": [
+    "2023"
+   ],
+   "dateLabel": "2023.02.04 B站上传",
+   "available": true
+  },
+  {
+   "id": "bqPEh7JWYSA",
+   "title": "JBB官方：现场CD《JBB CONCERT 2023》宣传影像｜ライブCD「JBBコンサート2023」プロモーション映像",
+   "channel": "official JBB",
+   "type": "预告／宣传",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=bqPEh7JWYSA",
+   "source": "https://www.youtube.com/watch?v=bqPEh7JWYSA",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/bqPEh7JWYSA/hqdefault.jpg",
+   "contentDate": "2023-05-24",
+   "years": [
+    "2023"
+   ],
+   "dateLabel": "2023 公开"
+  },
+  {
+   "id": "BV1BN41147BY",
+   "title": "2023.10.15 播出（B站搬运）",
+   "channel": "Next_to_Yoshio",
+   "type": "广播／音声",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1BN41147BY/",
+   "source": "https://www.bilibili.com/video/BV1BN41147BY/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/d75f17a4aadfda533b39acf163b14af2b04c3eb3.jpg",
+   "uploadDate": "2023-10-15",
+   "duration": "30:16",
+   "years": [
+    "2023"
+   ],
+   "dateLabel": "2023.10.15 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1Ji421d7Gv",
+   "title": "第11集片段（中字，B站）",
+   "channel": "凉弥",
+   "type": "剧集cut",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1Ji421d7Gv/",
+   "source": "https://www.bilibili.com/video/BV1Ji421d7Gv/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/0cb2cf3d75335950a3a74956445cb4caa8c679e0.jpg",
+   "uploadDate": "2024-03-25",
+   "duration": "9:20",
+   "years": [
+    "2024"
+   ],
+   "dateLabel": "2024.03.25 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1hM4m197rb",
+   "title": "梅田艺术剧场版 再演发布会合集 2024.3.8（B站）",
+   "channel": "wiLavender",
+   "type": "采访／发布会",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1hM4m197rb/",
+   "source": "https://www.bilibili.com/video/BV1hM4m197rb/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/1bc35f702828c8d618bd9d1925586e4659c6e794.jpg",
+   "uploadDate": "2024-04-08",
+   "duration": "50:04",
+   "years": [
+    "2024"
+   ],
+   "dateLabel": "2024.04.08 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1jr421x7CH",
+   "title": "梅田艺术剧场版 公开彩排合集 2024.4.7（B站）",
+   "channel": "wiLavender",
+   "type": "节目／其他",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1jr421x7CH/",
+   "source": "https://www.bilibili.com/video/BV1jr421x7CH/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/eefbf764dc842d806746e1e338f04f271839e9f8.jpg",
+   "uploadDate": "2024-04-08",
+   "duration": "4:35",
+   "years": [
+    "2024"
+   ],
+   "dateLabel": "2024.04.08 B站上传",
+   "available": true
+  },
+  {
+   "id": "jJ8cHdVYQ6Y",
+   "title": "JBB官方：巡演宣传影像（用的是2023公演画面）｜JBB コンサート2023 プロモーション動画",
+   "channel": "official JBB",
+   "type": "预告／宣传",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=jJ8cHdVYQ6Y",
+   "source": "https://www.youtube.com/watch?v=jJ8cHdVYQ6Y",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/jJ8cHdVYQ6Y/hqdefault.jpg",
+   "contentDate": "2024-06-01",
+   "years": [
+    "2024"
+   ],
+   "dateLabel": "2024 公开"
+  },
+  {
+   "id": "k-5CNUaVL3U",
+   "title": "楽天チケット：东京场宣传｜JBBコンサート2024 in 東京",
+   "channel": "Rakuten Ticket",
+   "type": "预告／宣传",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=k-5CNUaVL3U",
+   "source": "https://www.youtube.com/watch?v=k-5CNUaVL3U",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/k-5CNUaVL3U/hqdefault.jpg",
+   "contentDate": "2024-06-01",
+   "years": [
+    "2024"
+   ],
+   "dateLabel": "2024 公开"
+  },
+  {
+   "id": "BV1qCPYe4E7J",
+   "title": "官方TikTok 短剧幕后（B站搬运）",
+   "channel": "wttchh",
+   "type": "幕后／拍摄",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1qCPYe4E7J/",
+   "source": "https://www.bilibili.com/video/BV1qCPYe4E7J/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/0712e69cb81163c99a2e76ac9a0d9e42b8ba5acf.jpg",
+   "uploadDate": "2025-02-25",
+   "duration": "1:34",
+   "years": [
+    "2025"
+   ],
+   "dateLabel": "2025.02.25 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV19orfYPEAU",
+   "title": "饭岛宽骑、东启介、见津贤 杀青（官方X，B站搬运）",
+   "channel": "wttchh",
+   "type": "节目／其他",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV19orfYPEAU/",
+   "source": "https://www.bilibili.com/video/BV19orfYPEAU/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/9a751efad5ea9950547683455d828f679b1ac4e8.jpg",
+   "uploadDate": "2024-12-18",
+   "duration": "2:00",
+   "years": [
+    "2024"
+   ],
+   "dateLabel": "2024.12.18 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1N7sh6bE7m",
+   "title": "B站搬运：第2集东启介个人cut（【东启介】问题住宅第二集cut）",
+   "channel": "Ran_AyakuRei",
+   "type": "剧集cut",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1N7sh6bE7m/",
+   "source": "https://www.bilibili.com/video/BV1N7sh6bE7m/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/43e12d748ed6e696d1130375f97e6734241af8ef.jpg",
+   "uploadDate": "2026-11-19",
+   "duration": "2:44",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.11.19 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV18e5fzNEKe",
+   "title": "《长靴皇后》卡司演唱《RAISE YOU UP》（B站搬运）",
+   "channel": "奕奕，奕奕",
+   "type": "演出／歌唱",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV18e5fzNEKe/",
+   "source": "https://www.bilibili.com/video/BV18e5fzNEKe/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/2676dc010f4313ee027c0656870f265c7d4cd078.jpg",
+   "uploadDate": "2025-04-20",
+   "duration": "4:03",
+   "years": [
+    "2025"
+   ],
+   "dateLabel": "2025.04.20 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1Hd5bzBEAg",
+   "title": "《泽西男孩》组曲（B站搬运）",
+   "channel": "桃喑喑想狗带",
+   "type": "节目／其他",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1Hd5bzBEAg/",
+   "source": "https://www.bilibili.com/video/BV1Hd5bzBEAg/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/178aa6be2ab64e143b4788258a20d2c549bfd789.jpg",
+   "uploadDate": "2025-04-19",
+   "duration": "3:51",
+   "years": [
+    "2025"
+   ],
+   "dateLabel": "2025.04.19 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1syGZzQE78",
+   "title": "2025 官方预告（B站搬运）",
+   "channel": "相葉家のyuuki酱",
+   "type": "预告／宣传",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1syGZzQE78/",
+   "source": "https://www.bilibili.com/video/BV1syGZzQE78/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/c7de03611b7ba8e0bd8e53cf3175971c04069b0d.jpg",
+   "uploadDate": "2025-05-03",
+   "duration": "1:15",
+   "years": [
+    "2025"
+   ],
+   "dateLabel": "2025.05.03 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1CPLkzyE7Q",
+   "title": "公开彩排（B站搬运）",
+   "channel": "相葉家のyuuki酱",
+   "type": "节目／其他",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1CPLkzyE7Q/",
+   "source": "https://www.bilibili.com/video/BV1CPLkzyE7Q/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/a45d8486eb874fe26e71bd127d6c98252c3b6bb1.jpg",
+   "uploadDate": "2025-04-27",
+   "duration": "5:23",
+   "years": [
+    "2025"
+   ],
+   "dateLabel": "2025.04.27 B站上传",
+   "available": true
+  },
+  {
+   "id": "ymBluduhn-Q",
+   "title": "梅田艺术剧场：15秒宣传片｜＜15秒PV映像＞モーリー・イェストン生誕80周年記念コンサート『Life's A Joy! Life Goes On!!』",
+   "channel": "梅田芸術劇場チャンネル Umeda Arts Theater",
+   "type": "预告／宣传",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ymBluduhn-Q",
+   "source": "https://www.youtube.com/watch?v=ymBluduhn-Q",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/ymBluduhn-Q/hqdefault.jpg",
+   "contentDate": "2025-07-19",
+   "years": [
+    "2025"
+   ],
+   "dateLabel": "2025 公开"
+  },
+  {
+   "id": "BV1LUMR6qEJv",
+   "title": "【全熟】上演纪念特别座谈会（B站）",
+   "channel": "今晚就吃麦麦脆汁鸡",
+   "type": "采访／发布会",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1LUMR6qEJv/",
+   "source": "https://www.bilibili.com/video/BV1LUMR6qEJv/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/6d2ef9e6c95572c2b424235fc83dedf40261413d.jpg",
+   "uploadDate": "2026-08-03",
+   "duration": "19:51",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.08.03 B站上传",
+   "available": true
+  },
+  {
+   "id": "jnAoQzFPoFY",
+   "title": "【予告】仮面ライダーマイス　十二支十色　三話　スパダリ検定～音澄宙編～",
+   "channel": "東映特撮YouTube Official",
+   "type": "预告／宣传",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=jnAoQzFPoFY",
+   "source": "https://www.youtube.com/watch?v=jnAoQzFPoFY",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/jnAoQzFPoFY/hqdefault.jpg",
+   "contentDate": "2026-09-06",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026 公开"
+  },
+  {
+   "id": "QwypVOdYuAA",
+   "title": "【予告】仮面ライダーマイス　十二支十色　四話　おばあさんとリド①",
+   "channel": "東映特撮YouTube Official",
+   "type": "预告／宣传",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=QwypVOdYuAA",
+   "source": "https://www.youtube.com/watch?v=QwypVOdYuAA",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/QwypVOdYuAA/hqdefault.jpg",
+   "contentDate": "2026-09-06",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026 公开"
+  },
+  {
+   "id": "LP_qxigQtC0",
+   "title": "【予告】仮面ライダーマイス　十二支十色　六話　ケン様と図書館で",
+   "channel": "東映特撮YouTube Official",
+   "type": "预告／宣传",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=LP_qxigQtC0",
+   "source": "https://www.youtube.com/watch?v=LP_qxigQtC0",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/LP_qxigQtC0/hqdefault.jpg",
+   "contentDate": "2026-09-06",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026 公开"
+  },
+  {
+   "id": "-PV7YLF2W30",
+   "title": "【予告】仮面ライダーマイス　十二支十色　九話　名探偵ティグル　事件編",
+   "channel": "東映特撮YouTube Official",
+   "type": "预告／宣传",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=-PV7YLF2W30",
+   "source": "https://www.youtube.com/watch?v=-PV7YLF2W30",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/-PV7YLF2W30/hqdefault.jpg",
+   "contentDate": "2026-09-06",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026 公开"
+  },
+  {
+   "id": "7jzQ-eSHNF0",
+   "title": "【予告】仮面ライダーマイス　十二支十色　十話　名探偵ティグル　解決編",
+   "channel": "東映特撮YouTube Official",
+   "type": "预告／宣传",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=7jzQ-eSHNF0",
+   "source": "https://www.youtube.com/watch?v=7jzQ-eSHNF0",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/7jzQ-eSHNF0/hqdefault.jpg",
+   "contentDate": "2026-09-06",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026 公开"
+  },
+  {
+   "id": "BV1QJNB6rEmS",
+   "title": "【中日字幕】主要角色＆演员公开（B站）",
+   "channel": "航海水上ライオン連合",
+   "type": "节目／其他",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1QJNB6rEmS/",
+   "source": "https://www.bilibili.com/video/BV1QJNB6rEmS/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/0868446a4e7ef3e2c89a3812a94f231401d47564.jpg",
+   "uploadDate": "2026-07-15",
+   "duration": "2:02",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.07.15 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1rFNB6sELo",
+   "title": "【FSD】紧急发布会（B站）",
+   "channel": "浮士德_FSD字幕组",
+   "type": "采访／发布会",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1rFNB6sELo/",
+   "source": "https://www.bilibili.com/video/BV1rFNB6sELo/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/d93adbfb55b20aa965f01c7a9f4b453a9044d655.jpg",
+   "uploadDate": "2026-07-15",
+   "duration": "2:02",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.07.15 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1XVeB62EGR",
+   "title": "【中日字幕】第3集幕后花絮（B站）",
+   "channel": "航海水上ライオン連合",
+   "type": "幕后／拍摄",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1XVeB62EGR/",
+   "source": "https://www.bilibili.com/video/BV1XVeB62EGR/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/08a352201307c9d5be573f2101f10e79a00167c7.jpg",
+   "uploadDate": "2026-09-20",
+   "duration": "1:40",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.09.20 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1TPt16LEZa",
+   "title": "【中日字幕】四位主演专访（B站）",
+   "channel": "航海水上ライオン連合",
+   "type": "节目／其他",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1TPt16LEZa/",
+   "source": "https://www.bilibili.com/video/BV1TPt16LEZa/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/455c991ba0929f15ae03227ef66adec47d95eab2.jpg",
+   "uploadDate": "2026-09-05",
+   "duration": "10:00",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.09.05 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1xBHw6rEyn",
+   "title": "第8话宣传视频，与长谷川霞（官方X，B站搬运）",
+   "channel": "新小DJ",
+   "type": "预告／宣传",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1xBHw6rEyn/",
+   "source": "https://www.bilibili.com/video/BV1xBHw6rEyn/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/fc2c7875f021dc56c7936887585070f9115f71a7.jpg",
+   "uploadDate": "2026-10-24",
+   "duration": "0:16",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.10.24 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1hdyBzsE93",
+   "title": "第11集片段1（B站中字）【中日字幕11-1】假面骑士麦斯 第11集《龙神降临 白虎咆哮》",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1hdyBzsE93/",
+   "source": "https://www.bilibili.com/video/BV1hdyBzsE93/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/7f079e1013f3d084c813e0b41fb4940c2d2a31ff.jpg",
+   "uploadDate": "2026-11-25",
+   "duration": "6:37",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.11.25 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1N213z6E2o",
+   "title": "第12集《駆けろ麒麟 呼べよ稲妻》完整版（B站中字）｜【中日字幕12/完整】麦斯麒麟框架首战！优菜神秘力量揭晓！麦斯第12集《奔跑吧麒麟 呼唤吧闪电》",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1N213z6E2o/",
+   "source": "https://www.bilibili.com/video/BV1N213z6E2o/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/d7d4bfa9f49c3d6849d00812e1ffa37b59a40b2e.jpg",
+   "uploadDate": "2026-11-29",
+   "duration": "45:40",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.11.29 B站上传",
+   "available": true
+  },
+  {
+   "id": "ulMG_o70PfU",
+   "title": "十二支十色 第12话预告（本话没有华武利）｜【予告】仮面ライダーマイス　十二支十色　十二話　しりとり",
+   "channel": "東映特撮YouTube Official",
+   "type": "预告／宣传",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ulMG_o70PfU",
+   "source": "https://www.youtube.com/watch?v=ulMG_o70PfU",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/ulMG_o70PfU/hqdefault.jpg",
+   "contentDate": "2026-09-06",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026 公开"
+  },
+  {
+   "id": "wjKUmwg5Kic",
+   "title": "十二支同盟采访，其中一段聊“华武利（东启介）超有魅力的瞬间”（シネマトゥデイ，东启介本人未出镜）｜「仮面ライダーマイス」十二支同盟が集結！メロすぎる華武利様に大盛り上がり！？",
+   "channel": "シネマトゥデイ",
+   "type": "采访／发布会",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=wjKUmwg5Kic",
+   "source": "https://www.youtube.com/watch?v=wjKUmwg5Kic",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/wjKUmwg5Kic/hqdefault.jpg",
+   "contentDate": "2026-09-06",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026 公开"
+  },
+  {
+   "id": "ZIDtxK5c_3w",
+   "title": "十二支同盟座谈会（oricon，东启介本人未出镜）｜「仮面ライダーマイス」十二支同盟を徹底解剖！スペシャル座談会　キャストが素顔全開でわちゃわちゃ爆笑トーク！",
+   "channel": "oricon",
+   "type": "采访／发布会",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ZIDtxK5c_3w",
+   "source": "https://www.youtube.com/watch?v=ZIDtxK5c_3w",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/ZIDtxK5c_3w/hqdefault.jpg",
+   "contentDate": "2026-09-06",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026 公开"
+  },
+  {
+   "id": "BV1PECNzmEUm",
+   "title": "宣传影像合集，含红猫（华武利）介绍十二支骑士的PV（B站中字）｜【中日字幕】麦斯兔升华先行公开！十二支用了稀人的冷冻睡眠！前代麦斯新台词！红猫大人的十二支骑士介绍PV",
+   "channel": "航海水上ライオン連合",
+   "type": "预告／宣传",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1PECNzmEUm/",
+   "source": "https://www.bilibili.com/video/BV1PECNzmEUm/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/c0c81e3ef90aac90e7727a47b078890b8d4c82a1.jpg",
+   "uploadDate": "2026-12-06",
+   "duration": "3:49",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.06 B站上传",
+   "available": true
+  },
+  {
+   "id": "p1I-Dpo0q1Y",
+   "title": "十二支十色 第13话预告｜【予告】仮面ライダーマイス　十二支十色　十三話　エンデからの試練",
+   "channel": "東映特撮YouTube Official",
+   "type": "预告／宣传",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=p1I-Dpo0q1Y",
+   "source": "https://www.youtube.com/watch?v=p1I-Dpo0q1Y",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/p1I-Dpo0q1Y/hqdefault.jpg",
+   "contentDate": "2026-09-06",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026 公开"
+  },
+  {
+   "id": "BV1cGCMzJEyd",
+   "title": "シネマトゥデイ十二支同盟座谈会（B站中字），有一段专门聊华武利（东启介）哪里“超戳人”｜「仮面ライダーマイス」十二支同盟が集結！メロすぎる華武利様に大盛り上がり！？",
+   "channel": "航海水上ライオン連合",
+   "type": "采访／发布会",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1cGCMzJEyd/",
+   "source": "https://www.bilibili.com/video/BV1cGCMzJEyd/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/0c2153682c3da25a1056f0b0fd4f6532b2ffc087.jpg",
+   "uploadDate": "2026-12-06",
+   "duration": "13:02",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.06 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1j6CTz3ExE",
+   "title": "oricon十二支同盟座谈会（B站中字，东启介本人未出镜）｜「仮面ライダーマイス」十二支同盟を徹底解剖！スペシャル座談会",
+   "channel": "航海水上ライオン連合",
+   "type": "采访／发布会",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1j6CTz3ExE/",
+   "source": "https://www.bilibili.com/video/BV1j6CTz3ExE/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/fe315e701b3922cf09b110fd3c8ccd7581278f17.jpg",
+   "uploadDate": "2026-12-06",
+   "duration": "20:30",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.06 B站上传",
+   "available": true
+  },
+  {
+   "id": "6uFct1dyh84",
+   "title": "第11话预告：四足行走的Maou突然出现｜【予告】仮面ライダーマイス　十二支十色　十一話　おばあさんとリド②",
+   "channel": "東映特撮YouTube Official",
+   "type": "预告／宣传",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=6uFct1dyh84",
+   "source": "https://www.youtube.com/watch?v=6uFct1dyh84",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/6uFct1dyh84/hqdefault.jpg",
+   "contentDate": "2026-09-12",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026 公开"
+  },
+  {
+   "id": "BV1wF1NzmEaY",
+   "title": "第11话《老奶奶与リド②》B站中字｜【中日字幕11-EX】麦斯十二支十色 第11集 老奶奶和狸断2",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1wF1NzmEaY/",
+   "source": "https://www.bilibili.com/video/BV1wF1NzmEaY/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/25b7a7c116082e51fa42d0b5cfbffd5ee3b5bd16.jpg",
+   "uploadDate": "2026-11-27",
+   "duration": "5:08",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.11.27 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1RT1vzWEir",
+   "title": "十二支小剧场5–8（个人汉化，B站）｜[个人汉化]假面骑士麦斯 十二支小剧场5~8",
+   "channel": "仮面ライダーX酱-巳蛇",
+   "type": "节目／其他",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1RT1vzWEir/",
+   "source": "https://www.bilibili.com/video/BV1RT1vzWEir/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/c64e5136f4370fe3f0c57dd528c1c4b20bdceacb.jpg",
+   "uploadDate": "2026-12-01",
+   "duration": "27:37",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.01 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1ky1TzsEjS",
+   "title": "十二支小剧场11 猫王对上老奶奶（个人汉化，B站）｜[个人汉化]假面骑士麦斯 十二支小剧场11 猫王不敌老奶奶",
+   "channel": "仮面ライダーX酱-巳蛇",
+   "type": "节目／其他",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1ky1TzsEjS/",
+   "source": "https://www.bilibili.com/video/BV1ky1TzsEjS/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/ecf52630f172d5eb508fd4cf627a466913ea5db0.jpg",
+   "uploadDate": "2026-11-28",
+   "duration": "5:08",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.11.28 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV13L1WzJEba",
+   "title": "第2话《十二支时尚检查①》B站中字｜【中日字幕02-EX】麦斯衍生剧 十二支十色 第2集 十二支时尚检查1",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV13L1WzJEba/",
+   "source": "https://www.bilibili.com/video/BV13L1WzJEba/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/afc8d18457515dd3b644f062134c3e3ab149404f.jpg",
+   "uploadDate": "2026-11-27",
+   "duration": "7:13",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.11.27 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1Hw1NzjELE",
+   "title": "第8话《十二支时尚检查②》B站中字｜【中日字幕08-EX】麦斯十二支十色 第8集 十二支时尚检查2",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1Hw1NzjELE/",
+   "source": "https://www.bilibili.com/video/BV1Hw1NzjELE/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/7aa1df10ef89846570624cd7d9f0b4d10affe0c4.jpg",
+   "uploadDate": "2026-11-27",
+   "duration": "5:41",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.11.27 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1Cpsk69EqS",
+   "title": "配信节目《感謝の宴》全程（B站搬运）",
+   "channel": "安安心心去",
+   "type": "节目／其他",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1Cpsk69EqS/",
+   "source": "https://www.bilibili.com/video/BV1Cpsk69EqS/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/728da968a9ecdf5f8e5f2a985978b79cc6bd4c33.jpg",
+   "uploadDate": "2026-11-17",
+   "duration": "161:22",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.11.17 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV15WyxzZEfR",
+   "title": "B站中字：写真集《ECHOES》封面拍摄花絮（搬运本人11/20公开的花絮短片，原标题「【中日字幕】1米9大猫 东启介(岭高华武利)新写真集《ECHOES》花絮」）",
+   "channel": "航海水上ライオン連合",
+   "type": "幕后／拍摄",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV15WyxzZEfR/",
+   "source": "https://www.bilibili.com/video/BV15WyxzZEfR/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/e1e3559b9126a40d835c2a3b1f1f47a659e76101.jpg",
+   "uploadDate": "2026-11-20",
+   "duration": "0:22",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.11.20 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV17t1PzzEq7",
+   "title": "B站中字：写真集摄影棚花絮（搬运本人11/27的Instagram短片，原标题「【中日字幕】1米9的大猫 东启介(岭高华武利)在摄影棚的日常 新写真集花絮」）",
+   "channel": "航海水上ライオン連合",
+   "type": "幕后／拍摄",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV17t1PzzEq7/",
+   "source": "https://www.bilibili.com/video/BV17t1PzzEq7/",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/68ae9d7e46aa82c49d7323d8bbbbfaef53ee4841.jpg",
+   "uploadDate": "2026-11-27",
+   "duration": "0:16",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.11.27 B站上传",
+   "available": true
+  },
+  {
+   "id": "p2GDze9dVn4",
+   "title": "《あくたーず☆りーぐ歌合戦2027》出演者与票务发表直播（12/1）",
+   "channel": "",
+   "type": "演出／歌唱",
+   "sourceType": "官方／机构",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=p2GDze9dVn4",
+   "source": "https://www.youtube.com/watch?v=p2GDze9dVn4",
+   "playlists": [],
+   "rel": "2026.12.08补充",
+   "asset": "",
+   "thumbnail": "https://i.ytimg.com/vi/p2GDze9dVn4/hqdefault.jpg",
+   "contentDate": "2026-12-01",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026 公开"
   }
  ],
  "playlists": [
