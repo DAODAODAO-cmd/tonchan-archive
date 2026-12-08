@@ -4847,7 +4847,7 @@ window.HUB = {
      "href": "assets/img/ext/bc17d9b606f7c6fe.jpg",
      "id": "hiden-4609",
      "group": "大阪追加",
-     "note": "L判两枚组，全13款。涉及剧情，官方商品图打了码。",
+     "note": "L判两枚组，全13款。",
      "source": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4609",
      "price": "400日元（含税）"
     },
@@ -4857,7 +4857,7 @@ window.HUB = {
      "href": "assets/img/ext/42bb5fa8913ca3dc.jpg",
      "id": "hiden-4608",
      "group": "大阪追加",
-     "note": "全13款；本体约40×100mm，底座约50×70mm。涉及剧情，官方图打码。",
+     "note": "全13款；本体约40×100mm，底座约50×70mm。",
      "source": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4608",
      "price": "1,200日元（含税）"
     },
@@ -4867,7 +4867,7 @@ window.HUB = {
      "href": "assets/img/ext/45230bc19b901045.jpg",
      "id": "hiden-4607",
      "group": "大阪追加",
-     "note": "全13款；本体约55×85mm，底座约50×50mm。涉及剧情，官方图打码。",
+     "note": "全13款；本体约55×85mm，底座约50×50mm。",
      "source": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4607",
      "price": "1,200日元（含税）"
     },
@@ -4877,7 +4877,7 @@ window.HUB = {
      "href": "assets/img/ext/bdc1bdf8ea985d08.jpg",
      "id": "hiden-4606",
      "group": "大阪追加",
-     "note": "13位刀剑男士各一张，L判13枚一组。涉及剧情，官方图打码。",
+     "note": "13位刀剑男士各一张，L判13枚一组。",
      "source": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4606",
      "price": "2,600日元（含税）"
     },
