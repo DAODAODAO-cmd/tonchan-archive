@@ -4271,7 +4271,15 @@ window.ARCHIVE = {
    "status": "乐天图书商品目录确认",
    "origin": "2026.11.17补充",
    "dateKind": "发售日",
-   "images": [],
+   "images": [
+    {
+     "url": "https://www.neowing.co.jp/pictures/l/13/22/NEOBK-2034856.jpg",
+     "caption": "封面（北山宏光）",
+     "source": "",
+     "asset": "xf5d96f86c0e86103",
+     "resolution": ""
+    }
+   ],
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
@@ -25056,6 +25064,50 @@ window.ARCHIVE = {
    "kind": "活动／作品",
    "playlistLinks": [],
    "cardPhoto": "assets/img/ext/d27c1cbb4f2b06f1.jpg"
+  },
+  {
+   "id": "mag_televikun2702",
+   "date": "2026-12-25",
+   "end": "",
+   "category": "杂志",
+   "title": "《てれびくん》2027年2月号｜附录Ganba Legends卡「假面骑士Maou」",
+   "japanese": "てれびくん 2027年2月号",
+   "role": "《假面骑士麦斯》关联刊物",
+   "crew": "",
+   "key": "",
+   "url": "https://televi-kun.net/current/",
+   "note": "小学馆的儿童特摄杂志正刊。附录里有假面骑士Ganba Legends卡「仮面ライダーマオウ」，另外还有《麦斯》贴纸书、干支灯和可以配合十二支同盟变身腰带玩的「キーツライドエグズ」。",
+   "status": "",
+   "origin": "2026.12.08补充",
+   "dateKind": "发售日",
+   "images": [],
+   "videos": [],
+   "pending": false,
+   "kind": "活动／作品",
+   "playlistLinks": [],
+   "links": []
+  },
+  {
+   "id": "mag_uchusen195",
+   "date": "2026-12-28",
+   "end": "",
+   "category": "杂志",
+   "title": "《宇宙船》vol.195｜《假面骑士麦斯》大特集",
+   "japanese": "宇宙船 vol.195",
+   "role": "《假面骑士麦斯》关联刊物",
+   "crew": "",
+   "key": "",
+   "url": "https://hobbyjapan.co.jp/books/smp/book/b680429.html",
+   "note": "Hobby Japan的特撮杂志新年号，3,630日元（含税），A4。《假面骑士麦斯》电视剧大特集，有大量特写和演员采访、新拍照片，附录是可以和麦斯玩具联动的「マジェードシードエグズ」。具体有哪些演员的采访，要等发售后再确认。",
+   "status": "",
+   "origin": "2026.12.08补充",
+   "dateKind": "发售日",
+   "images": [],
+   "videos": [],
+   "pending": true,
+   "kind": "活动／作品",
+   "playlistLinks": [],
+   "links": []
   },
   {
    "id": "e105",
@@ -45849,7 +45901,8 @@ window.ARCHIVE = {
   "x99adf13e5ea0b2e6": "assets/img/ext/99adf13e5ea0b2e6.jpg",
   "x6d2b95623ae30169": "assets/img/ext/6d2b95623ae30169.jpg",
   "xafb713850d4fe073": "assets/img/ext/afb713850d4fe073.jpg",
-  "x8bdbd01997345c6b": "assets/img/ext/8bdbd01997345c6b.jpg"
+  "x8bdbd01997345c6b": "assets/img/ext/8bdbd01997345c6b.jpg",
+  "xf5d96f86c0e86103": "assets/img/ext/f5d96f86c0e86103.jpg"
  },
  "biliLeads": [
   {
