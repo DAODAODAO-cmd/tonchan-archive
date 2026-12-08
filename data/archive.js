@@ -13319,7 +13319,8 @@ window.ARCHIVE = {
    ],
    "pending": false,
    "kind": "文章",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/chokatsu-2021-p.jpg"
   },
   {
    "id": "e86",
@@ -13971,7 +13972,8 @@ window.ARCHIVE = {
    ],
    "pending": false,
    "kind": "文章",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/chokatsu-2021-p.jpg"
   },
   {
    "id": "goods_bromide",
@@ -14048,7 +14050,8 @@ window.ARCHIVE = {
    ],
    "pending": false,
    "kind": "文章",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/chokatsu-2021-p.jpg"
   },
   {
    "id": "nat_gb65",
@@ -14353,7 +14356,8 @@ window.ARCHIVE = {
    ],
    "pending": false,
    "kind": "文章",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/chokatsu-2021-p.jpg"
   },
   {
    "id": "mag_photo130",
@@ -14567,7 +14571,8 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "文章",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/chokatsu-xmas-a-p.jpg"
   },
   {
    "id": "s174",
@@ -14692,7 +14697,8 @@ window.ARCHIVE = {
    ],
    "pending": false,
    "kind": "文章",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/chokatsu-2021-p.jpg"
   },
   {
    "id": "m380",
@@ -14721,7 +14727,8 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "文章",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/chokatsu-xmas-b-p.jpg"
   },
   {
    "id": "m382",
@@ -14866,7 +14873,8 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/chokatsu-xmas-c-p.jpg"
   },
   {
    "id": "bro_202301",
@@ -15221,7 +15229,7 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "文章",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/241a407e191d7715.jpg"
+   "cardPhoto": "assets/img/ext/chokatsu-2023-p.jpg"
   },
   {
    "id": "nat_pp_entas23",
@@ -15518,7 +15526,7 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "文章",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/241a407e191d7715.jpg"
+   "cardPhoto": "assets/img/ext/chokatsu-2023-p.jpg"
   },
   {
    "id": "s175",
@@ -15673,7 +15681,7 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "文章",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/241a407e191d7715.jpg"
+   "cardPhoto": "assets/img/ext/chokatsu-2023-p.jpg"
   },
   {
    "id": "e54",
@@ -15811,7 +15819,7 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "文章",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/241a407e191d7715.jpg"
+   "cardPhoto": "assets/img/ext/chokatsu-2023-p.jpg"
   },
   {
    "id": "qj85340",
@@ -16081,7 +16089,7 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "文章",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/241a407e191d7715.jpg"
+   "cardPhoto": "assets/img/ext/chokatsu-2023-p.jpg"
   },
   {
    "id": "qj87604",
@@ -16306,7 +16314,7 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "文章",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/241a407e191d7715.jpg"
+   "cardPhoto": "assets/img/ext/chokatsu-2023-p.jpg"
   },
   {
    "id": "e55",
@@ -17050,7 +17058,7 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "文章",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/241a407e191d7715.jpg"
+   "cardPhoto": "assets/img/ext/chokatsu-2023-p.jpg"
   },
   {
    "id": "qj94690",
@@ -17333,7 +17341,7 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "文章",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/241a407e191d7715.jpg"
+   "cardPhoto": "assets/img/ext/chokatsu-2023-p.jpg"
   },
   {
    "id": "qj96663",
@@ -17783,7 +17791,7 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "文章",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/241a407e191d7715.jpg"
+   "cardPhoto": "assets/img/ext/chokatsu-2023-p.jpg"
   },
   {
    "id": "qj98636",
@@ -18408,7 +18416,7 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "文章",
    "playlistLinks": [],
-   "cardPhoto": "assets/img/241a407e191d7715.jpg"
+   "cardPhoto": "assets/img/ext/chokatsu-2023-p.jpg"
   },
   {
    "id": "e62",
