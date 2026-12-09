@@ -10,7 +10,7 @@
   图片：只用官方公开的剧照／海报／宣传图，写明出处。FC会员内容与图片一律不放。
 */
 window.HUB = {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "profile": {
   "name": "东启介",
   "nameJa": "東 啓介",
@@ -243,12 +243,27 @@ window.HUB = {
  ],
  "news": [
   {
+   "date": "2026-12-08",
+   "tag": "SNS",
+   "title": "本人X：刀舞《陽伝》大阪第二天结束",
+   "text": "说大阪第二天演完了，顺便祝“みずくん”（梅津瑞树）生日快乐，明天也继续加油。",
+   "url": "https://x.com/keisuke_higashi/status/2130281709061239199",
+   "event": "e78"
+  },
+  {
    "date": "2026-12-07",
    "tag": "SNS",
    "title": "本人X：转发シネマトゥデイ的《麦斯》十二支同盟座谈会视频",
    "text": "引用了シネマトゥデイ发的十二支同盟七人座谈会采访视频（大家聊到华武利“超戳人”的那段），只配了一句“うれしいねぇ”（好开心呀）。",
    "url": "https://x.com/keisuke_higashi/status/2129793968976400608",
    "event": "e77"
+  },
+  {
+   "date": "2026-12-07",
+   "tag": "SNS",
+   "title": "本人Instagram：久违的照片",
+   "text": "配文“好久没发照片了，12月也一起加油吧”，标签是 #photographer #snapshot #fujifilm。",
+   "url": "https://www.instagram.com/keisuke_higashi_official/p/Dgq9BCAkjQh/"
   },
   {
    "date": "2026-12-06",

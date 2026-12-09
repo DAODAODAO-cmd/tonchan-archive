@@ -24028,10 +24028,6 @@ window.ARCHIVE = {
      "url": "https://www.bilibili.com/video/BV1xBHw6rEyn/"
     },
     {
-     "title": "第11集片段1（B站中字）【中日字幕11-1】假面骑士麦斯 第11集《龙神降临 白虎咆哮》",
-     "url": "https://www.bilibili.com/video/BV1hdyBzsE93/"
-    },
-    {
      "title": "第12集《駆けろ麒麟 呼べよ稲妻》完整版（B站中字）｜【中日字幕12/完整】麦斯麒麟框架首战！优菜神秘力量揭晓！麦斯第12集《奔跑吧麒麟 呼唤吧闪电》",
      "url": "https://www.bilibili.com/video/BV1N213z6E2o/"
     },
@@ -24118,12 +24114,12 @@ window.ARCHIVE = {
    ],
    "videos": [
     {
-     "title": "第11话预告：四足行走的Maou突然出现｜【予告】仮面ライダーマイス　十二支十色　十一話　おばあさんとリド②",
-     "url": "https://www.youtube.com/watch?v=6uFct1dyh84"
+     "title": "第11话《老奶奶与リド②》B站中字｜【中日字幕11-EX】双吴大战！红猫惨遭老奶奶单杀！麦斯十二支十色 第11集 老奶奶和狸断2",
+     "url": "https://www.bilibili.com/video/BV1FpCczbEFv/"
     },
     {
-     "title": "第11话《老奶奶与リド②》B站中字｜【中日字幕11-EX】麦斯十二支十色 第11集 老奶奶和狸断2",
-     "url": "https://www.bilibili.com/video/BV1wF1NzmEaY/"
+     "title": "第11话预告：四足行走的Maou突然出现｜【予告】仮面ライダーマイス　十二支十色　十一話　おばあさんとリド②",
+     "url": "https://www.youtube.com/watch?v=6uFct1dyh84"
     },
     {
      "title": "【予告】十二支十色 八話 十二支ファッションチェック②",
@@ -25111,7 +25107,13 @@ window.ARCHIVE = {
    ],
    "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "官方X：写真集オフショット（12/8）",
+     "https://x.com/TVguidePERSON/status/2130218344154546436"
+    ]
+   ]
   },
   {
    "id": "photo_event_2027-01-10",
@@ -25461,6 +25463,25 @@ window.ARCHIVE = {
    "source": "https://x.com/JerseyBoysJP/status/1577916083331162113",
    "uploadDate": "2022-10-06",
    "dateLabel": "2022.10.06 官方X",
+   "asset": ""
+  },
+  {
+   "id": "BV1FpCczbEFv",
+   "title": "第11话《老奶奶与リド②》B站中字｜【中日字幕11-EX】双吴大战！红猫惨遭老奶奶单杀！麦斯十二支十色 第11集 老奶奶和狸断2",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1FpCczbEFv/",
+   "source": "https://www.bilibili.com/video/BV1FpCczbEFv/",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/25b7a7c116082e51fa42d0b5cfbffd5ee3b5bd16.jpg",
+   "uploadDate": "2026-12-08",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.08 B站上传",
+   "duration": "5:08",
+   "playlists": [],
    "asset": ""
   },
   {
@@ -40140,27 +40161,6 @@ window.ARCHIVE = {
    "available": true
   },
   {
-   "id": "BV1hdyBzsE93",
-   "title": "第11集片段1（B站中字）【中日字幕11-1】假面骑士麦斯 第11集《龙神降临 白虎咆哮》",
-   "channel": "航海水上ライオン連合",
-   "type": "剧集cut",
-   "sourceType": "字幕搬运",
-   "platform": "B站",
-   "url": "https://www.bilibili.com/video/BV1hdyBzsE93/",
-   "source": "https://www.bilibili.com/video/BV1hdyBzsE93/",
-   "playlists": [],
-   "rel": "2026.12.08补充",
-   "asset": "",
-   "thumbnail": "https://i1.hdslb.com/bfs/archive/7f079e1013f3d084c813e0b41fb4940c2d2a31ff.jpg",
-   "uploadDate": "2026-11-25",
-   "duration": "6:37",
-   "years": [
-    "2026"
-   ],
-   "dateLabel": "2026.11.25 B站上传",
-   "available": true
-  },
-  {
    "id": "BV1N213z6E2o",
    "title": "第12集《駆けろ麒麟 呼べよ稲妻》完整版（B站中字）｜【中日字幕12/完整】麦斯麒麟框架首战！优菜神秘力量揭晓！麦斯第12集《奔跑吧麒麟 呼唤吧闪电》",
    "channel": "航海水上ライオン連合",
@@ -40338,27 +40338,6 @@ window.ARCHIVE = {
     "2026"
    ],
    "dateLabel": "2026 公开"
-  },
-  {
-   "id": "BV1wF1NzmEaY",
-   "title": "第11话《老奶奶与リド②》B站中字｜【中日字幕11-EX】麦斯十二支十色 第11集 老奶奶和狸断2",
-   "channel": "航海水上ライオン連合",
-   "type": "剧集cut",
-   "sourceType": "字幕搬运",
-   "platform": "B站",
-   "url": "https://www.bilibili.com/video/BV1wF1NzmEaY/",
-   "source": "https://www.bilibili.com/video/BV1wF1NzmEaY/",
-   "playlists": [],
-   "rel": "2026.12.08补充",
-   "asset": "",
-   "thumbnail": "https://i0.hdslb.com/bfs/archive/25b7a7c116082e51fa42d0b5cfbffd5ee3b5bd16.jpg",
-   "uploadDate": "2026-11-27",
-   "duration": "5:08",
-   "years": [
-    "2026"
-   ],
-   "dateLabel": "2026.11.27 B站上传",
-   "available": true
   },
   {
    "id": "BV1RT1vzWEir",
