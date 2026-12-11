@@ -24186,12 +24186,12 @@ window.ARCHIVE = {
      "url": "https://www.bilibili.com/video/BV1ky1TzsEjS/"
     },
     {
-     "title": "第2话《十二支时尚检查①》B站中字｜【中日字幕02-EX】麦斯衍生剧 十二支十色 第2集 十二支时尚检查1",
-     "url": "https://www.bilibili.com/video/BV13L1WzJEba/"
+     "title": "第2话《十二支时尚检查①》B站中字｜【中日字幕02-EX】龙首面具是抑制器！兔姐的十二支穿搭大介绍！麦斯衍生剧 十二支十色 第2集 十二支时尚检查1",
+     "url": "https://www.bilibili.com/video/BV1VYCHzGEHK/"
     },
     {
-     "title": "第8话《十二支时尚检查②》B站中字｜【中日字幕08-EX】麦斯十二支十色 第8集 十二支时尚检查2",
-     "url": "https://www.bilibili.com/video/BV1Hw1NzjELE/"
+     "title": "第8话《十二支时尚检查②》B站中字｜【中日字幕08-EX】猴/鸡/狗/猫/兔走T台！红猫调戏兔姐！麦斯十二支十色 第8集 十二支时尚检查2",
+     "url": "https://www.bilibili.com/video/BV1VhCHzCE15/"
     }
    ],
    "pending": false,
@@ -24531,7 +24531,7 @@ window.ARCHIVE = {
    "crew": "编剧／导演：末满健一",
    "key": "",
    "url": "https://stage-toukenranbu.jp/stage/",
-   "note": "11月10日预演；东京11月11–29日；大阪12月6–23日；东京凯旋12月29–31日。后续场次尚未发生。 东京凯旋公演12月29–31日有“岁末感谢·开运巡游”企画（刀剑男士演员巡游各层客席，并发放开运团扇）。",
+   "note": "11月10日预演；东京11月11–29日；大阪12月6–23日；东京凯旋12月29–31日。后续场次尚未发生。 东京凯旋公演12月29–31日有“岁末感谢·开运巡游”企画（刀剑男士演员巡游各层客席，并发放开运团扇）。 12月31日大千秋乐前后编在日本各地影院直播，台湾4家影城同步上映。",
    "status": "",
    "origin": "现官网补充",
    "dateKind": "作品首演日",
@@ -24572,7 +24572,13 @@ window.ARCHIVE = {
    "workRoma": "YODEN",
    "roleName": "烛台切光忠",
    "cardPhoto": "assets/img/ext/40cf696a3e65aa14.jpg",
-   "cardPoster": "assets/img/ext/f9f9767bb5255de4.jpg"
+   "cardPoster": "assets/img/ext/f9f9767bb5255de4.jpg",
+   "links": [
+    [
+     "影院直播",
+     "https://stage-toukenranbu.jp/stage/live-viewing"
+    ]
+   ]
   },
   {
    "id": "mag_animage2612",
@@ -40382,45 +40388,45 @@ window.ARCHIVE = {
    "available": true
   },
   {
-   "id": "BV13L1WzJEba",
-   "title": "第2话《十二支时尚检查①》B站中字｜【中日字幕02-EX】麦斯衍生剧 十二支十色 第2集 十二支时尚检查1",
+   "id": "BV1VYCHzGEHK",
+   "title": "第2话《十二支时尚检查①》B站中字｜【中日字幕02-EX】龙首面具是抑制器！兔姐的十二支穿搭大介绍！麦斯衍生剧 十二支十色 第2集 十二支时尚检查1",
    "channel": "航海水上ライオン連合",
    "type": "剧集cut",
    "sourceType": "字幕搬运",
    "platform": "B站",
-   "url": "https://www.bilibili.com/video/BV13L1WzJEba/",
-   "source": "https://www.bilibili.com/video/BV13L1WzJEba/",
+   "url": "https://www.bilibili.com/video/BV1VYCHzGEHK/",
+   "source": "https://www.bilibili.com/video/BV1VYCHzGEHK/",
    "playlists": [],
-   "rel": "2026.12.08补充",
+   "rel": "2026.12.11重传",
    "asset": "",
-   "thumbnail": "https://i1.hdslb.com/bfs/archive/afc8d18457515dd3b644f062134c3e3ab149404f.jpg",
-   "uploadDate": "2026-11-27",
-   "duration": "7:13",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/5c0e5f65fb643248135d9855aedce20c73b2bb42.jpg",
+   "uploadDate": "2026-12-11",
+   "duration": "7:16",
    "years": [
     "2026"
    ],
-   "dateLabel": "2026.11.27 B站上传",
+   "dateLabel": "2026.12.11 B站上传",
    "available": true
   },
   {
-   "id": "BV1Hw1NzjELE",
-   "title": "第8话《十二支时尚检查②》B站中字｜【中日字幕08-EX】麦斯十二支十色 第8集 十二支时尚检查2",
+   "id": "BV1VhCHzCE15",
+   "title": "第8话《十二支时尚检查②》B站中字｜【中日字幕08-EX】猴/鸡/狗/猫/兔走T台！红猫调戏兔姐！麦斯十二支十色 第8集 十二支时尚检查2",
    "channel": "航海水上ライオン連合",
    "type": "剧集cut",
    "sourceType": "字幕搬运",
    "platform": "B站",
-   "url": "https://www.bilibili.com/video/BV1Hw1NzjELE/",
-   "source": "https://www.bilibili.com/video/BV1Hw1NzjELE/",
+   "url": "https://www.bilibili.com/video/BV1VhCHzCE15/",
+   "source": "https://www.bilibili.com/video/BV1VhCHzCE15/",
    "playlists": [],
-   "rel": "2026.12.08补充",
+   "rel": "2026.12.11重传",
    "asset": "",
    "thumbnail": "https://i1.hdslb.com/bfs/archive/7aa1df10ef89846570624cd7d9f0b4d10affe0c4.jpg",
-   "uploadDate": "2026-11-27",
+   "uploadDate": "2026-12-11",
    "duration": "5:41",
    "years": [
     "2026"
    ],
-   "dateLabel": "2026.11.27 B站上传",
+   "dateLabel": "2026.12.11 B站上传",
    "available": true
   },
   {
