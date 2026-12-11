@@ -10,7 +10,7 @@
   图片：只用官方公开的剧照／海报／宣传图，写明出处。FC会员内容与图片一律不放。
 */
 window.HUB = {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "profile": {
   "name": "东启介",
   "nameJa": "東 啓介",
@@ -6281,6 +6281,11 @@ window.HUB = {
      "t": "全13种",
      "img": "assets/img/ext/chaya-puzzle-card.jpg",
      "href": "assets/img/ext/chaya-puzzle-card.jpg"
+    },
+    {
+     "t": "实物照（12/11开卖当天）",
+     "img": "assets/img/ext/a94af295bd642687.jpg",
+     "href": "assets/img/ext/a94af295bd642687.jpg"
     }
    ]
   },
