@@ -24114,6 +24114,10 @@ window.ARCHIVE = {
    ],
    "videos": [
     {
+     "title": "第14话预告｜【予告】仮面ライダーマイス　十二支十色　十四話　おばあさんとリド③",
+     "url": "https://www.youtube.com/watch?v=Mi64FbW_c5Q"
+    },
+    {
      "title": "第11话《老奶奶与リド②》B站中字｜【中日字幕11-EX】双吴大战！红猫惨遭老奶奶单杀！麦斯十二支十色 第11集 老奶奶和狸断2",
      "url": "https://www.bilibili.com/video/BV1FpCczbEFv/"
     },
@@ -25395,6 +25399,26 @@ window.ARCHIVE = {
   }
  ],
  "videos": [
+  {
+   "id": "Mi64FbW_c5Q",
+   "title": "十二支十色 第14话预告｜【予告】仮面ライダーマイス　十二支十色　十四話　おばあさんとリド③",
+   "channel": "東映特撮YouTube Official",
+   "type": "预告／宣传",
+   "platform": "YouTube",
+   "sourceType": "官方／机构",
+   "url": "https://www.youtube.com/watch?v=Mi64FbW_c5Q",
+   "source": "https://www.youtube.com/watch?v=Mi64FbW_c5Q",
+   "thumbnail": "https://i.ytimg.com/vi/Mi64FbW_c5Q/hqdefault.jpg",
+   "uploadDate": "2026-12-12",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.12 公开",
+   "duration": "0:15",
+   "playlists": [],
+   "asset": "",
+   "rel": "2026.12.12补充"
+  },
   {
    "id": "x2119228631981658419",
    "title": "最新写真集（暂定名）拍摄花絮",
@@ -31870,23 +31894,24 @@ window.ARCHIVE = {
    "asset": "xad43f301bd693947"
   },
   {
-   "id": "BV1VfHC6uEDk",
-   "title": "华武利个人cut｜TV合集",
+   "id": "BV1GVC3zLEs3",
+   "title": "华武利个人cut｜TV合集（B站中字，FSD炸鸽社字幕；原标题「华武利个人TV合集cut」）",
    "channel": "誰もいない-",
    "type": "剧集cut",
-   "sourceType": "转载",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV1GVC3zLEs3/",
+   "source": "https://www.bilibili.com/video/BV1GVC3zLEs3/",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/652f04928be4b9105aa2d34884be1e9f66759d2e.jpg",
+   "uploadDate": "2026-12-06",
    "years": [
     "2026"
    ],
-   "url": "https://www.bilibili.com/video/BV1VfHC6uEDk/",
-   "thumbnail": "https://i0.hdslb.com/bfs/archive/d71374a378e35b6eb3abb6affd4b854d96e86155.jpg",
+   "dateLabel": "2026.12.06 B站上传",
+   "duration": "21:50",
    "playlists": [],
-   "platform": "B站",
-   "rel": "B站有｜《麦斯》中华武利出场片段剪辑。",
-   "source": "https://www.bilibili.com/video/BV1VfHC6uEDk/",
-   "uploadDate": "2026-10-07",
-   "dateLabel": "2026.10.07 B站上传",
-   "asset": "x8e451808c0d0b5c5"
+   "asset": "",
+   "rel": "B站有｜《麦斯》中华武利出场片段合集（同一UP主重传的新版）。"
   },
   {
    "id": "BV1aA411T7ww",
