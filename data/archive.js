@@ -24058,6 +24058,10 @@ window.ARCHIVE = {
     {
      "title": "oricon十二支同盟座谈会（B站中字，东启介本人未出镜）｜「仮面ライダーマイス」十二支同盟を徹底解剖！スペシャル座談会",
      "url": "https://www.bilibili.com/video/BV1j6CTz3ExE/"
+    },
+    {
+     "title": "第14集《筋骨隆リュウ！ライジング！》完整版（B站中字），华武利有变身戏｜【中日字幕14/完整】十二支全军出击！麦斯龙升华首战！假面骑士麦斯第14集《强壮大龙！升华！》",
+     "url": "https://www.bilibili.com/video/BV1DJyMzqEfg/"
     }
    ],
    "pending": false,
@@ -25403,6 +25407,25 @@ window.ARCHIVE = {
   }
  ],
  "videos": [
+  {
+   "id": "BV1DJyMzqEfg",
+   "title": "第14集《筋骨隆リュウ！ライジング！》完整版（B站中字），华武利有变身戏｜【中日字幕14/完整】十二支全军出击！麦斯龙升华首战！假面骑士麦斯第14集《强壮大龙！升华！》",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1DJyMzqEfg/",
+   "source": "https://www.bilibili.com/video/BV1DJyMzqEfg/",
+   "playlists": [],
+   "asset": "",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/1247875b9a221364bd959288e6720cea3189e191.jpg",
+   "uploadDate": "2026-12-13",
+   "duration": "23:58",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.13 B站上传"
+  },
   {
    "id": "Mi64FbW_c5Q",
    "title": "十二支十色 第14话预告｜【予告】仮面ライダーマイス　十二支十色　十四話　おばあさんとリド③",

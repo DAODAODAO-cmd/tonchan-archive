@@ -10,7 +10,7 @@
   图片：只用官方公开的剧照／海报／宣传图，写明出处。FC会员内容与图片一律不放。
 */
 window.HUB = {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "profile": {
   "name": "东启介",
   "nameJa": "東 啓介",
@@ -242,6 +242,38 @@ window.HUB = {
   }
  ],
  "news": [
+  {
+   "date": "2026-12-13",
+   "tag": "SNS",
+   "title": "本人X：感谢收看《麦斯》第14话，今天也在刀舞剧场等大家",
+   "text": "说下周也请继续期待，今天依旧在《陽伝》的剧场等大家来。",
+   "url": "https://x.com/keisuke_higashi/status/2131922651354644883",
+   "event": "e77"
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "SNS",
+   "title": "本人X：“华武利好可怕……”",
+   "text": "边看第14话边发的，吐槽起自己演的角色，原文“華武利こわい、、、”。",
+   "url": "https://x.com/keisuke_higashi/status/2131908763263361131",
+   "event": "e77"
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "SNS",
+   "title": "本人X：“不是麒麟，是……龙！？”",
+   "text": "第14话播到龙登场时发的，原文“麒麟じゃなくて、、龍！？！”。",
+   "url": "https://x.com/keisuke_higashi/status/2131908196784804223",
+   "event": "e77"
+  },
+  {
+   "date": "2026-12-13",
+   "tag": "SNS",
+   "title": "本人X：“变身……”",
+   "text": "第14话华武利变身那段播出时发的，只有一句“変身。。。”。",
+   "url": "https://x.com/keisuke_higashi/status/2131907443601072443",
+   "event": "e77"
+  },
   {
    "date": "2026-12-12",
    "tag": "SNS",
