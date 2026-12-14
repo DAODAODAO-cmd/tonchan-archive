@@ -24062,6 +24062,10 @@ window.ARCHIVE = {
     {
      "title": "第14集《筋骨隆リュウ！ライジング！》完整版（B站中字），华武利有变身戏｜【中日字幕14/完整】十二支全军出击！麦斯龙升华首战！假面骑士麦斯第14集《强壮大龙！升华！》",
      "url": "https://www.bilibili.com/video/BV1DJyMzqEfg/"
+    },
+    {
+     "title": "《麦斯》第14集演员花絮&感想（B站中字），东启介出镜｜【中日字幕】主角坐导演席是东映传统吗 麦斯14集演员花絮&感想",
+     "url": "https://www.bilibili.com/video/BV1smCkzWECF/"
     }
    ],
    "pending": false,
@@ -25407,6 +25411,25 @@ window.ARCHIVE = {
   }
  ],
  "videos": [
+  {
+   "id": "BV1smCkzWECF",
+   "title": "《麦斯》第14集演员花絮&感想（B站中字），东启介出镜｜【中日字幕】主角坐导演席是东映传统吗 麦斯14集演员花絮&感想",
+   "channel": "航海水上ライオン連合",
+   "type": "幕后／拍摄",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV1smCkzWECF/",
+   "source": "https://www.bilibili.com/video/BV1smCkzWECF/",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/31b6468076dface1397d554121e0da8b24d3342a.jpg",
+   "uploadDate": "2026-12-13",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.13 B站上传",
+   "duration": "2:11",
+   "playlists": [],
+   "asset": ""
+  },
   {
    "id": "BV1DJyMzqEfg",
    "title": "第14集《筋骨隆リュウ！ライジング！》完整版（B站中字），华武利有变身戏｜【中日字幕14/完整】十二支全军出击！麦斯龙升华首战！假面骑士麦斯第14集《强壮大龙！升华！》",
