@@ -24369,6 +24369,36 @@ window.ARCHIVE = {
    "playlistLinks": []
   },
   {
+   "id": "mag_televikun2611",
+   "date": "2026-09-30",
+   "end": "",
+   "category": "杂志",
+   "title": "《てれびくん》2026年11·12月号",
+   "japanese": "てれびくん 11・12月号",
+   "role": "《假面骑士麦斯》关联刊物",
+   "crew": "",
+   "key": "",
+   "url": "https://televi-kun.net/wp/book_archive/1136/",
+   "note": "小学馆的儿童特摄杂志正刊，2,090日元（含税）。《麦斯》大特集32页，封面右下排着十二支同盟的骑士，假面骑士Maou也在里面。本物附录是《麦斯》的「ライドエグズ1」特别版（闪粉加料，装进另售的变身腰带会响起优菜的声音），另外还有「マイス パーフェクトホビーブック」、宝可梦 Frienda 卡等附录。",
+   "status": "",
+   "origin": "2026.12.14补充",
+   "dateKind": "发售日",
+   "images": [
+    {
+     "url": "https://televi-kun.net/wp/wp-content/uploads/2026/09/20260925134138-scaled.jpg",
+     "caption": "封面",
+     "source": "https://televi-kun.net/wp/book_archive/1136/",
+     "asset": "x9ed19d431c0963cb",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "pending": false,
+   "kind": "活动／作品",
+   "playlistLinks": [],
+   "links": []
+  },
+  {
    "id": "mag_televikun2612",
    "date": "2026-10-28",
    "end": "",
@@ -45885,7 +45915,8 @@ window.ARCHIVE = {
   "x8bdbd01997345c6b": "assets/img/ext/8bdbd01997345c6b.jpg",
   "xf5d96f86c0e86103": "assets/img/ext/f5d96f86c0e86103.jpg",
   "x1b74cc0a0f93531e": "assets/img/ext/1b74cc0a0f93531e.jpg",
-  "x7e2b84cf83af1585": "assets/img/ext/7e2b84cf83af1585.jpg"
+  "x7e2b84cf83af1585": "assets/img/ext/7e2b84cf83af1585.jpg",
+  "x9ed19d431c0963cb": "assets/img/ext/9ed19d431c0963cb.jpg"
  },
  "biliLeads": [
   {
