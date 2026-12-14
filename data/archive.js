@@ -23623,6 +23623,13 @@ window.ARCHIVE = {
      "source": "https://www.talent-databank.co.jp/special/interview/56797/",
      "asset": "xe0aad930fae9a02f",
      "resolution": ""
+    },
+    {
+     "url": "https://www.talent-databank.co.jp/special/wp-content/uploads/2026/09/01-1-1.jpg",
+     "caption": "Talent Databank 采访摄影（四人合照）",
+     "source": "https://www.talent-databank.co.jp/special/interview/56797/",
+     "asset": "x7e2b84cf83af1585",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -45877,7 +45884,8 @@ window.ARCHIVE = {
   "xafb713850d4fe073": "assets/img/ext/afb713850d4fe073.jpg",
   "x8bdbd01997345c6b": "assets/img/ext/8bdbd01997345c6b.jpg",
   "xf5d96f86c0e86103": "assets/img/ext/f5d96f86c0e86103.jpg",
-  "x1b74cc0a0f93531e": "assets/img/ext/1b74cc0a0f93531e.jpg"
+  "x1b74cc0a0f93531e": "assets/img/ext/1b74cc0a0f93531e.jpg",
+  "x7e2b84cf83af1585": "assets/img/ext/7e2b84cf83af1585.jpg"
  },
  "biliLeads": [
   {
