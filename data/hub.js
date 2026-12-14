@@ -6814,6 +6814,22 @@ window.HUB = {
    "date": "2026-09-04",
    "src": "体育日本",
    "url": "https://www.sponichi.co.jp/entertainment/news/2026/09/04/articles/20260904s00041000036000c.html"
+  },
+  {
+   "topic": "华武利",
+   "zh": "华武利的魅力是压倒性的强大，但他又不是一味的BOSS样，有点俏皮，那份可爱也是他的魅力。",
+   "ja": "ちょっとお茶目な部分もあって",
+   "date": "2026-09-01",
+   "src": "Talent Databank",
+   "url": "https://www.talent-databank.co.jp/special/interview/56797/"
+  },
+  {
+   "topic": "共演者",
+   "zh": "说安宅波飒很会跟人拉近距离，其实却容易紧张，在镜头前手忙脚乱的样子很可爱。",
+   "ja": "意外と緊張しい",
+   "date": "2026-09-01",
+   "src": "Talent Databank",
+   "url": "https://www.talent-databank.co.jp/special/interview/56797/"
   }
  ]
 };

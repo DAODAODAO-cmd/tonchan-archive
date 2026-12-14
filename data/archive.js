@@ -23599,17 +23599,24 @@ window.ARCHIVE = {
    "date": "2026-09-01",
    "end": "",
    "category": "采访／连载",
-   "title": "Talent Databank｜《麦斯》四位主演专访",
+   "title": "Talent Databank｜《麦斯》四位主演座谈",
    "japanese": "秋谷郁甫×安宅波颯×堀川梨心×東啓介 インタビュー",
    "role": "",
    "crew": "",
    "key": "",
    "url": "https://www.talent-databank.co.jp/special/interview/56797/",
-   "note": "四位演员谈各自角色、拍摄中发现的彼此魅力及故事看点。",
+   "note": "《麦斯》开播前，秋谷郁甫、安宅波飒、堀川梨心和东启介的四人座谈。东启介说华武利的魅力在于压倒性的强大，但又不是一味端着BOSS架子，带点俏皮，这份可爱也是他的魅力；十二支同盟内部的剧情会越挖越深，统领十二支的华武利的位置也会越来越有意思。安宅波飒说第一次见东启介时觉得“气场好强、好可怕”，后来一起拍戏，被他很温柔地说了句“请多关照”，才知道是个温柔的人。东启介则说安宅很会跟人拉近距离，其实却容易紧张，在镜头前手忙脚乱地想集中精神的样子很可爱。",
    "status": "发行方资料确认",
    "origin": "原始发布页",
    "dateKind": "文章发布日期",
    "images": [
+    {
+     "url": "https://www.talent-databank.co.jp/special/wp-content/uploads/2026/09/03-1-1.jpg",
+     "caption": "Talent Databank 采访摄影（东启介单人）",
+     "source": "https://www.talent-databank.co.jp/special/interview/56797/",
+     "asset": "x1b74cc0a0f93531e",
+     "resolution": ""
+    },
     {
      "url": "https://www.talent-databank.co.jp/special/wp-content/uploads/2026/09/top011.jpg",
      "caption": "Talent Databank 采访图",
@@ -23621,7 +23628,8 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "文章",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/1b74cc0a0f93531e.jpg"
   },
   {
    "id": "mag_mc_83740228",
@@ -45868,7 +45876,8 @@ window.ARCHIVE = {
   "x6d2b95623ae30169": "assets/img/ext/6d2b95623ae30169.jpg",
   "xafb713850d4fe073": "assets/img/ext/afb713850d4fe073.jpg",
   "x8bdbd01997345c6b": "assets/img/ext/8bdbd01997345c6b.jpg",
-  "xf5d96f86c0e86103": "assets/img/ext/f5d96f86c0e86103.jpg"
+  "xf5d96f86c0e86103": "assets/img/ext/f5d96f86c0e86103.jpg",
+  "x1b74cc0a0f93531e": "assets/img/ext/1b74cc0a0f93531e.jpg"
  },
  "biliLeads": [
   {
