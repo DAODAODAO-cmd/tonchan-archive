@@ -7215,6 +7215,54 @@ window.ARCHIVE = {
    "kind": "bromide"
   },
   {
+   "id": "bro_201812",
+   "date": "2018-12-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2018年12月〉",
+   "japanese": "WE SHOPオフィシャルブロマイド ～2018年12月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://ameblo.jp/we-goodsinfo/entry-12420814096.html",
+   "note": "WE SHOP表参道店和ワタナベ商店（7net）当月的WE官方生写真，阵容：荒木宏文、三津谷亮、陳内将、山田裕貴、前山剛久、中尾暢樹、東啓介、近藤頌利、納谷健。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12420814096.html"
+    ]
+   ]
+  },
+  {
+   "id": "bro_201901",
+   "date": "2019-01-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2019年1月〉",
+   "japanese": "WE SHOPオフィシャルブロマイド ～2019年1月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://ameblo.jp/we-goodsinfo/entry-12427459497.html",
+   "note": "WE SHOP表参道店1/5–1/30、アニメイト梅田・天王寺・池袋的出张店1/5–1/31单张出售（每张160日元）；ワタナベ商店（7net）1/7–1/31按人4枚一组出售（640日元）。阵容：荒木宏文、三津谷亮、陳内将、山田裕貴、前山剛久、中尾暢樹、東啓介、近藤頌利、納谷健。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12427459497.html"
+    ]
+   ]
+  },
+  {
    "id": "mag_fs1744758",
    "date": "2018-11-05",
    "end": "",
@@ -8005,7 +8053,7 @@ window.ARCHIVE = {
    "date": "2019-06-01",
    "category": "周边",
    "title": "WE官方生写真〈2019年6月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WE SHOPオフィシャルブロマイド ～2019年6月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -8156,7 +8204,7 @@ window.ARCHIVE = {
    "date": "2019-08-01",
    "category": "周边",
    "title": "WE官方生写真〈2019年8月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WE SHOPオフィシャルブロマイド ～2019年8月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -8182,7 +8230,7 @@ window.ARCHIVE = {
    "date": "2019-10-01",
    "category": "周边",
    "title": "WE官方生写真〈2019年10月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WE SHOPオフィシャルブロマイド ～2019年10月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -8481,7 +8529,7 @@ window.ARCHIVE = {
    "date": "2019-12-01",
    "category": "周边",
    "title": "WE官方生写真〈2019年12月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WE SHOPオフィシャルブロマイド ～2019年12月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -8880,7 +8928,7 @@ window.ARCHIVE = {
    "date": "2020-05-01",
    "category": "周边",
    "title": "WE官方生写真〈2020年5月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2020年5月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -8906,7 +8954,7 @@ window.ARCHIVE = {
    "date": "2020-06-01",
    "category": "周边",
    "title": "WE官方生写真〈2020年6月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2020年6月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -9167,7 +9215,7 @@ window.ARCHIVE = {
    "date": "2020-07-01",
    "category": "周边",
    "title": "WE官方生写真〈2020年7月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2020年7月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -9385,7 +9433,7 @@ window.ARCHIVE = {
    "date": "2020-08-01",
    "category": "周边",
    "title": "WE官方生写真〈2020年8月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2020年8月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -9506,7 +9554,7 @@ window.ARCHIVE = {
    "date": "2020-09-01",
    "category": "周边",
    "title": "WE官方生写真〈2020年9月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2020年9月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -10331,7 +10379,7 @@ window.ARCHIVE = {
    "date": "2021-01-01",
    "category": "周边",
    "title": "WE官方生写真〈2021年1月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2021年1月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -11554,7 +11602,7 @@ window.ARCHIVE = {
    "date": "2021-04-01",
    "category": "周边",
    "title": "WE官方生写真〈2021年4月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2021年4月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -11923,7 +11971,7 @@ window.ARCHIVE = {
    "date": "2021-08-01",
    "category": "周边",
    "title": "WE官方生写真〈2021年8月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2021年8月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -12132,7 +12180,7 @@ window.ARCHIVE = {
    "date": "2021-10-01",
    "category": "周边",
    "title": "WE官方生写真〈2021年10月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2021年10月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -12261,7 +12309,7 @@ window.ARCHIVE = {
    "date": "2021-11-01",
    "category": "周边",
    "title": "WE官方生写真〈2021年11月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2021年11月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -12281,6 +12329,30 @@ window.ARCHIVE = {
    "videos": [],
    "kind": "bromide",
    "end": ""
+  },
+  {
+   "id": "bro_202112",
+   "date": "2021-12-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2021年12月〉",
+   "japanese": "WEオフィシャルブロマイド ～2021年12月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://ameblo.jp/we-goodsinfo/entry-12710358221.html",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚），阵容：荒木宏文、陳内将、山田裕貴、前山剛久、中尾暢樹、東啓介、近藤頌利、納谷健、綱啓永、井上想良。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12710358221.html"
+    ]
+   ]
   },
   {
    "id": "m438",
@@ -12533,7 +12605,7 @@ window.ARCHIVE = {
    "date": "2022-01-01",
    "category": "周边",
    "title": "WE官方生写真〈2022年1月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2022年1月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -13040,7 +13112,7 @@ window.ARCHIVE = {
    "date": "2022-02-01",
    "category": "周边",
    "title": "WE官方生写真〈2022年2月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2022年2月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -13060,6 +13132,30 @@ window.ARCHIVE = {
    "videos": [],
    "kind": "bromide",
    "end": ""
+  },
+  {
+   "id": "bro_202203",
+   "date": "2022-03-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2022年3月〉",
+   "japanese": "WEオフィシャルブロマイド ～2022年3月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://ameblo.jp/we-goodsinfo/entry-12728592163.html",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚），阵容：荒木宏文、陳内将、中尾暢樹、東啓介、近藤頌利、納谷健、綱啓永、井上想良。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12728592163.html"
+    ]
+   ]
   },
   {
    "id": "web_more73966",
@@ -13566,7 +13662,7 @@ window.ARCHIVE = {
    "date": "2022-04-01",
    "category": "周边",
    "title": "WE官方生写真〈2022年4月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2022年4月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -13788,7 +13884,7 @@ window.ARCHIVE = {
    "date": "2022-06-01",
    "category": "周边",
    "title": "WE官方生写真〈2022年6月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2022年6月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -13808,6 +13904,54 @@ window.ARCHIVE = {
    "videos": [],
    "kind": "bromide",
    "end": ""
+  },
+  {
+   "id": "bro_202207",
+   "date": "2022-07-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2022年7月〉",
+   "japanese": "WEオフィシャルブロマイド ～2022年7月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://ameblo.jp/we-goodsinfo/entry-12749834591.html",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚），阵容：荒木宏文、陳内将、山田裕貴、中尾暢樹、東啓介、近藤頌利、納谷健、綱啓永、井上想良。这个月起售价调整。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12749834591.html"
+    ]
+   ]
+  },
+  {
+   "id": "bro_202208",
+   "date": "2022-08-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2022年8月〉",
+   "japanese": "WEオフィシャルブロマイド ～2022年8月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://ameblo.jp/we-goodsinfo/entry-12754532612.html",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚），阵容：荒木宏文、陳内将、山田裕貴、中尾暢樹、東啓介、近藤頌利、納谷健、綱啓永、井上想良。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12754532612.html"
+    ]
+   ]
   },
   {
    "id": "e48",
@@ -14158,7 +14302,7 @@ window.ARCHIVE = {
    "date": "2022-09-01",
    "category": "周边",
    "title": "WE官方生写真〈2022年9月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2022年9月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -14178,6 +14322,69 @@ window.ARCHIVE = {
    "videos": [],
    "kind": "bromide",
    "end": ""
+  },
+  {
+   "id": "bro_202211",
+   "date": "2022-11-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2022年11月〉",
+   "japanese": "WEオフィシャルブロマイド ～2022年11月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://ameblo.jp/we-goodsinfo/entry-12769222340.html",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚），阵容：荒木宏文、陳内将、山田裕貴、中尾暢樹、東啓介、近藤頌利、納谷健、綱啓永、井上想良。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12769222340.html"
+    ]
+   ]
+  },
+  {
+   "id": "bro_202212",
+   "date": "2022-12-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2022年12月〉",
+   "japanese": "WEオフィシャルブロマイド ～2022年12月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://x.com/higashi_staff/status/1603335480858202112",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚），阵容：荒木宏文、陳内将、山田裕貴、中尾暢樹、東啓介、綱啓永、井上想良。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/FkAxHwNUcAAWluE?format=jpg&name=large",
+     "caption": "2022年12月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1603335480858202112",
+     "asset": "xa1ad1e5526d7b520",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/FkAxHwJUoAEUbEB?format=jpg&name=large",
+     "caption": "2022年12月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1603335480858202112",
+     "asset": "xc25bae789646e3fc",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12775589533.html"
+    ]
+   ]
   },
   {
    "id": "mag_fs2295085",
@@ -15102,6 +15309,45 @@ window.ARCHIVE = {
    "kind": "bromide"
   },
   {
+   "id": "bro_202303",
+   "date": "2023-03-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2023年3月〉",
+   "japanese": "WEオフィシャルブロマイド ～2023年3月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://x.com/we_goods_info/status/1630765048581746689",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚），阵容：荒木宏文、陳内将、山田裕貴、中尾暢樹、東啓介、近藤頌利、綱啓永。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/FrQ9FhRakAAT_2S?format=jpg&name=large",
+     "caption": "2023年3月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1635999739023073280",
+     "asset": "xb8b6707d53e5e1d9",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/FrQ9FhRaEAAaqt6?format=jpg&name=large",
+     "caption": "2023年3月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1635999739023073280",
+     "asset": "xaa0b7b1ec64d6c23",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12789241822.html"
+    ]
+   ]
+  },
+  {
    "id": "s152",
    "date": "2023-02-03",
    "end": "",
@@ -15566,7 +15812,7 @@ window.ARCHIVE = {
    "date": "2023-04-01",
    "category": "周边",
    "title": "WE官方生写真〈2023年4月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2023年4月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -15581,11 +15827,188 @@ window.ARCHIVE = {
      "caption": "7net 官方商品图",
      "source": "",
      "asset": "x1c37b8a5521a336f"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/Ft1MxX9aUAEuDfK?format=jpg&name=large",
+     "caption": "2023年4月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1647557456887975936",
+     "asset": "x32a9adf3d9050352",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/Ft1MxYBagAApWXi?format=jpg&name=large",
+     "caption": "2023年4月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1647557456887975936",
+     "asset": "x91d7affc6633c987",
+     "resolution": ""
     }
    ],
    "videos": [],
    "kind": "bromide",
    "end": ""
+  },
+  {
+   "id": "bro_202305",
+   "date": "2023-05-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2023年5月〉",
+   "japanese": "WEオフィシャルブロマイド ～2023年5月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://x.com/7_netshopping/status/1652870466154168320",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚），阵容：荒木宏文、陳内将、中尾暢樹、東啓介、近藤頌利、綱啓永、井上想良。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/FuoBjf2acAAmgYz?format=jpg&name=large",
+     "caption": "7net 官方商品图（7net官方X）",
+     "source": "https://x.com/7_netshopping/status/1652870466154168320",
+     "asset": "xa8dc1386593ca9ee",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/FwKnjMuaUAIlvAF?format=jpg&name=large",
+     "caption": "2023年5月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1658071873790541826",
+     "asset": "x7c3bc9add82a42c9",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/FwKnjMraQAAyRaw?format=jpg&name=large",
+     "caption": "2023年5月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1658071873790541826",
+     "asset": "x648c47117a077510",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12800035355.html"
+    ]
+   ]
+  },
+  {
+   "id": "bro_202306",
+   "date": "2023-06-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2023年6月〉",
+   "japanese": "WEオフィシャルブロマイド ～2023年6月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://x.com/7_netshopping/status/1664104488834338816",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚），阵容：荒木宏文、陳内将、中尾暢樹、東啓介、近藤頌利、綱啓永、井上想良。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/FwYenGGaYAAwtA2?format=jpg&name=large",
+     "caption": "7net 官方商品图（7net官方X）",
+     "source": "https://x.com/7_netshopping/status/1664104488834338816",
+     "asset": "x9ae0dcc1aa848b6a",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/Fyo3U48aUAENxvj?format=jpg&name=large",
+     "caption": "2023年6月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1669207448077635584",
+     "asset": "xda65007355bb4d99",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12804076215.html"
+    ]
+   ]
+  },
+  {
+   "id": "bro_202307",
+   "date": "2023-07-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2023年7月〉",
+   "japanese": "WEオフィシャルブロマイド ～2023年7月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://x.com/7_netshopping/status/1675700899015180288",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚），阵容：新木宏典、陳内将、中尾暢樹、東啓介、近藤頌利、綱啓永、井上想良。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/FzhJhfFacAMXJKb?format=jpg&name=large",
+     "caption": "7net 官方商品图（7net官方X）",
+     "source": "https://x.com/7_netshopping/status/1675700899015180288",
+     "asset": "x2edbca0cb6ba307b",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/F1NF_VJaQAEiWB_?format=jpg&name=large",
+     "caption": "2023年7月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1680764047900426241",
+     "asset": "x801bb1a70475656c",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12808405125.html"
+    ]
+   ]
+  },
+  {
+   "id": "bro_202308",
+   "date": "2023-08-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2023年8月〉",
+   "japanese": "WEオフィシャルブロマイド ～2023年8月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://x.com/higashi_staff/status/1691302130622320640",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚），阵容：新木宏典、陳内将、中尾暢樹、東啓介、近藤頌利、綱啓永、井上想良。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/F3i2UhvacAAyViw?format=jpg&name=large",
+     "caption": "2023年8月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1691302130622320640",
+     "asset": "x46935137aa6c27af",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/F3i2Uhxa4AA3HWR?format=jpg&name=large",
+     "caption": "2023年8月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1691302130622320640",
+     "asset": "x513e371f0582fe1e",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12811939478.html"
+    ]
+   ]
   },
   {
    "id": "s176",
@@ -16760,7 +17183,7 @@ window.ARCHIVE = {
    "date": "2023-09-01",
    "category": "周边",
    "title": "WE官方生写真〈2023年9月〉",
-   "japanese": "WE SHOPオフィシャルブロマイド ～2017年2月～",
+   "japanese": "WEオフィシャルブロマイド ～2023年9月～",
    "role": "",
    "crew": "",
    "key": false,
@@ -16775,11 +17198,71 @@ window.ARCHIVE = {
      "caption": "7net 官方商品图",
      "source": "",
      "asset": "x56d95b2c711f80f7"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/F6CEU9YbcAAFkub?format=jpg&name=large",
+     "caption": "2023年9月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1702506159662620836",
+     "asset": "xe98ab5329dd73feb",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/F6CEU9ZaQAAfycM?format=jpg&name=large",
+     "caption": "2023年9月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1702506159662620836",
+     "asset": "xa4a20fbe387764f8",
+     "resolution": ""
     }
    ],
    "videos": [],
    "kind": "bromide",
    "end": ""
+  },
+  {
+   "id": "bro_202310",
+   "date": "2023-10-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2023年10月〉",
+   "japanese": "WEオフィシャルブロマイド ～2023年10月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://x.com/higashi_staff/status/1708690821086863797",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚），阵容：新木宏典、陳内将、中尾暢樹、東啓介、近藤頌利、綱啓永、井上想良。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/F7Z9PrBaIAAldMf?format=jpg&name=large",
+     "caption": "2023年10月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1708690821086863797",
+     "asset": "x4b6db8d58e57aa14",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/F8ZXj-RbcAA-tj7?format=jpg&name=large",
+     "caption": "2023年10月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1713152989828202800",
+     "asset": "xafb8523448fa5ab7",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/F8ZXj-WbEAAKwxk?format=jpg&name=large",
+     "caption": "2023年10月 生写真（东启介staff X）",
+     "source": "https://x.com/higashi_staff/status/1713152989828202800",
+     "asset": "xb84250b5cccad03f",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12821482596.html"
+    ]
+   ]
   },
   {
    "id": "qj93672",
@@ -19663,6 +20146,66 @@ window.ARCHIVE = {
    ],
    "videos": [],
    "kind": "bromide"
+  },
+  {
+   "id": "bro_202406",
+   "date": "2024-06-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2024年6月〉",
+   "japanese": "WEオフィシャルブロマイド ～2024年6月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://x.com/we_goods_info/status/1801562727145738298",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚），阵容：新木宏典、陳内将、中尾暢樹、東啓介、綱啓永、井上想良、加藤大悟。这个月起，4枚里有1枚印着本人的亲笔留言。",
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/GP_p6lUaQAASeKF?format=jpg&name=large",
+     "caption": "WE官方生写真 2024年6月 阵容宣传图",
+     "source": "https://x.com/we_goods_info/status/1801562727145738298",
+     "asset": "x88eb9104e02cd1f8",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/GPHxa-tasAADjaM?format=jpg&name=large",
+     "caption": "2024年6月 生写真（本人X）",
+     "source": "https://x.com/keisuke_higashi/status/1797483185317789741",
+     "asset": "x1ad57f54592fff48",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/GPHxa9ZaIAAhnuy?format=jpg&name=large",
+     "caption": "2024年6月 生写真（本人X）",
+     "source": "https://x.com/keisuke_higashi/status/1797483185317789741",
+     "asset": "xae0ca814a29fa4d2",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/GQExxaCbEAEc0_T?format=jpg&name=large",
+     "caption": "2024年6月 生写真（本人X）",
+     "source": "https://x.com/keisuke_higashi/status/1801776054945857940",
+     "asset": "x3e63bd08e8fd0f5a",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/GQExxaDaQAAcCOr?format=jpg&name=large",
+     "caption": "2024年6月 生写真（本人X）",
+     "source": "https://x.com/keisuke_higashi/status/1801776054945857940",
+     "asset": "xf578478078ba06f3",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：当月阵容",
+     "https://ameblo.jp/we-goodsinfo/entry-12852437705.html"
+    ]
+   ]
   },
   {
    "id": "mag_fs2520688",
@@ -24476,6 +25019,13 @@ window.ARCHIVE = {
      "caption": "7net 官方商品图",
      "source": "",
      "asset": "xe65e91da7c009505"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HWFpmy8aUAAS7AB?format=jpg&name=large",
+     "caption": "WE官方生写真 2026年11月 阵容宣传图",
+     "source": "https://x.com/we_goods_info/status/2117089419144622119",
+     "asset": "xa5546ad1fb688cc0",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -24921,6 +25471,13 @@ window.ARCHIVE = {
      "caption": "7net 官方商品图",
      "source": "https://7net.omni7.jp/detail/2190055319.html",
      "asset": "x8db4843f4c3acdf5"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HYbCIqGbAAEG_op?format=jpg&name=large",
+     "caption": "WE官方生写真 2026年12月 阵容宣传图",
+     "source": "https://x.com/we_goods_info/status/2127602348604469586",
+     "asset": "x54fcdcfd6c5e599f",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -45916,7 +46473,33 @@ window.ARCHIVE = {
   "xf5d96f86c0e86103": "assets/img/ext/f5d96f86c0e86103.jpg",
   "x1b74cc0a0f93531e": "assets/img/ext/1b74cc0a0f93531e.jpg",
   "x7e2b84cf83af1585": "assets/img/ext/7e2b84cf83af1585.jpg",
-  "x9ed19d431c0963cb": "assets/img/ext/9ed19d431c0963cb.jpg"
+  "x9ed19d431c0963cb": "assets/img/ext/9ed19d431c0963cb.jpg",
+  "xa1ad1e5526d7b520": "assets/img/ext/a1ad1e5526d7b520.jpg",
+  "xc25bae789646e3fc": "assets/img/ext/c25bae789646e3fc.jpg",
+  "xb8b6707d53e5e1d9": "assets/img/ext/b8b6707d53e5e1d9.jpg",
+  "xaa0b7b1ec64d6c23": "assets/img/ext/aa0b7b1ec64d6c23.jpg",
+  "xa8dc1386593ca9ee": "assets/img/ext/a8dc1386593ca9ee.jpg",
+  "x7c3bc9add82a42c9": "assets/img/ext/7c3bc9add82a42c9.jpg",
+  "x648c47117a077510": "assets/img/ext/648c47117a077510.jpg",
+  "x9ae0dcc1aa848b6a": "assets/img/ext/9ae0dcc1aa848b6a.jpg",
+  "xda65007355bb4d99": "assets/img/ext/da65007355bb4d99.jpg",
+  "x2edbca0cb6ba307b": "assets/img/ext/2edbca0cb6ba307b.jpg",
+  "x801bb1a70475656c": "assets/img/ext/801bb1a70475656c.jpg",
+  "x46935137aa6c27af": "assets/img/ext/46935137aa6c27af.jpg",
+  "x513e371f0582fe1e": "assets/img/ext/513e371f0582fe1e.jpg",
+  "x4b6db8d58e57aa14": "assets/img/ext/4b6db8d58e57aa14.jpg",
+  "xafb8523448fa5ab7": "assets/img/ext/afb8523448fa5ab7.jpg",
+  "xb84250b5cccad03f": "assets/img/ext/b84250b5cccad03f.jpg",
+  "x88eb9104e02cd1f8": "assets/img/ext/88eb9104e02cd1f8.jpg",
+  "x1ad57f54592fff48": "assets/img/ext/1ad57f54592fff48.jpg",
+  "xae0ca814a29fa4d2": "assets/img/ext/ae0ca814a29fa4d2.jpg",
+  "x3e63bd08e8fd0f5a": "assets/img/ext/3e63bd08e8fd0f5a.jpg",
+  "xf578478078ba06f3": "assets/img/ext/f578478078ba06f3.jpg",
+  "x32a9adf3d9050352": "assets/img/ext/32a9adf3d9050352.jpg",
+  "x91d7affc6633c987": "assets/img/ext/91d7affc6633c987.jpg",
+  "xe98ab5329dd73feb": "assets/img/ext/e98ab5329dd73feb.jpg",
+  "xa4a20fbe387764f8": "assets/img/ext/a4a20fbe387764f8.jpg",
+  "x54fcdcfd6c5e599f": "assets/img/ext/54fcdcfd6c5e599f.jpg"
  },
  "biliLeads": [
   {
