@@ -8252,6 +8252,32 @@ window.ARCHIVE = {
    "end": ""
   },
   {
+   "id": "bro_201911",
+   "date": "2019-11-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2019年11月〉",
+   "japanese": "WEオフィシャルブロマイド ～2019年11月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚）。WE周边博客这段时间没有发阵容公告，这一期是从二手平台上标明月份的整套实物确认的，图也是卖家拍的实物照。",
+   "status": "已结束",
+   "origin": "二手平台实物",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m88202414076_1.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "xf226e85ad586916f",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide"
+  },
+  {
    "id": "e30",
    "date": "2019-10-12",
    "end": "",
@@ -8549,6 +8575,65 @@ window.ARCHIVE = {
    "videos": [],
    "kind": "bromide",
    "end": ""
+  },
+  {
+   "id": "bro_202003",
+   "date": "2020-03-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2020年3月〉",
+   "japanese": "WEオフィシャルブロマイド ～2020年3月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚）。WE周边博客这段时间没有发阵容公告，这一期是从二手平台上标明月份的整套实物确认的，图也是卖家拍的实物照。",
+   "status": "已结束",
+   "origin": "二手平台实物",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m96757783416_1.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "x0bebc2ebd9423aac",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide"
+  },
+  {
+   "id": "bro_202004",
+   "date": "2020-04-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2020年4月〉",
+   "japanese": "WEオフィシャルブロマイド ～2020年4月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚）。WE周边博客这段时间没有发阵容公告，这一期是从二手平台上标明月份的整套实物确认的，图也是卖家拍的实物照。",
+   "status": "已结束",
+   "origin": "二手平台实物",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m24321929017_1.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "x70a42aea6baaac4f",
+     "resolution": ""
+    },
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m24321929017_2.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "xdb5ab078d4c9fce0",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide"
   },
   {
    "id": "mag_fs1910145",
@@ -9569,6 +9654,20 @@ window.ARCHIVE = {
      "caption": "7net 官方商品图",
      "source": "",
      "asset": "xd3f9dd6147e37f1e"
+    },
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m98056142238_1.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "x31183ec85536ee0e",
+     "resolution": ""
+    },
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m98056142238_2.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "xcd5c579d91bc347d",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -9643,6 +9742,39 @@ window.ARCHIVE = {
      "caption": "生写真",
      "source": "https://www.suruga-ya.jp/",
      "asset": "x1950168dda66027c",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide"
+  },
+  {
+   "id": "bro_202011",
+   "date": "2020-11-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2020年11月〉",
+   "japanese": "WEオフィシャルブロマイド ～2020年11月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚）。WE周边博客这段时间没有发阵容公告，这一期是从二手平台上标明月份的整套实物确认的，图也是卖家拍的实物照。",
+   "status": "已结束",
+   "origin": "二手平台实物",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m24978561340_1.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "xc07ea76f2775de62",
+     "resolution": ""
+    },
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m24978561340_2.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "xa289d19c53d45341",
      "resolution": ""
     }
    ],
@@ -10399,6 +10531,39 @@ window.ARCHIVE = {
    "videos": [],
    "kind": "bromide",
    "end": ""
+  },
+  {
+   "id": "bro_202102",
+   "date": "2021-02-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2021年2月〉",
+   "japanese": "WEオフィシャルブロマイド ～2021年2月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚）。WE周边博客这段时间没有发阵容公告，这一期是从二手平台上标明月份的整套实物确认的，图也是卖家拍的实物照。",
+   "status": "已结束",
+   "origin": "二手平台实物",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m11744406140_1.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "xf542c989b2fc976d",
+     "resolution": ""
+    },
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m11744406140_2.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "x6da8a0f8c1846aba",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide"
   },
   {
    "id": "web_sankei210105",
@@ -11624,6 +11789,105 @@ window.ARCHIVE = {
    "end": ""
   },
   {
+   "id": "bro_202105",
+   "date": "2021-05-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2021年5月〉",
+   "japanese": "WEオフィシャルブロマイド ～2021年5月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚）。WE周边博客这段时间没有发阵容公告，这一期是从二手平台上标明月份的整套实物确认的，图也是卖家拍的实物照。",
+   "status": "已结束",
+   "origin": "二手平台实物",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m72310168183_1.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "x15e85e7e3ace67b6",
+     "resolution": ""
+    },
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m72310168183_2.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "xcbf40e29805a8b69",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide"
+  },
+  {
+   "id": "bro_202106",
+   "date": "2021-06-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2021年6月〉",
+   "japanese": "WEオフィシャルブロマイド ～2021年6月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚）。WE周边博客这段时间没有发阵容公告，这一期是从二手平台上标明月份的整套实物确认的，图也是卖家拍的实物照。",
+   "status": "已结束",
+   "origin": "二手平台实物",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m50469541500_1.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "x8a34eabf124e3721",
+     "resolution": ""
+    },
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m50469541500_2.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "x6c0036b2e6b4f37e",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide"
+  },
+  {
+   "id": "bro_202107",
+   "date": "2021-07-01",
+   "category": "周边",
+   "title": "WE官方生写真〈2021年7月〉",
+   "japanese": "WEオフィシャルブロマイド ～2021年7月～",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "",
+   "note": "ワタナベ商店（7net）当月的WE官方生写真套组（L判4枚）。WE周边博客这段时间没有发阵容公告，这一期是从二手平台上标明月份的整套实物确认的，图也是卖家拍的实物照。",
+   "status": "已结束",
+   "origin": "二手平台实物",
+   "dateKind": "month",
+   "images": [
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m83222336195_1.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "x127ec47e82dc066f",
+     "resolution": ""
+    },
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m83222336195_2.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "x0ee71f3714aa4b82",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide"
+  },
+  {
    "id": "m431",
    "date": "2021-04-10",
    "end": "",
@@ -12195,6 +12459,20 @@ window.ARCHIVE = {
      "caption": "7net 官方商品图",
      "source": "",
      "asset": "xf4f344e1528c0e1e"
+    },
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m68702601831_1.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "x66d8ddc752ca9a99",
+     "resolution": ""
+    },
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m68702601831_2.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "xf9cca46ddb047f8e",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -12324,6 +12602,20 @@ window.ARCHIVE = {
      "caption": "7net 官方商品图",
      "source": "",
      "asset": "x6b8291acc62c3db4"
+    },
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m64449615390_1.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "xa72cf4c7db763f7b",
+     "resolution": ""
+    },
+    {
+     "url": "https://static.mercdn.net/item/detail/orig/photos/m64449615390_2.jpg",
+     "caption": "实物照（二手平台卖家拍摄）",
+     "source": "",
+     "asset": "xb463b3353dcee5a9",
+     "resolution": ""
     }
    ],
    "videos": [],
@@ -46499,7 +46791,27 @@ window.ARCHIVE = {
   "x91d7affc6633c987": "assets/img/ext/91d7affc6633c987.jpg",
   "xe98ab5329dd73feb": "assets/img/ext/e98ab5329dd73feb.jpg",
   "xa4a20fbe387764f8": "assets/img/ext/a4a20fbe387764f8.jpg",
-  "x54fcdcfd6c5e599f": "assets/img/ext/54fcdcfd6c5e599f.jpg"
+  "x54fcdcfd6c5e599f": "assets/img/ext/54fcdcfd6c5e599f.jpg",
+  "xf226e85ad586916f": "assets/img/ext/f226e85ad586916f.jpg",
+  "x0bebc2ebd9423aac": "assets/img/ext/0bebc2ebd9423aac.jpg",
+  "x70a42aea6baaac4f": "assets/img/ext/70a42aea6baaac4f.jpg",
+  "xdb5ab078d4c9fce0": "assets/img/ext/db5ab078d4c9fce0.jpg",
+  "xc07ea76f2775de62": "assets/img/ext/c07ea76f2775de62.jpg",
+  "xa289d19c53d45341": "assets/img/ext/a289d19c53d45341.jpg",
+  "xf542c989b2fc976d": "assets/img/ext/f542c989b2fc976d.jpg",
+  "x6da8a0f8c1846aba": "assets/img/ext/6da8a0f8c1846aba.jpg",
+  "x15e85e7e3ace67b6": "assets/img/ext/15e85e7e3ace67b6.jpg",
+  "xcbf40e29805a8b69": "assets/img/ext/cbf40e29805a8b69.jpg",
+  "x8a34eabf124e3721": "assets/img/ext/8a34eabf124e3721.jpg",
+  "x6c0036b2e6b4f37e": "assets/img/ext/6c0036b2e6b4f37e.jpg",
+  "x127ec47e82dc066f": "assets/img/ext/127ec47e82dc066f.jpg",
+  "x0ee71f3714aa4b82": "assets/img/ext/0ee71f3714aa4b82.jpg",
+  "x31183ec85536ee0e": "assets/img/ext/31183ec85536ee0e.jpg",
+  "xcd5c579d91bc347d": "assets/img/ext/cd5c579d91bc347d.jpg",
+  "x66d8ddc752ca9a99": "assets/img/ext/66d8ddc752ca9a99.jpg",
+  "xf9cca46ddb047f8e": "assets/img/ext/f9cca46ddb047f8e.jpg",
+  "xa72cf4c7db763f7b": "assets/img/ext/a72cf4c7db763f7b.jpg",
+  "xb463b3353dcee5a9": "assets/img/ext/b463b3353dcee5a9.jpg"
  },
  "biliLeads": [
   {
