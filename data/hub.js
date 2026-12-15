@@ -6292,7 +6292,7 @@ window.HUB = {
    "date": "2026-10",
    "price": "300円（含税）",
    "publisher": "万代 Gashapon",
-   "image": "assets/img/ext/7a730948045429f8.jpg",
+   "image": "assets/img/ext/83f731bf7cdd1d2b.jpg",
    "points": [
     "めじるしアクセサリー，全4种，其中一款是红色的Maou"
    ],
@@ -6304,7 +6304,19 @@ window.HUB = {
     "state": "unknown",
     "source": "https://gashapon.jp/products/detail.php?jan_code=4582770098419000",
     "note": "2026-12-15 汇总红猫周边时补录。"
-   }
+   },
+   "items": [
+    {
+     "t": "Maou款",
+     "img": "assets/img/ext/83f731bf7cdd1d2b.jpg",
+     "href": "assets/img/ext/83f731bf7cdd1d2b.jpg"
+    },
+    {
+     "t": "全4种",
+     "img": "assets/img/ext/7a730948045429f8.jpg",
+     "href": "assets/img/ext/7a730948045429f8.jpg"
+    }
+   ]
   },
   {
    "title": "庙会面具（假面骑士Maou）",
