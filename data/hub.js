@@ -8143,6 +8143,38 @@ window.HUB = {
     "source": "https://gashapon.jp/products/detail.php?jan_code=4582770122442000",
     "note": "2026-12-15 用户指出后补录；2026年9月第4周发售。"
    }
+  },
+  {
+   "title": "2027 假面骑士麦斯＆假面骑士 挂历（有一页Maou）",
+   "date": "2026-11-11",
+   "price": "1,595円（含税）",
+   "publisher": "东映 ONLINE STORE",
+   "image": "assets/img/ext/39cce593a97b8fb2.jpg",
+   "points": [
+    "A2尺寸、7张的挂墙日历",
+    "其中一页是Maou的红色双腿撑满画面、中间站着麦斯的构图"
+   ],
+   "url": "https://www.toei-onlinestore.com/shop/g/g1326090004/",
+   "cat": "周边",
+   "work": "骑士",
+   "items": [
+    {
+     "t": "Maou那一页",
+     "img": "assets/img/ext/39cce593a97b8fb2.jpg",
+     "href": "assets/img/ext/39cce593a97b8fb2.jpg"
+    },
+    {
+     "t": "封面",
+     "img": "assets/img/ext/202448ed61855d16.jpg",
+     "href": "assets/img/ext/202448ed61855d16.jpg"
+    }
+   ],
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "available",
+    "source": "https://www.toei-onlinestore.com/shop/g/g1326090004/",
+    "note": "东映ONLINE STORE受理到2027/1/31。"
+   }
   }
  ],
  "channels": {
