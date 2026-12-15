@@ -7042,6 +7042,27 @@ window.HUB = {
     "source": "https://ridershow.com/goods.html",
     "note": "巡演会场限定销售。"
    }
+  },
+  {
+   "title": "假面骑士Super Live 2027 会场限定 蓬松闪片贴纸（含Q版Maou）",
+   "date": "2026-11-01",
+   "price": "700円（含税）",
+   "publisher": "仮面ライダースーパーライブ2027",
+   "image": "assets/img/ext/01272751092168f7.jpg",
+   "imagePos": "100% 60%",
+   "points": [
+    "ぷっくりフレークシール，Q版骑士的蓬松闪片贴纸，第二排的红色猫耳那张是Maou",
+    "Super Live会场限定，同一批还有Maou款发带"
+   ],
+   "url": "https://ridershow.com/goods.html",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://ridershow.com/goods.html",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
   }
  ],
  "channels": {
