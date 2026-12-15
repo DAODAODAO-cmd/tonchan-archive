@@ -8157,24 +8157,30 @@ window.HUB = {
    }
   },
   {
-   "title": "仮面ライダーマイス 刮刮卡活动 第2回 限定卡（麦斯 × Maou）",
+   "title": "仮面ライダーマイス 刮刮卡活动 第2・3回 限定卡（含Maou）",
    "date": "2026-10-17",
    "price": "免费（来店特典）",
    "publisher": "万代 玩具卖场",
-   "image": "assets/img/ext/scratch-card-oct.jpg",
+   "image": "assets/img/ext/scratch-photo.jpg",
    "points": [
     "玩具卖场说暗号「マイス」就送一包「スクラッチカードダス 仮面ライダーシリーズ プロモーションカードパック」，每人每天限1包",
-    "每包有1张活动限定卡和1张刮刮卡；限定卡分3回发，第2回（10/17起，发完为止）的图案是麦斯和Maou",
-    "刮出3个以上金色标志可以换「ライドエグズ1（金色版）」"
+    "每包有1张活动限定卡和1张刮刮卡；限定卡分3回发：第2回（10/17起）是麦斯和Maou，第3回（12/5起）是集合图，中间是Maou",
+    "刮出3个以上金色标志可以换「ライドエグズ1（金色版）」",
+    "第二张是实物照片（左列第2回，右列第3回）"
    ],
    "url": "https://toy.bandai.co.jp/ja/series/rider/topics/01_20765/",
    "cat": "周边",
    "work": "骑士",
    "items": [
     {
-     "t": "第2回 限定卡",
+     "t": "第2回 限定卡（官方图）",
      "img": "assets/img/ext/scratch-card-oct.jpg",
      "href": "assets/img/ext/scratch-card-oct.jpg"
+    },
+    {
+     "t": "第2・3回 实物",
+     "img": "assets/img/ext/scratch-photo.jpg",
+     "href": "assets/img/ext/scratch-photo.jpg"
     }
    ],
    "saleReview": {
