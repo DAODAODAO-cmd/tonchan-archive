@@ -5948,7 +5948,8 @@ window.HUB = {
    "image": "assets/img/ext/3a8ff0506b007d33.jpg",
    "points": [
     "《假面骑士麦斯》假面骑士Maou的变身玩具；官方TVCM见视频栏",
-    "发售时买就先到先得送限定Ride Exs，玩具卖场还能免费领限定卡"
+    "发售时买就先到先得送限定Ride Exs，玩具卖场还能免费领限定卡",
+    "附带红猫蛋「ライドエグズ1炎」，放进腰带把蛋敲开会出现带火的猫图案，变身成Maou"
    ],
    "url": "https://toy.bandai.co.jp/ja/series/rider/item/01_21234/",
    "cat": "玩具",
@@ -5958,7 +5959,19 @@ window.HUB = {
     "state": "unknown",
     "source": "https://toy.bandai.co.jp/ja/series/rider/item/01_21234/",
     "note": "官网保留商品介绍与发售日，未提供当前库存。"
-   }
+   },
+   "items": [
+    {
+     "t": "腰带",
+     "img": "assets/img/ext/3a8ff0506b007d33.jpg",
+     "href": "assets/img/ext/3a8ff0506b007d33.jpg"
+    },
+    {
+     "t": "附带的红猫蛋 ライドエグズ1炎",
+     "img": "assets/img/ext/4bca8ee486576850.jpg",
+     "href": "assets/img/ext/4bca8ee486576850.jpg"
+    }
+   ]
   },
   {
    "date": "2026-09-05",
