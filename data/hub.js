@@ -5598,6 +5598,76 @@ window.HUB = {
    }
   },
   {
+   "title": "抓娃娃机奖品 Posing BIG软胶手办（假面骑士Maou）",
+   "date": "2026-12-24",
+   "price": "",
+   "publisher": "BANDAI SPIRITS 奖品",
+   "image": "assets/img/ext/bc1e1e0ea94f2a27.jpg",
+   "points": [
+    "约30cm的大号软胶手办，组装式",
+    "12/24起在游戏中心陆续上机；麦斯也有同款"
+   ],
+   "url": "https://bsp-prize.jp/item/2881618/",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://bsp-prize.jp/item/2881618/",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   },
+   "items": [
+    {
+     "t": "商品图",
+     "img": "assets/img/ext/bc1e1e0ea94f2a27.jpg",
+     "href": "assets/img/ext/bc1e1e0ea94f2a27.jpg"
+    },
+    {
+     "t": "细节",
+     "img": "assets/img/ext/79e275abe834d908.jpg",
+     "href": "assets/img/ext/79e275abe834d908.jpg"
+    }
+   ]
+  },
+  {
+   "title": "抓娃娃机奖品 麦斯＆Zeztz 毛绒挂件（含Maou）",
+   "date": "2026-10-22",
+   "price": "",
+   "publisher": "BANDAI SPIRITS 奖品",
+   "image": "assets/img/ext/8a31bc74268da0c2.jpg",
+   "points": [
+    "ぬいぐるみちゃーむ，约8cm，带松紧绳，全6种，红猫那款是Maou"
+   ],
+   "url": "https://bsp-prize.jp/item/2882047/",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://bsp-prize.jp/item/2882047/",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
+  },
+  {
+   "title": "抓娃娃机奖品 麦斯＆Zeztz 脸型小包（含Maou）",
+   "date": "2026-09-25",
+   "price": "",
+   "publisher": "BANDAI SPIRITS 奖品",
+   "image": "assets/img/ext/afab029098b19637.jpg",
+   "points": [
+    "フェイスポーチ，约10cm，全5种，红猫那款是Maou"
+   ],
+   "url": "https://bsp-prize.jp/item/2882046/",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://bsp-prize.jp/item/2882046/",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
+  },
+  {
    "title": "TAF 假面骑士Mutton（附TAF Maou用Maou Blade）",
    "date": "2026-10-17",
    "price": "4,400円（含税）",
