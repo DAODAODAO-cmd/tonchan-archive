@@ -6719,8 +6719,8 @@ window.HUB = {
    "title": "丸昌 假面骑士麦斯 闪亮贴纸（含Maou）",
    "date": "2026-11",
    "price": "110円（含税）",
-   "publisher": "丸昌",
-   "image": "assets/img/ext/182d976bd620994a.jpg",
+   "publisher": "发售：Sunstar文具／制造：丸昌",
+   "image": "assets/img/ext/marusho-kirakira.jpg",
    "points": [
     "キラキラシール，立体闪亮贴纸，每包1张，共4种；红色的Maou在里面",
     "百元店Seria也有卖"
@@ -6733,7 +6733,14 @@ window.HUB = {
     "state": "unknown",
     "source": "https://marusho-toy.jp/category-rider/",
     "note": "2026-12-15 汇总红猫周边时补录；发售日按官网上图月份。"
-   }
+   },
+   "items": [
+    {
+     "t": "全4种",
+     "img": "assets/img/ext/marusho-kirakira.jpg",
+     "href": "assets/img/ext/marusho-kirakira.jpg"
+    }
+   ]
   },
   {
    "title": "Ganba Legends 街机卡（假面骑士Maou）",
