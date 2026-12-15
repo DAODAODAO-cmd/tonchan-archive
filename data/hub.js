@@ -8168,7 +8168,7 @@ window.HUB = {
     "刮出3个以上金色标志可以换「ライドエグズ1（金色版）」",
     "第二张是实物照片（左列第2回，右列第3回）"
    ],
-   "url": "https://toy.bandai.co.jp/ja/series/rider/topics/01_20765/",
+   "url": "https://toy.bandai.co.jp/ja/topics/01_20765/",
    "cat": "周边",
    "work": "骑士",
    "items": [
@@ -8186,7 +8186,7 @@ window.HUB = {
    "saleReview": {
     "checked": "2026-12-16",
     "state": "unknown",
-    "source": "https://toy.bandai.co.jp/ja/series/rider/topics/01_20765/",
+    "source": "https://toy.bandai.co.jp/ja/topics/01_20765/",
     "note": "2026-12-16 汇总红猫周边时补录。"
    }
   },
