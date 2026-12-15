@@ -5683,6 +5683,38 @@ window.HUB = {
    ]
   },
   {
+   "title": "Sunstar文具 假面骑士麦斯 表扬贴纸（含Maou）",
+   "date": "2026-09",
+   "price": "220円 / 660円（含税）",
+   "publisher": "Sunstar文具",
+   "image": "assets/img/ext/5a5c4407a930e0fa.png",
+   "points": [
+    "「よくできましたシール」60枚（220円）和「NEW!スペシャルよくできましたシールセット」（660円），圆形贴纸里有红色的Maou",
+    "同系列还有涂色本和拼图；官网没写发售日"
+   ],
+   "url": "https://www.sun-star-st.jp/items/260820080501/",
+   "cat": "周边",
+   "work": "骑士",
+   "items": [
+    {
+     "t": "よくできましたシール",
+     "img": "assets/img/ext/5a5c4407a930e0fa.png",
+     "href": "assets/img/ext/5a5c4407a930e0fa.png"
+    },
+    {
+     "t": "スペシャルシールセット",
+     "img": "assets/img/ext/8ccc7ead20d1f47d.png",
+     "href": "assets/img/ext/8ccc7ead20d1f47d.png"
+    }
+   ],
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://www.sun-star-st.jp/items/260820080501/",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
+  },
+  {
    "title": "Ganba Legends 街机卡（假面骑士Maou）",
    "date": "2026-11-12",
    "price": "",
