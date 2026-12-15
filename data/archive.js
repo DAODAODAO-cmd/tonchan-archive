@@ -26362,6 +26362,161 @@ window.ARCHIVE = {
      "https://x.com/keisuke_higashi/status/1902298438680584215"
     ]
    ]
+  },
+  {
+   "category": "周边",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "videos": [],
+   "id": "am_future14",
+   "date": "2014-08-01",
+   "end": "2014-09-30",
+   "dateKind": "month",
+   "title": "「フューチャーシリーズ」生写真 vol.1 ＆ 三人特大Special生写真",
+   "japanese": "フューチャーシリーズ 東啓介ブロマイド～vol.1～／フューチャーシリーズ 特大スペシャルブロマイド（安川純平・宮崎秋人・東 啓介）",
+   "url": "https://ameblo.jp/we-goodsinfo/entry-11911691365.html",
+   "note": "WE SHOP表参道店的「フューチャーシリーズ」个人生写真第1弹，L判每张160日元，先出A・B两种，因为卖得好延长到9/30，9/1起加了新的C。同期还有和安川纯平、宫崎秋人的三人「特大Special生写真」（A4，未公开照，印刷留言和签名，1,200日元），店头卖完后9/1–9/30在ワタナベ商店给WE!プレミアム会员受注贩售，10月中旬发货。",
+   "images": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：vol.1延长＆加新图",
+     "https://ameblo.jp/we-goodsinfo/entry-11911691365.html"
+    ],
+    [
+     "WE官方周边博客：三人特大Special生写真通贩",
+     "https://ameblo.jp/we-goodsinfo/entry-11915032308.html"
+    ]
+   ]
+  },
+  {
+   "category": "周边",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "videos": [],
+   "id": "am_2shot_naya16",
+   "date": "2016-12-15",
+   "end": "2017-01-31",
+   "dateKind": "day",
+   "title": "东启介×纳谷健 双人生写真套组［IN］［OUT］",
+   "japanese": "東啓介・納谷健 2ショットブロマイドセット",
+   "url": "https://ameblo.jp/we-goodsinfo/entry-12226803496.html",
+   "note": "为《舞台刀剑乱舞 虚传 燃烧的本能寺》共演出的双人生写真，同年级的「凸凹组合」。IN／OUT两种，每套3张（双人1张＋两人各1张单人），每套500日元。WE SHOP表参道店、アニメイト梅田・天王寺出张店和ワタナベ商店（7net）2016/12/15–2017/1/31销售。",
+   "images": [
+    {
+     "url": "https://stat.ameba.jp/user_images/20161208/16/we-goodsinfo/b5/6f/j/o0313031313816663047.jpg",
+     "caption": "样图（WE官方周边博客）",
+     "source": "https://ameblo.jp/we-goodsinfo/entry-12226803496.html",
+     "asset": "x8851e85f295d8fd9",
+     "resolution": ""
+    },
+    {
+     "url": "https://stat.ameba.jp/user_images/20161208/16/we-goodsinfo/c9/88/j/o0350022413816668784.jpg",
+     "caption": "样图（WE官方周边博客）",
+     "source": "https://ameblo.jp/we-goodsinfo/entry-12226803496.html",
+     "asset": "xd9c71042cc4211f4",
+     "resolution": ""
+    },
+    {
+     "url": "https://cdn.suruga-ya.jp/database/pics_light/game/g3545443.jpg",
+     "caption": "双人（骏河屋商品图）",
+     "source": "https://www.suruga-ya.jp/",
+     "asset": "xc2e9e5a33fe0b447",
+     "resolution": ""
+    },
+    {
+     "url": "https://cdn.suruga-ya.jp/database/pics_light/game/g3545444.jpg",
+     "caption": "（骏河屋商品图）",
+     "source": "https://www.suruga-ya.jp/",
+     "asset": "xef5869eb0a773aa3",
+     "resolution": ""
+    },
+    {
+     "url": "https://cdn.suruga-ya.jp/database/pics_light/game/g3545445.jpg",
+     "caption": "（骏河屋商品图）",
+     "source": "https://www.suruga-ya.jp/",
+     "asset": "xc112aa16124e1fe6",
+     "resolution": ""
+    },
+    {
+     "url": "https://cdn.suruga-ya.jp/database/pics_light/game/g3545446.jpg",
+     "caption": "单人（骏河屋商品图）",
+     "source": "https://www.suruga-ya.jp/",
+     "asset": "x8b53df3219758cd7",
+     "resolution": ""
+    }
+   ],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：发售通知",
+     "https://ameblo.jp/we-goodsinfo/entry-12226803496.html"
+    ],
+    [
+     "WE官方周边 X",
+     "https://x.com/we_goods_info/status/809244045683740672"
+    ]
+   ]
+  },
+  {
+   "category": "周边",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "status": "已结束",
+   "origin": "WE官方周边博客",
+   "videos": [],
+   "id": "am_bday17",
+   "date": "2017-07-14",
+   "end": "2017-08-31",
+   "dateKind": "day",
+   "title": "22岁生日生写真套组",
+   "japanese": "東啓介バースデーブロマイドセット",
+   "url": "https://ameblo.jp/we-goodsinfo/entry-12288073752.html",
+   "note": "迎接7/14的22岁生日推出的生日生写真，白西装拿着花，像时尚杂志里的一页，「大人」的表情。L判4枚一套700日元，WE SHOP表参道店2017/7/14–8/31销售。",
+   "images": [
+    {
+     "url": "https://cdn.suruga-ya.jp/database/pics_light/game/g3639103.jpg",
+     "caption": "生写真（骏河屋商品图）",
+     "source": "https://www.suruga-ya.jp/",
+     "asset": "x27acd8bfa036f727",
+     "resolution": ""
+    },
+    {
+     "url": "https://cdn.suruga-ya.jp/database/pics_light/game/g3639104.jpg",
+     "caption": "生写真（骏河屋商品图）",
+     "source": "https://www.suruga-ya.jp/",
+     "asset": "x26750ccf1512244c",
+     "resolution": ""
+    },
+    {
+     "url": "https://cdn.suruga-ya.jp/database/pics_light/game/g3639105.jpg",
+     "caption": "生写真（骏河屋商品图）",
+     "source": "https://www.suruga-ya.jp/",
+     "asset": "xa5cf275e878d226f",
+     "resolution": ""
+    },
+    {
+     "url": "https://cdn.suruga-ya.jp/database/pics_light/game/g3639106.jpg",
+     "caption": "生写真（骏河屋商品图）",
+     "source": "https://www.suruga-ya.jp/",
+     "asset": "x1f0c6d29933dc6dc",
+     "resolution": ""
+    }
+   ],
+   "kind": "bromide",
+   "links": [
+    [
+     "WE官方周边博客：发售通知",
+     "https://ameblo.jp/we-goodsinfo/entry-12288073752.html"
+    ]
+   ]
   }
  ],
  "videos": [
@@ -46875,7 +47030,17 @@ window.ARCHIVE = {
   "xcb6dd10ed0c255fb": "assets/img/ext/cb6dd10ed0c255fb.jpg",
   "x3c7edc73a01cff62": "assets/img/ext/3c7edc73a01cff62.jpg",
   "x75b6e6822ec9ee36": "assets/img/ext/75b6e6822ec9ee36.jpg",
-  "xedfae0d8849797aa": "assets/img/ext/edfae0d8849797aa.jpg"
+  "xedfae0d8849797aa": "assets/img/ext/edfae0d8849797aa.jpg",
+  "x8851e85f295d8fd9": "assets/img/ext/8851e85f295d8fd9.jpg",
+  "xd9c71042cc4211f4": "assets/img/ext/d9c71042cc4211f4.jpg",
+  "xc2e9e5a33fe0b447": "assets/img/ext/c2e9e5a33fe0b447.jpg",
+  "xef5869eb0a773aa3": "assets/img/ext/ef5869eb0a773aa3.jpg",
+  "xc112aa16124e1fe6": "assets/img/ext/c112aa16124e1fe6.jpg",
+  "x8b53df3219758cd7": "assets/img/ext/8b53df3219758cd7.jpg",
+  "x27acd8bfa036f727": "assets/img/ext/27acd8bfa036f727.jpg",
+  "x26750ccf1512244c": "assets/img/ext/26750ccf1512244c.jpg",
+  "xa5cf275e878d226f": "assets/img/ext/a5cf275e878d226f.jpg",
+  "x1f0c6d29933dc6dc": "assets/img/ext/1f0c6d29933dc6dc.jpg"
  },
  "biliLeads": [
   {
