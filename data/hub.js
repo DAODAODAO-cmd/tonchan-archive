@@ -8166,7 +8166,7 @@ window.HUB = {
     "玩具卖场说暗号「マイス」就送一包「スクラッチカードダス 仮面ライダーシリーズ プロモーションカードパック」，每人每天限1包",
     "每包有1张活动限定卡和1张刮刮卡；限定卡分3回发：第2回（10/17起）是麦斯和Maou，第3回（12/5起）是集合图，中间是Maou",
     "刮出3个以上金色标志可以换「ライドエグズ1（金色版）」",
-    "第二张是实物照片（左列第2回，右列第3回）"
+    "第二张是实物照片（左列第2回，右列第3回），后面是官方活动图"
    ],
    "url": "https://toy.bandai.co.jp/ja/topics/01_20765/",
    "cat": "周边",
@@ -8181,6 +8181,26 @@ window.HUB = {
      "t": "第2・3回 实物",
      "img": "assets/img/ext/scratch-photo.jpg",
      "href": "assets/img/ext/scratch-photo.jpg"
+    },
+    {
+     "t": "活动海报",
+     "img": "assets/img/ext/08993a540227d66e.jpg",
+     "href": "assets/img/ext/08993a540227d66e.jpg"
+    },
+    {
+     "t": "限定卡 全3种（9月／10月／12月）",
+     "img": "assets/img/ext/c004b84eae020901.png",
+     "href": "assets/img/ext/c004b84eae020901.png"
+    },
+    {
+     "t": "刮刮卡",
+     "img": "assets/img/ext/ce0233ead8ec5176.jpg",
+     "href": "assets/img/ext/ce0233ead8ec5176.jpg"
+    },
+    {
+     "t": "大奖 ライドエグズ1（金色版）",
+     "img": "assets/img/ext/6deef968e7d25d6a.jpeg",
+     "href": "assets/img/ext/6deef968e7d25d6a.jpeg"
     }
    ],
    "saleReview": {
