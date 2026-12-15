@@ -5318,7 +5318,8 @@ window.HUB = {
    "image": "assets/img/ext/a51609e6031eca1b.jpg",
    "points": [
     "戒面是黑底猫剪影的那款",
-    "和尾戒同一批开订"
+    "和尾戒同一批开订",
+    "Premium Bandai前后开了5轮预约：第3–5轮分别是2026年12月、2027年1月、2027年2月发货（第5轮预约中）"
    ],
    "url": "",
    "items": [
@@ -5618,6 +5619,90 @@ window.HUB = {
     "source": "",
     "note": "2026-12-15 汇总红猫周边时补录。"
    }
+  },
+  {
+   "title": "丝印T恤（背面十二支标志）",
+   "date": "2027-02",
+   "price": "3,960円（含税）",
+   "publisher": "Premium Bandai",
+   "image": "assets/img/ext/159499fd7e9259a1.jpg",
+   "points": [
+    "背面印了一圈十二支同盟的Ride Exs标志，里面有华武利的「猫」",
+    "2027年2月发货"
+   ],
+   "url": "",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   },
+   "items": [
+    {
+     "t": "正背面",
+     "img": "assets/img/ext/830c2f29dfad04f3.jpg",
+     "href": "assets/img/ext/830c2f29dfad04f3.jpg"
+    },
+    {
+     "t": "背面",
+     "img": "assets/img/ext/159499fd7e9259a1.jpg",
+     "href": "assets/img/ext/159499fd7e9259a1.jpg"
+    }
+   ]
+  },
+  {
+   "title": "街头涂鸦T恤（麦斯 × Maou）",
+   "date": "2027-02",
+   "price": "3,960円（含税）",
+   "publisher": "Premium Bandai",
+   "image": "assets/img/ext/df339b1d581beaa2.jpg",
+   "points": [
+    "正面是Maou和麦斯同框的涂鸦风图案",
+    "2027年2月发货"
+   ],
+   "url": "",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
+  },
+  {
+   "title": "「光る！起毛」发光睡衣（麦斯 × Maou）",
+   "date": "2026-11",
+   "price": "3,630円（含税）",
+   "publisher": "Premium Bandai",
+   "image": "assets/img/ext/d16e50058961a87e.jpg",
+   "points": [
+    "儿童睡衣110–130cm，前片一半红色Maou、一半麦斯，印花会夜光",
+    "藏青、炭灰两色"
+   ],
+   "url": "",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   },
+   "items": [
+    {
+     "t": "正面",
+     "img": "assets/img/ext/d16e50058961a87e.jpg",
+     "href": "assets/img/ext/d16e50058961a87e.jpg"
+    },
+    {
+     "t": "夜光效果",
+     "img": "assets/img/ext/60fb439bb25b520d.jpg",
+     "href": "assets/img/ext/60fb439bb25b520d.jpg"
+    }
+   ]
   },
   {
    "title": "TTFC限定 猫化狸断＆Maou 双人亚克力立牌",
