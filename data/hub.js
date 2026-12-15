@@ -8187,6 +8187,94 @@ window.HUB = {
     "source": "https://www.toei-onlinestore.com/shop/g/g1326090004/",
     "note": "东映ONLINE STORE受理到2027/1/31。"
    }
+  },
+  {
+   "title": "仮面ライダーマイス 刮刮卡活动 第2回 限定卡（麦斯 × Maou）",
+   "date": "2026-10-17",
+   "price": "免费（来店特典）",
+   "publisher": "万代 玩具卖场",
+   "image": "assets/img/ext/scratch-card-oct.jpg",
+   "points": [
+    "玩具卖场说暗号「マイス」就送一包「スクラッチカードダス 仮面ライダーシリーズ プロモーションカードパック」，每人每天限1包",
+    "每包有1张活动限定卡和1张刮刮卡；限定卡分3回发，第2回（10/17起，发完为止）的图案是麦斯和Maou",
+    "刮出3个以上金色标志可以换「ライドエグズ1（金色版）」"
+   ],
+   "url": "https://toy.bandai.co.jp/ja/series/rider/topics/01_20765/",
+   "cat": "周边",
+   "work": "骑士",
+   "items": [
+    {
+     "t": "第2回 限定卡",
+     "img": "assets/img/ext/scratch-card-oct.jpg",
+     "href": "assets/img/ext/scratch-card-oct.jpg"
+    }
+   ],
+   "saleReview": {
+    "checked": "2026-12-16",
+    "state": "unknown",
+    "source": "https://toy.bandai.co.jp/ja/series/rider/topics/01_20765/",
+    "note": "2026-12-16 汇总红猫周边时补录。"
+   }
+  },
+  {
+   "title": "一番赏 仮面ライダーマイス＆仮面ライダーゼッツ G赏 透明海报套装（含Maou）",
+   "date": "2026-11-27",
+   "price": "1回850円（含税）",
+   "publisher": "BANDAI SPIRITS 一番くじ",
+   "image": "assets/img/ext/6a7c77638cb02415.webp",
+   "points": [
+    "G赏是A4透明海报2张一套，全8种（可选）",
+    "其中一套是「麦斯＆Maou／麦斯＆Rid」；另一套麦斯集合图里也有Maou",
+    "店头在罗森、Ministop等便利店，一番くじONLINE也有卖"
+   ],
+   "url": "https://1kuji.com/products/rider_zeztz",
+   "cat": "周边",
+   "work": "骑士",
+   "items": [
+    {
+     "t": "麦斯＆Maou／麦斯＆Rid",
+     "img": "assets/img/ext/6a7c77638cb02415.webp",
+     "href": "assets/img/ext/6a7c77638cb02415.webp"
+    },
+    {
+     "t": "MYTH 集合图（有Maou）",
+     "img": "assets/img/ext/0ffb40ad601d1ad0.webp",
+     "href": "assets/img/ext/0ffb40ad601d1ad0.webp"
+    }
+   ],
+   "saleReview": {
+    "checked": "2026-12-16",
+    "state": "unknown",
+    "source": "https://1kuji.com/products/rider_zeztz",
+    "note": "2026-12-16 汇总红猫周边时补录。"
+   }
+  },
+  {
+   "title": "庙会 人形すくい 假面骑士Maou（捞人偶）",
+   "date": "2026",
+   "price": "",
+   "publisher": "庙会用 人形すくい（品番 DICNS51103）",
+   "image": "assets/img/ext/sukui-maou.jpg",
+   "points": [
+    "庙会摊位「捞人偶」用的软胶小人，高约4.5cm",
+    "同系列还有麦斯、Rid"
+   ],
+   "url": "",
+   "cat": "周边",
+   "work": "骑士",
+   "items": [
+    {
+     "t": "Maou",
+     "img": "assets/img/ext/sukui-maou.jpg",
+     "href": "assets/img/ext/sukui-maou.jpg"
+    }
+   ],
+   "saleReview": {
+    "checked": "2026-12-16",
+    "state": "unknown",
+    "source": "",
+    "note": "2026-12-16 汇总红猫周边时补录。"
+   }
   }
  ],
  "channels": {
