@@ -10,7 +10,7 @@
   图片：只用官方公开的剧照／海报／宣传图，写明出处。FC会员内容与图片一律不放。
 */
 window.HUB = {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "profile": {
   "name": "东启介",
   "nameJa": "東 啓介",
@@ -242,6 +242,22 @@ window.HUB = {
   }
  ],
  "news": [
+  {
+   "date": "2026-12-14",
+   "tag": "活动",
+   "title": "FC先行：《あくたーず☆りーぐ 歌合戦 2027》开始抽选受理",
+   "text": "各演员FC共通先行，12/14 12:00 – 12/20 23:59 抽选。会员内容。",
+   "url": "https://waction.jp/ticket/detail/qB3FzCCEdsJskVUjb7Ua",
+   "event": "event_actorsleague27"
+  },
+  {
+   "date": "2026-12-14",
+   "tag": "SNS",
+   "title": "本人X：“到底会唱什么呢！！！”",
+   "text": "转发FC的歌合战先行告知，说唱什么歌敬请期待，等大家来申请。",
+   "url": "https://x.com/keisuke_higashi/status/2132387523452346776",
+   "event": "event_actorsleague27"
+  },
   {
    "date": "2026-12-13",
    "tag": "SNS",
