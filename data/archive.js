@@ -7228,7 +7228,15 @@ window.ARCHIVE = {
    "status": "已结束",
    "origin": "WE官方周边博客",
    "dateKind": "month",
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.suruga-ya.jp/database/pics_light/game/gg770988.jpg",
+     "caption": "生写真（骏河屋商品图）",
+     "source": "https://www.suruga-ya.jp/",
+     "asset": "xcb6dd10ed0c255fb",
+     "resolution": ""
+    }
+   ],
    "videos": [],
    "kind": "bromide",
    "links": [
@@ -7252,7 +7260,22 @@ window.ARCHIVE = {
    "status": "已结束",
    "origin": "WE官方周边博客",
    "dateKind": "month",
-   "images": [],
+   "images": [
+    {
+     "url": "https://cdn.suruga-ya.jp/database/pics_light/game/gg937032.jpg",
+     "caption": "生写真（骏河屋商品图）",
+     "source": "https://www.suruga-ya.jp/",
+     "asset": "x3c7edc73a01cff62",
+     "resolution": ""
+    },
+    {
+     "url": "https://cdn.suruga-ya.jp/database/pics_light/game/gg937033.jpg",
+     "caption": "生写真（骏河屋商品图）",
+     "source": "https://www.suruga-ya.jp/",
+     "asset": "x75b6e6822ec9ee36",
+     "resolution": ""
+    }
+   ],
    "videos": [],
    "kind": "bromide",
    "links": [
@@ -26302,6 +26325,43 @@ window.ARCHIVE = {
    "pending": false,
    "kind": "活动／作品",
    "playlistLinks": []
+  },
+  {
+   "id": "cbro_202503",
+   "date": "2025-03-19",
+   "end": "2025-05-31",
+   "category": "周边",
+   "title": "便利店限定生写真（2025日历未公开照）",
+   "japanese": "東啓介 コンビニ限定ブロマイド（2025.04-2026.03カレンダーブック）",
+   "role": "",
+   "crew": "",
+   "key": false,
+   "url": "https://x.com/keisuke_higashi/status/1900383219482231177",
+   "note": "用「2025.04–2026.03日历写真书」未公开照做的便利店机打生写真。全国便利店的多功能复印机（eプリントサービス）打印，随机10种，L判300日元、2L判500日元，2025/3/19–5/31。",
+   "status": "已结束",
+   "origin": "东启介staff X",
+   "dateKind": "day",
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/Gl-BWYVbYAA12oh?format=jpg&name=large",
+     "caption": "随机10种一览（东启介staff X）",
+     "source": "https://x.com/keisuke_higashi/status/1900383219482231177",
+     "asset": "xedfae0d8849797aa",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "kind": "bromide",
+   "links": [
+    [
+     "东启介staff X：开卖预告",
+     "https://x.com/keisuke_higashi/status/1900383219482231177"
+    ],
+    [
+     "东启介staff X：开卖当天",
+     "https://x.com/keisuke_higashi/status/1902298438680584215"
+    ]
+   ]
   }
  ],
  "videos": [
@@ -46811,7 +46871,11 @@ window.ARCHIVE = {
   "x66d8ddc752ca9a99": "assets/img/ext/66d8ddc752ca9a99.jpg",
   "xf9cca46ddb047f8e": "assets/img/ext/f9cca46ddb047f8e.jpg",
   "xa72cf4c7db763f7b": "assets/img/ext/a72cf4c7db763f7b.jpg",
-  "xb463b3353dcee5a9": "assets/img/ext/b463b3353dcee5a9.jpg"
+  "xb463b3353dcee5a9": "assets/img/ext/b463b3353dcee5a9.jpg",
+  "xcb6dd10ed0c255fb": "assets/img/ext/cb6dd10ed0c255fb.jpg",
+  "x3c7edc73a01cff62": "assets/img/ext/3c7edc73a01cff62.jpg",
+  "x75b6e6822ec9ee36": "assets/img/ext/75b6e6822ec9ee36.jpg",
+  "xedfae0d8849797aa": "assets/img/ext/edfae0d8849797aa.jpg"
  },
  "biliLeads": [
   {

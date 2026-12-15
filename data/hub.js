@@ -7249,6 +7249,44 @@ window.HUB = {
     "source": "https://x.com/KamenRiderStore/status/2116002151612686405",
     "note": "2026-12-15 汇总红猫周边时补录。"
    }
+  },
+  {
+   "title": "万代 仮面ライダーチョコ 假面骑士麦斯（Maou包装）",
+   "date": "2026-09-07",
+   "price": "",
+   "publisher": "万代 BANDAI",
+   "image": "assets/img/ext/a80a02f5532fa8d8.jpg",
+   "points": [
+    "巧克力威化（チョコウエハース），包装有麦斯、Maou、Lido 3种，红色那盒是Maou",
+    "大奖是原创手办，但手办里没有Maou",
+    "他本人在IG快拍里也发过「去找找仮面ライダーチョコ，能遇到Maou吗」"
+   ],
+   "url": "https://x.com/momie_banban/status/2096894413775806958",
+   "cat": "食玩",
+   "work": "骑士",
+   "items": [
+    {
+     "t": "3种包装",
+     "img": "assets/img/ext/a80a02f5532fa8d8.jpg",
+     "href": "assets/img/ext/a80a02f5532fa8d8.jpg"
+    },
+    {
+     "t": "麦斯包装",
+     "img": "assets/img/ext/8281d39f479c7979.jpg",
+     "href": "assets/img/ext/8281d39f479c7979.jpg"
+    },
+    {
+     "t": "内容物",
+     "img": "assets/img/ext/229d9a801141ee44.jpg",
+     "href": "assets/img/ext/229d9a801141ee44.jpg"
+    }
+   ],
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://x.com/momie_banban/status/2096894413775806958",
+    "note": "2026-12-15 汇总红猫周边时补录；图片为网友实物照。"
+   }
   }
  ],
  "channels": {
