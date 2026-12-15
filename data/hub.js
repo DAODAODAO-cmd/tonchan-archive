@@ -5690,7 +5690,8 @@ window.HUB = {
    "image": "assets/img/ext/5a5c4407a930e0fa.png",
    "points": [
     "「よくできましたシール」60枚（220円）和「NEW!スペシャルよくできましたシールセット」（660円），圆形贴纸里有红色的Maou",
-    "同系列还有涂色本和拼图；官网没写发售日"
+    "同系列还有涂色本和拼图；官网没写发售日",
+    "后面几张是文具店拍的每张贴纸正反面和包装背面（店铺实拍）"
    ],
    "url": "https://www.sun-star-st.jp/items/260820080501/",
    "cat": "周边",
@@ -5705,6 +5706,66 @@ window.HUB = {
      "t": "スペシャルシールセット",
      "img": "assets/img/ext/8ccc7ead20d1f47d.png",
      "href": "assets/img/ext/8ccc7ead20d1f47d.png"
+    },
+    {
+     "t": "表扬贴纸 店铺实拍1",
+     "img": "assets/img/ext/d4a7d018abb8bd9a.jpg",
+     "href": "assets/img/ext/d4a7d018abb8bd9a.jpg"
+    },
+    {
+     "t": "表扬贴纸 店铺实拍2",
+     "img": "assets/img/ext/ca0b132e2a62ecf8.jpg",
+     "href": "assets/img/ext/ca0b132e2a62ecf8.jpg"
+    },
+    {
+     "t": "表扬贴纸 店铺实拍3",
+     "img": "assets/img/ext/25696538213fbd69.jpg",
+     "href": "assets/img/ext/25696538213fbd69.jpg"
+    },
+    {
+     "t": "特别版套装 店铺实拍1",
+     "img": "assets/img/ext/0c5843dd179b3499.jpg",
+     "href": "assets/img/ext/0c5843dd179b3499.jpg"
+    },
+    {
+     "t": "特别版套装 店铺实拍2",
+     "img": "assets/img/ext/647979b537d106a4.jpg",
+     "href": "assets/img/ext/647979b537d106a4.jpg"
+    },
+    {
+     "t": "特别版套装 店铺实拍3",
+     "img": "assets/img/ext/c92a1ee8e9d77ce1.jpg",
+     "href": "assets/img/ext/c92a1ee8e9d77ce1.jpg"
+    },
+    {
+     "t": "特别版套装 店铺实拍4",
+     "img": "assets/img/ext/da08914d9a043f33.jpg",
+     "href": "assets/img/ext/da08914d9a043f33.jpg"
+    },
+    {
+     "t": "特别版套装 店铺实拍5",
+     "img": "assets/img/ext/b9c83160b8949405.jpg",
+     "href": "assets/img/ext/b9c83160b8949405.jpg"
+    },
+    {
+     "t": "特别版套装 店铺实拍6",
+     "img": "assets/img/ext/daa46498d70fb998.jpg",
+     "href": "assets/img/ext/daa46498d70fb998.jpg"
+    },
+    {
+     "t": "特别版套装 店铺实拍7",
+     "img": "assets/img/ext/0bbc02760abcb8be.jpg",
+     "href": "assets/img/ext/0bbc02760abcb8be.jpg"
+    },
+    {
+     "t": "特别版套装 店铺实拍8",
+     "img": "assets/img/ext/fe0eed2b4bdedcff.jpg",
+     "href": "assets/img/ext/fe0eed2b4bdedcff.jpg"
+    },
+    {
+     "t": "特别版套装 店铺实拍9",
+     "img": "assets/img/ext/34a37f3509d7b7f0.jpg",
+     "href": "assets/img/ext/34a37f3509d7b7f0.jpg"
     }
    ],
    "saleReview": {
