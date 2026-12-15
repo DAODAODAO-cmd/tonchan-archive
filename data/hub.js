@@ -5504,6 +5504,26 @@ window.HUB = {
    }
   },
   {
+   "title": "庙会面具（假面骑士Maou）",
+   "date": "2026-11-18",
+   "price": "",
+   "publisher": "庙会お面",
+   "image": "assets/img/ext/7928cc5e64a8541e.jpg",
+   "points": [
+    "塑料庙会面具「お面」，狸断和Maou同一批出",
+    "日期按大阪玩具批发店「かねき商店」11/18到货的推文记；厂商未写"
+   ],
+   "url": "https://x.com/takoyakikinnta/status/2122886998453289316",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://x.com/takoyakikinnta/status/2122886998453289316",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
+  },
+  {
    "title": "装动 假面骑士麦斯 EGZ1",
    "date": "2026-09-21",
    "price": "649円（含税）",
