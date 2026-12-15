@@ -6553,38 +6553,6 @@ window.HUB = {
    }
   },
   {
-   "title": "「光る！起毛」发光睡衣（麦斯 × Maou）",
-   "date": "2026-11",
-   "price": "3,630円（含税）",
-   "publisher": "Premium Bandai",
-   "image": "assets/img/ext/d16e50058961a87e.jpg",
-   "points": [
-    "儿童睡衣110–130cm，前片一半红色Maou、一半麦斯，印花会夜光",
-    "藏青、炭灰两色"
-   ],
-   "url": "",
-   "cat": "周边",
-   "work": "骑士",
-   "saleReview": {
-    "checked": "2026-12-15",
-    "state": "unknown",
-    "source": "",
-    "note": "2026-12-15 汇总红猫周边时补录。"
-   },
-   "items": [
-    {
-     "t": "正面",
-     "img": "assets/img/ext/d16e50058961a87e.jpg",
-     "href": "assets/img/ext/d16e50058961a87e.jpg"
-    },
-    {
-     "t": "夜光效果",
-     "img": "assets/img/ext/60fb439bb25b520d.jpg",
-     "href": "assets/img/ext/60fb439bb25b520d.jpg"
-    }
-   ]
-  },
-  {
    "title": "TTFC限定 猫化狸断＆Maou 双人亚克力立牌",
    "date": "2026-09-28",
    "price": "",
