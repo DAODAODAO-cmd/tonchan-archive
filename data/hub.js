@@ -6751,7 +6751,8 @@ window.HUB = {
    "points": [
     "官方卡表里Maou一共6张：第5弹VR05-008传说稀有＋平行卡（华武利的角色照片、东启介新录语音）、VR05-009、VR05-010",
     "PVR-056是「Maou赠卡活动」的宣传卡，11/12起到店可领",
-    "VR04-070是第4弹「麦斯登场活动」卡，Maou是辅助卡（敌人）"
+    "VR04-070是第4弹「麦斯登场活动」卡，Maou是辅助卡（敌人）",
+    "「麦斯特别卡赠送活动」（2026/11/26起）到店可领PVR-057，卡面主角是麦斯，背景上方是Maou的大脸，镭射＋烫金"
    ],
    "url": "https://www.ganbalegends.com/cardlist/",
    "cat": "卡片",
@@ -6787,6 +6788,11 @@ window.HUB = {
      "t": "PVR-056 Maou赠卡活动",
      "img": "assets/img/ext/7bd916de26b38f77.jpg",
      "href": "assets/img/ext/7bd916de26b38f77.jpg"
+    },
+    {
+     "t": "PVR-057 麦斯特别卡（背景有Maou）",
+     "img": "assets/img/ext/1d326670cde33e56.jpg",
+     "href": "assets/img/ext/1d326670cde33e56.jpg"
     },
     {
      "t": "VR04-070 第4弹活动卡（敌人）",
