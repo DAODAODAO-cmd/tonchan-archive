@@ -8092,6 +8092,38 @@ window.HUB = {
     "source": "",
     "note": "2026-12-15 用户提供；发售日未确认，图为网店商品图。"
    }
+  },
+  {
+   "title": "扭蛋 假面骑士系列 视觉艺术亚克力挂件（含Maou）",
+   "date": "2026-09",
+   "price": "300円（含税）",
+   "publisher": "万代 Gashapon",
+   "image": "assets/img/ext/ae8e68c14adaded6.jpg",
+   "points": [
+    "ビジュアルアートコレクション，亚克力挂件，全10种，3号是假面骑士Maou",
+    "全部新画的插画，亚克力正反两面印刷，看起来有立体感，约4.5cm"
+   ],
+   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770122442000",
+   "cat": "周边",
+   "work": "骑士",
+   "items": [
+    {
+     "t": "Maou款",
+     "img": "assets/img/ext/ae8e68c14adaded6.jpg",
+     "href": "assets/img/ext/ae8e68c14adaded6.jpg"
+    },
+    {
+     "t": "全10种",
+     "img": "assets/img/ext/2584ecf1c5fbe49e.jpg",
+     "href": "assets/img/ext/2584ecf1c5fbe49e.jpg"
+    }
+   ],
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://gashapon.jp/products/detail.php?jan_code=4582770122442000",
+    "note": "2026-12-15 用户指出后补录；2026年9月第4周发售。"
+   }
   }
  ],
  "channels": {
