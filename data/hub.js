@@ -8055,6 +8055,43 @@ window.HUB = {
     "source": "https://x.com/momie_banban/status/2096894413775806958",
     "note": "2026-12-15 汇总红猫周边时补录；图片为网友实物照。"
    }
+  },
+  {
+   "title": "假面骑士麦斯 熨烫贴布（含Maou）",
+   "date": "2026-12",
+   "price": "各935円（含税）",
+   "publisher": "万代 BANDAI",
+   "image": "assets/img/ext/7835c15e72d4f77a.jpg",
+   "points": [
+    "ワッペン，背面是贴纸，也能用熨斗烫在衣服、包包上",
+    "A 集合款（约6cm）：麦斯在前面，后面是红色的Maou；B 两枚装（约3.2cm）：麦斯一枚、Maou一枚"
+   ],
+   "url": "",
+   "cat": "周边",
+   "work": "骑士",
+   "items": [
+    {
+     "t": "A 集合／B 两枚装",
+     "img": "assets/img/ext/7835c15e72d4f77a.jpg",
+     "href": "assets/img/ext/7835c15e72d4f77a.jpg"
+    },
+    {
+     "t": "图案",
+     "img": "assets/img/ext/25aa53345db74119.jpg",
+     "href": "assets/img/ext/25aa53345db74119.jpg"
+    },
+    {
+     "t": "A 集合款",
+     "img": "assets/img/ext/d2366803ea26f4b0.jpg",
+     "href": "assets/img/ext/d2366803ea26f4b0.jpg"
+    }
+   ],
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "",
+    "note": "2026-12-15 用户提供；发售日未确认，图为网店商品图。"
+   }
   }
  ],
  "channels": {
