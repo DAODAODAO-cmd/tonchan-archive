@@ -8217,14 +8217,14 @@ window.HUB = {
    }
   },
   {
-   "title": "一番赏 仮面ライダーマイス＆仮面ライダーゼッツ G赏 透明海报套装（含Maou）",
+   "title": "一番赏 仮面ライダーマイス＆仮面ライダーゼッツ（G赏海报・F赏立牌 含Maou）",
    "date": "2026-11-27",
    "price": "1回850円（含税）",
    "publisher": "BANDAI SPIRITS 一番くじ",
    "image": "assets/img/ext/6a7c77638cb02415.webp",
    "points": [
-    "G赏是A4透明海报2张一套，全8种（可选）",
-    "其中一套是「麦斯＆Maou／麦斯＆Rid」；另一套麦斯集合图里也有Maou",
+    "G赏是A4透明海报2张一套，全8种（可选）：其中一套是「麦斯＆Maou／麦斯＆Rid」，另一套麦斯集合图里也有Maou",
+    "F赏亚克力立牌全8种（可选），其中一款是腰带里插着印猫纹标志的红色蛋",
     "店头在罗森、Ministop等便利店，一番くじONLINE也有卖"
    ],
    "url": "https://1kuji.com/products/rider_zeztz",
@@ -8240,6 +8240,11 @@ window.HUB = {
      "t": "MYTH 集合图（有Maou）",
      "img": "assets/img/ext/0ffb40ad601d1ad0.webp",
      "href": "assets/img/ext/0ffb40ad601d1ad0.webp"
+    },
+    {
+     "t": "F赏 亚克力立牌（猫纹红蛋）",
+     "img": "assets/img/ext/ce71a56906972141.webp",
+     "href": "assets/img/ext/ce71a56906972141.webp"
     }
    ],
    "saleReview": {
