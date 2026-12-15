@@ -5170,7 +5170,8 @@ window.HUB = {
    "publisher": "万代 BANDAI",
    "image": "assets/img/ext/3a8ff0506b007d33.jpg",
    "points": [
-    "《假面骑士麦斯》假面骑士Maou的变身玩具；官方TVCM见视频栏"
+    "《假面骑士麦斯》假面骑士Maou的变身玩具；官方TVCM见视频栏",
+    "发售时买就先到先得送限定Ride Exs，玩具卖场还能免费领限定卡"
    ],
    "url": "https://toy.bandai.co.jp/ja/series/rider/item/01_21234/",
    "cat": "玩具",
@@ -5429,6 +5430,352 @@ window.HUB = {
     "source": "https://x.com/KamenRiderStore/status/2121790031400783919",
     "note": "官方发布链接未能读取，未核实当前店铺库存。"
    }
+  },
+  {
+   "title": "假面骑士商店 公仔挂件（假面骑士Maou）",
+   "date": "2026-10-16",
+   "price": "",
+   "publisher": "假面骑士商店",
+   "image": "assets/img/ext/597937043b88ad4f.jpg",
+   "points": [
+    "商店原创的キーチェーンマスコット，首批4款：麦斯、狸断、Maou、先代麦斯",
+    "东京店、名古屋店、石卷、太秦映画村、新潟东映酒店、心斋桥店有售；10/31起又加了十二支同盟其他人"
+   ],
+   "url": "https://x.com/KamenRiderStore/status/2108392012429082659",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://x.com/KamenRiderStore/status/2108392012429082659",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
+  },
+  {
+   "title": "假面骑士商店 粉彩变身毛绒公仔（假面骑士Maou）",
+   "date": "2026-10-31",
+   "price": "",
+   "publisher": "假面骑士商店",
+   "image": "assets/img/ext/a263805176fa04f7.jpg",
+   "points": [
+    "「仮面ライダーパステルへんしんぬいぐるみ」新一批6款之一，《麦斯》只出了Maou",
+    "东京店、名古屋店、石卷、太秦映画村、新潟东映酒店有售"
+   ],
+   "url": "https://x.com/KamenRiderStore/status/2113540936898597250",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://x.com/KamenRiderStore/status/2113540936898597250",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   },
+   "items": [
+    {
+     "t": "阵容",
+     "img": "assets/img/ext/a263805176fa04f7.jpg",
+     "href": "assets/img/ext/a263805176fa04f7.jpg"
+    },
+    {
+     "t": "店头实物",
+     "img": "assets/img/ext/02824a15b5e75ced.jpg",
+     "href": "assets/img/ext/02824a15b5e75ced.jpg"
+    }
+   ]
+  },
+  {
+   "title": "扭蛋 假面骑士麦斯 标记小挂饰",
+   "date": "2026-10",
+   "price": "300円（含税）",
+   "publisher": "万代 Gashapon",
+   "image": "assets/img/ext/7a730948045429f8.jpg",
+   "points": [
+    "めじるしアクセサリー，全4种，其中一款是红色的Maou"
+   ],
+   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770098419000",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://gashapon.jp/products/detail.php?jan_code=4582770098419000",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
+  },
+  {
+   "title": "装动 假面骑士麦斯 EGZ1",
+   "date": "2026-09-21",
+   "price": "649円（含税）",
+   "publisher": "万代 Candy",
+   "image": "assets/img/ext/2baac2881a592b56.jpg",
+   "points": [
+    "可动拼装食玩，全10种；3、4号是Maou A／B，头部的胡须也做出来了",
+    "附口香糖"
+   ],
+   "url": "https://www.bandai.co.jp/candy/products/2026/4570117933905000.html",
+   "cat": "食玩",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://www.bandai.co.jp/candy/products/2026/4570117933905000.html",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
+  },
+  {
+   "title": "装动 假面骑士麦斯 EGZ2（附Maou Blade）",
+   "date": "2026-12-14",
+   "price": "649円（含税）",
+   "publisher": "万代 Candy",
+   "image": "assets/img/ext/81e37bdb9f61b630.jpg",
+   "points": [
+    "12号收录Maou Blade，配EGZ1的Maou A／B使用"
+   ],
+   "url": "https://www.bandai.co.jp/candy/products/2026/4570117936272000.html",
+   "cat": "食玩",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://www.bandai.co.jp/candy/products/2026/4570117936272000.html",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
+  },
+  {
+   "title": "CONVERGE KAMEN RIDER 31（假面骑士Maou）",
+   "date": "2027-02",
+   "price": "759円（含税）",
+   "publisher": "万代 Candy",
+   "image": "assets/img/ext/b0b14e2c14c2ead6.jpg",
+   "points": [
+    "彩色小手办，全8种，2号是假面骑士Maou"
+   ],
+   "url": "https://www.bandai.co.jp/candy/products/2027/4570117934827000.html",
+   "cat": "食玩",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://www.bandai.co.jp/candy/products/2027/4570117934827000.html",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
+  },
+  {
+   "title": "TAF 假面骑士Mutton（附TAF Maou用Maou Blade）",
+   "date": "2026-10-17",
+   "price": "4,400円（含税）",
+   "publisher": "万代 BANDAI",
+   "image": "assets/img/ext/7f2455d9a21582da.jpg",
+   "points": [
+    "附带给另售的「TAF 假面骑士Maou」用的Maou Blade和持武器手腕"
+   ],
+   "url": "https://toy.bandai.co.jp/ja/series/rider/item/01_21078/",
+   "cat": "玩具",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://toy.bandai.co.jp/ja/series/rider/item/01_21078/",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
+  },
+  {
+   "title": "十二支 刺绣贴（猫款）",
+   "date": "2027-01",
+   "price": "1,320円（含税）· 3个一组",
+   "publisher": "Premium Bandai",
+   "image": "assets/img/ext/9c291fa6451f7f80.jpg",
+   "points": [
+    "十二支同盟Ride Exs标志的刺绣贴，全12种，「猫」就是华武利／Maou",
+    "背面是魔术贴，可以贴在十二支同盟斗篷风外套上"
+   ],
+   "url": "",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
+  },
+  {
+   "title": "HGDG『十二支时计』",
+   "date": "2027-01",
+   "price": "14,900円（含税）",
+   "publisher": "Premium Bandai × HAROLD’S GEAR",
+   "image": "assets/img/ext/f264d2b21062e9d3.jpg",
+   "points": [
+    "和式挂钟造型，12个刻度是十二支同盟的Ride Exs标志，12点的位置是「猫」",
+    "30cm见方，电池另购"
+   ],
+   "url": "",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
+  },
+  {
+   "title": "TTFC限定 猫化狸断＆Maou 双人亚克力立牌",
+   "date": "2026-09-28",
+   "price": "",
+   "publisher": "东映特摄粉丝俱乐部（TTFC）",
+   "image": "assets/img/ext/1c6183c085c8d5f7.jpg",
+   "points": [
+    "《十二支十色》「老奶奶与狸断」系列纪念，TTFC会员限定接单生产",
+    "9/28–10/12在东映在线商店受理"
+   ],
+   "url": "https://x.com/tokusatsu_fc/status/2104405755113746484",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://x.com/tokusatsu_fc/status/2104405755113746484",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   }
+  },
+  {
+   "title": "Gourmandise 手机配件（假面骑士Maou款）",
+   "date": "2026-12",
+   "price": "2,178–6,028円（含税）",
+   "publisher": "Gourmandise",
+   "image": "assets/img/ext/e651bc75ab3b4810.jpg",
+   "points": [
+    "每款都有麦斯、Maou、狸断三种",
+    "手机指环支架L 2,178円 · MagSafe卡包 2,508円 · MagSafe无线充电宝5000mAh 6,028円 · 手机降温贴 2,508円",
+    "官网没写发售日，12/15确认在售"
+   ],
+   "url": "",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   },
+   "items": [
+    {
+     "t": "手机指环支架 L",
+     "img": "assets/img/ext/e651bc75ab3b4810.jpg",
+     "href": "assets/img/ext/e651bc75ab3b4810.jpg"
+    },
+    {
+     "t": "MagSafe卡包",
+     "img": "assets/img/ext/5daabb48cf294f1f.jpg",
+     "href": "assets/img/ext/5daabb48cf294f1f.jpg"
+    },
+    {
+     "t": "MagSafe无线充电宝",
+     "img": "assets/img/ext/b073e4c4f50605be.jpg",
+     "href": "assets/img/ext/b073e4c4f50605be.jpg"
+    },
+    {
+     "t": "手机降温贴",
+     "img": "assets/img/ext/1cd54e56f4cff344.jpg",
+     "href": "assets/img/ext/1cd54e56f4cff344.jpg"
+    }
+   ]
+  },
+  {
+   "title": "Ganba Legends 街机卡（假面骑士Maou）",
+   "date": "2026-11-12",
+   "price": "",
+   "publisher": "万代 Ganba Legends",
+   "image": "assets/img/ext/c9fb986464458845.jpg",
+   "points": [
+    "第5弹平行卡用华武利的角色照片做卡面，收录东启介新录的语音",
+    "第5弹传说稀有卡Maou；第4弹「麦斯登场活动」卡里Maou是辅助卡（敌人）",
+    "11/12起「Maou赠卡活动」到店可领；买DX Maou Driver在玩具卖场可领限定卡；《てれびくん》2·3月号附录也有Maou卡"
+   ],
+   "url": "https://x.com/DCD_GANBARIDE/status/2119711664157471010",
+   "cat": "卡片",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://x.com/DCD_GANBARIDE/status/2119711664157471010",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   },
+   "items": [
+    {
+     "t": "第5弹平行（华武利照片）",
+     "img": "assets/img/ext/c9fb986464458845.jpg",
+     "href": "assets/img/ext/c9fb986464458845.jpg"
+    },
+    {
+     "t": "第5弹传说稀有",
+     "img": "assets/img/ext/097c572ee5cdc276.jpg",
+     "href": "assets/img/ext/097c572ee5cdc276.jpg"
+    },
+    {
+     "t": "Maou赠卡活动",
+     "img": "assets/img/ext/4d0bba262fb6ff9f.jpg",
+     "href": "assets/img/ext/4d0bba262fb6ff9f.jpg"
+    },
+    {
+     "t": "第4弹活动卡",
+     "img": "assets/img/ext/e3b6f879ce3023f2.jpg",
+     "href": "assets/img/ext/e3b6f879ce3023f2.jpg"
+    }
+   ]
+  },
+  {
+   "title": "太秦映画村「麦斯 with Ex-Aid」会场周边",
+   "date": "2026-12-25",
+   "price": "640–2,800円（含税）",
+   "publisher": "太秦映画村 东映英雄市",
+   "image": "assets/img/ext/a98e5fe1f47a1d7b.png",
+   "points": [
+    "舞台「假面骑士麦斯 with 假面骑士Ex-Aid」（12/25起）会场周边，主视觉上有Maou",
+    "B2挂画（2种）、亚克力钥匙扣（2种）、手巾、冰箱贴（2种）、硬糖；随机迷你亚克力立牌6种里有Maou"
+   ],
+   "url": "https://www.eigamura.com/show/myth_exaid/",
+   "cat": "周边",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "https://www.eigamura.com/show/myth_exaid/",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   },
+   "items": [
+    {
+     "t": "周边一览",
+     "img": "assets/img/ext/a98e5fe1f47a1d7b.png",
+     "href": "assets/img/ext/a98e5fe1f47a1d7b.png"
+    },
+    {
+     "t": "主视觉",
+     "img": "assets/img/ext/c8ff5d1e7579921f.png",
+     "href": "assets/img/ext/c8ff5d1e7579921f.png"
+    }
+   ]
+  },
+  {
+   "title": "《てれびくん》2027年1月号附录 超立体图鉴",
+   "date": "2026-11-27",
+   "price": "2,090円（含税）",
+   "publisher": "小学馆",
+   "image": "assets/img/ext/a25af42dbed5e483.jpg",
+   "points": [
+    "「假面骑士＆角色超立体图鉴」纸立牌附录，收录麦斯和十二支同盟的骑士"
+   ],
+   "url": "list.html?g=all#mag_televikun2701",
+   "cat": "杂志附录",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-15",
+    "state": "unknown",
+    "source": "",
+    "note": "2026-12-15 汇总红猫周边时补录。"
+   },
+   "event": "mag_televikun2701"
   },
   {
    "date": "2024-12-07",
@@ -6142,7 +6489,8 @@ window.HUB = {
    "image": "assets/img/ext/3b785d60e15b25c8.jpg",
    "points": [
     "十二支系列里红色那款就是猫（华武利／Maou）",
-    "项链5,500円 · 戒指13,200円 · 耳饰6,600円"
+    "项链5,500円 · 戒指13,200円 · 耳饰6,600円",
+    "之后又开了两轮预约：2027年1月发货、2027年2月发货"
    ],
    "url": "https://www.kamen-rider-official.com/news_articles/3267",
    "items": [
