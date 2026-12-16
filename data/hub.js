@@ -6413,14 +6413,43 @@ window.HUB = {
    }
   },
   {
-   "title": "装动 假面骑士麦斯 EGZ1／EGZ2（Maou A／B＋Maou Blade）",
+   "title": "装动 假面骑士麦斯 EGZ2（12号附Maou Blade）",
+   "date": "2026-12-14",
+   "price": "649円（含税）",
+   "publisher": "万代 Candy",
+   "image": "assets/img/ext/81e37bdb9f61b630.jpg",
+   "points": [
+    "可动拼装食玩第2弾，全12种，2026-12-14发售",
+    "11、12号是麦斯 Dragon Rising，其中12号附带Maou Blade，可以给EGZ1的Maou拿",
+    "官方图里麦斯旁边就是拿着Maou Blade的Maou",
+    "附口香糖"
+   ],
+   "url": "https://www.bandai.co.jp/candy/products/2026/4570117936272000.html",
+   "cat": "食玩",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-16",
+    "state": "unknown",
+    "source": "https://www.bandai.co.jp/candy/products/2026/4570117936272000.html",
+    "note": "万代Candy官网商品页；P-Bandai整箱显示无货。"
+   },
+   "items": [
+    {
+     "t": "麦斯 Dragon Rising和拿着Maou Blade的Maou",
+     "img": "assets/img/ext/81e37bdb9f61b630.jpg",
+     "href": "assets/img/ext/81e37bdb9f61b630.jpg"
+    }
+   ]
+  },
+  {
+   "title": "装动 假面骑士麦斯 EGZ1（Maou A／B）",
    "date": "2026-09-21",
    "price": "649円（含税）",
    "publisher": "万代 Candy",
    "image": "assets/img/ext/2baac2881a592b56.jpg",
    "points": [
-    "可动拼装食玩，各649円（含税）；EGZ1（2026-09-21）3、4号是Maou A／B，头部的胡须也做出来了",
-    "EGZ2（2026-12-14）12号收录Maou Blade，配EGZ1的Maou使用",
+    "可动拼装食玩，649円（含税），2026-09-21发售",
+    "3、4号是Maou A／B，头部的胡须也做出来了",
     "附口香糖"
    ],
    "url": "https://www.bandai.co.jp/candy/products/2026/4570117933905000.html",
@@ -6437,11 +6466,6 @@ window.HUB = {
      "t": "EGZ1",
      "img": "assets/img/ext/2baac2881a592b56.jpg",
      "href": "assets/img/ext/2baac2881a592b56.jpg"
-    },
-    {
-     "t": "EGZ2",
-     "img": "assets/img/ext/81e37bdb9f61b630.jpg",
-     "href": "assets/img/ext/81e37bdb9f61b630.jpg"
     }
    ]
   },
