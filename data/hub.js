@@ -6033,6 +6033,39 @@ window.HUB = {
    ]
   },
   {
+   "title": "TAF 假面骑士Mutton（附Maou Blade）",
+   "date": "2026-10-17",
+   "price": "4,400円（含税）",
+   "publisher": "万代 BANDAI",
+   "image": "assets/img/ext/4d3d155c4ce016dc.jpg",
+   "points": [
+    "TAF可动人偶，本体是十二支同盟的羊骑士Mutton（ムトン）",
+    "配合DX玩具解禁，附带一把Maou Blade，可以给另售的TAF Maou拿",
+    "套装：人偶本体、替换手5种、羊锤、Maou Blade"
+   ],
+   "url": "https://toy.bandai.co.jp/ja/series/rider/item/01_21078/",
+   "cat": "玩具",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-16",
+    "state": "unknown",
+    "source": "https://toy.bandai.co.jp/ja/series/rider/item/01_21078/",
+    "note": "官网保留商品介绍与发售日，未提供当前库存。"
+   },
+   "items": [
+    {
+     "t": "Mutton本体",
+     "img": "assets/img/ext/4d3d155c4ce016dc.jpg",
+     "href": "assets/img/ext/4d3d155c4ce016dc.jpg"
+    },
+    {
+     "t": "TAF系列宣传图（上方是Maou）",
+     "img": "assets/img/ext/eeaed2acec348840.jpg",
+     "href": "assets/img/ext/eeaed2acec348840.jpg"
+    }
+   ]
+  },
+  {
    "date": "2026-10-17",
    "title": "变身腰带 DX Maou Driver & Maou Blade 套装",
    "price": "13,750円（含税）",
