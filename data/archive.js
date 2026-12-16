@@ -6737,6 +6737,10 @@ window.ARCHIVE = {
     {
      "title": "中字 Trump - marigold ミュージカル「マリーゴールド」",
      "url": "https://www.bilibili.com/video/BV1et411t7CU/"
+    },
+    {
+     "title": "舞台全篇（B站搬运，无字幕）｜TRUMPシリーズ 10th ANNIVERSARY ミュージカル マリーゴールド",
+     "url": "https://www.bilibili.com/video/BV1ndC9z2ECW/"
     }
    ],
    "pending": false,
@@ -25071,12 +25075,12 @@ window.ARCHIVE = {
      "url": "https://www.bilibili.com/video/BV1ky1TzsEjS/"
     },
     {
-     "title": "第2话《十二支时尚检查①》B站中字｜【中日字幕02-EX】龙首面具是抑制器！兔姐的十二支穿搭大介绍！麦斯衍生剧 十二支十色 第2集 十二支时尚检查1",
-     "url": "https://www.bilibili.com/video/BV1VYCHzGEHK/"
-    },
-    {
      "title": "第8话《十二支时尚检查②》B站中字｜【中日字幕08-EX】猴/鸡/狗/猫/兔走T台！红猫调戏兔姐！麦斯十二支十色 第8集 十二支时尚检查2",
      "url": "https://www.bilibili.com/video/BV1VhCHzCE15/"
+    },
+    {
+     "title": "第2话《十二支时尚检查①》B站中字｜【中日字幕02-EX】龙首面具是抑制器！兔姐的十二支穿搭大介绍！麦斯衍生剧 十二支十色 第2集 十二支时尚检查1",
+     "url": "https://www.bilibili.com/video/BV15pUNzCEBj/"
     }
    ],
    "pending": false,
@@ -25480,7 +25484,12 @@ window.ARCHIVE = {
      "resolution": ""
     }
    ],
-   "videos": [],
+   "videos": [
+    {
+     "title": "烛台切光忠第200场纪念评论（B站中字，刀舞官方X视频）｜【中日字幕】东启介(岭高华武利)刀剑乱舞舞台剧出演第200场感言 饰演:烛台切光忠",
+     "url": "https://www.bilibili.com/video/BV1ThUGznEnj/"
+    }
+   ],
    "biliLinks": [
     {
      "url": "https://www.bilibili.com/video/BV1ezNuzLEp9/",
@@ -41417,27 +41426,6 @@ window.ARCHIVE = {
    "available": true
   },
   {
-   "id": "BV1VYCHzGEHK",
-   "title": "第2话《十二支时尚检查①》B站中字｜【中日字幕02-EX】龙首面具是抑制器！兔姐的十二支穿搭大介绍！麦斯衍生剧 十二支十色 第2集 十二支时尚检查1",
-   "channel": "航海水上ライオン連合",
-   "type": "剧集cut",
-   "sourceType": "字幕搬运",
-   "platform": "B站",
-   "url": "https://www.bilibili.com/video/BV1VYCHzGEHK/",
-   "source": "https://www.bilibili.com/video/BV1VYCHzGEHK/",
-   "playlists": [],
-   "rel": "2026.12.11重传",
-   "asset": "",
-   "thumbnail": "https://i0.hdslb.com/bfs/archive/5c0e5f65fb643248135d9855aedce20c73b2bb42.jpg",
-   "uploadDate": "2026-12-11",
-   "duration": "7:16",
-   "years": [
-    "2026"
-   ],
-   "dateLabel": "2026.12.11 B站上传",
-   "available": true
-  },
-  {
    "id": "BV1VhCHzCE15",
    "title": "第8话《十二支时尚检查②》B站中字｜【中日字幕08-EX】猴/鸡/狗/猫/兔走T台！红猫调戏兔姐！麦斯十二支十色 第8集 十二支时尚检查2",
    "channel": "航海水上ライオン連合",
@@ -42128,6 +42116,67 @@ window.ARCHIVE = {
     "2023"
    ],
    "dateLabel": "2023 公开"
+  },
+  {
+   "id": "BV15pUNzCEBj",
+   "title": "第2话《十二支时尚检查①》B站中字｜【中日字幕02-EX】龙首面具是抑制器！兔姐的十二支穿搭大介绍！麦斯衍生剧 十二支十色 第2集 十二支时尚检查1",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV15pUNzCEBj/",
+   "source": "https://www.bilibili.com/video/BV15pUNzCEBj/",
+   "playlists": [],
+   "rel": "2026.12.15重传",
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/b179c7a37d7044cdf6a37a9f3d4052c8745adcef.jpg",
+   "uploadDate": "2026-12-15",
+   "duration": "7:16",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.15 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1ThUGznEnj",
+   "title": "烛台切光忠第200场纪念评论（B站中字）｜【中日字幕】东启介(岭高华武利)刀剑乱舞舞台剧出演第200场感言 饰演:烛台切光忠",
+   "channel": "航海水上ライオン連合",
+   "type": "SNS／直播",
+   "sourceType": "字幕搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1ThUGznEnj/",
+   "source": "https://www.bilibili.com/video/BV1ThUGznEnj/",
+   "playlists": [],
+   "asset": "",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/b9e43f937fdb189e6dd881159efd4a2746a18a0b.jpg",
+   "uploadDate": "2026-12-15",
+   "duration": "1:03",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.15 B站上传",
+   "available": true
+  },
+  {
+   "id": "BV1ndC9z2ECW",
+   "title": "音乐剧《Marigold（金盏花）》舞台全篇（B站搬运）｜TRUMPシリーズ 10th ANNIVERSARY ミュージカル マリーゴールド",
+   "channel": "withhoka",
+   "type": "舞台／剧集",
+   "sourceType": "B站搬运",
+   "platform": "B站",
+   "url": "https://www.bilibili.com/video/BV1ndC9z2ECW/",
+   "source": "https://www.bilibili.com/video/BV1ndC9z2ECW/",
+   "playlists": [],
+   "asset": "",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/c01b846cd86e28bc461338a83a3216fc792b3a59.jpg",
+   "uploadDate": "2026-12-15",
+   "duration": "4:20:47",
+   "years": [
+    "2018"
+   ],
+   "dateLabel": "2026.12.15 B站上传",
+   "available": true
   }
  ],
  "playlists": [
