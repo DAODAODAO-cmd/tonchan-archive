@@ -7131,26 +7131,26 @@ window.ARCHIVE = {
   },
   {
    "id": "mag_mc_83234988",
-   "date": "2018-10-25",
+   "date": "2018-10-24",
    "end": "",
    "category": "杂志",
-   "title": "《TV navi》2018年12月号",
-   "japanese": "TV navi 2018年12月号",
+   "title": "《TV navi》首都圈版 2018年12月号",
+   "japanese": "TVnavi（テレビナビ）首都圏版 2018年12月号",
    "role": "",
    "crew": "",
    "key": "",
-   "url": "https://www.fujisan.co.jp/product/1281690560/b/list/?limit=30&year=2018",
+   "url": "https://www.fujisan.co.jp/product/1281690556/b/1735292/",
    "note": "连载「イケメンがなきゃ生きていけない！」这期的嘉宾，和歌広場淳对谈。封面是中岛健人。",
    "status": "",
    "origin": "Fujisan 过刊目录",
    "dateKind": "发售日",
    "images": [
     {
-     "url": "https://tshop.r10s.jp/book/cabinet/1287/4910163551287.gif",
+     "url": "https://img.fujisan.co.jp/images/products/backnumbers/1735292_o.jpg",
      "caption": "封面",
-     "source": "",
-     "asset": "x83eadcb1ce0407aa",
-     "resolution": ""
+     "source": "https://www.fujisan.co.jp/product/1281690556/b/1735292/",
+     "asset": "x3d7df26f61c57c3e",
+     "resolution": "424 × 600"
     }
    ],
    "videos": [],
@@ -46818,7 +46818,6 @@ window.ARCHIVE = {
   "xb382cb7fbac1c8af": "assets/img/ext/b382cb7fbac1c8af.jpg",
   "xaa6e60094bbcdf79": "assets/img/ext/aa6e60094bbcdf79.jpg",
   "x42efd841f79cf295": "assets/img/ext/42efd841f79cf295.jpg",
-  "x83eadcb1ce0407aa": "assets/img/ext/83eadcb1ce0407aa.gif",
   "x5f2aca6dcdf824a4": "assets/img/ext/5f2aca6dcdf824a4.jpg",
   "x21346334d6abfe67": "assets/img/ext/21346334d6abfe67.jpg",
   "x6bd104f983918ad7": "assets/img/ext/6bd104f983918ad7.jpg",
@@ -46926,7 +46925,8 @@ window.ARCHIVE = {
   "x27acd8bfa036f727": "assets/img/ext/27acd8bfa036f727.jpg",
   "x26750ccf1512244c": "assets/img/ext/26750ccf1512244c.jpg",
   "xa5cf275e878d226f": "assets/img/ext/a5cf275e878d226f.jpg",
-  "x1f0c6d29933dc6dc": "assets/img/ext/1f0c6d29933dc6dc.jpg"
+  "x1f0c6d29933dc6dc": "assets/img/ext/1f0c6d29933dc6dc.jpg",
+  "x3d7df26f61c57c3e": "assets/img/ext/3d7df26f61c57c3e.jpg"
  },
  "biliLeads": [
   {
