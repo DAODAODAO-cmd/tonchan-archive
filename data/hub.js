@@ -6053,6 +6053,39 @@ window.HUB = {
    }
   },
   {
+   "title": "DX エグズパック レッドver.（包装盒上有Maou）",
+   "date": "2026-11-14",
+   "price": "3,080円（含税）",
+   "publisher": "万代 BANDAI",
+   "image": "assets/img/ext/1146fd687471f086.jpg",
+   "points": [
+    "《假面骑士麦斯》的红色蛋盒，最多能装6颗Ride Exs，左右可以和其他颜色的蛋盒连起来",
+    "包装盒正面印的是假面骑士Maou",
+    "附带一颗「キンギョシードエグズ」，插进另售的麦斯腰带会有原创语音"
+   ],
+   "url": "https://toy.bandai.co.jp/ja/series/rider/item/01_21300/",
+   "cat": "玩具",
+   "work": "骑士",
+   "saleReview": {
+    "checked": "2026-12-16",
+    "state": "unknown",
+    "source": "https://toy.bandai.co.jp/ja/series/rider/item/01_21300/",
+    "note": "官网保留商品介绍与发售日，未提供当前库存。"
+   },
+   "items": [
+    {
+     "t": "包装盒（印有Maou）",
+     "img": "assets/img/ext/1146fd687471f086.jpg",
+     "href": "assets/img/ext/1146fd687471f086.jpg"
+    },
+    {
+     "t": "蛋盒本体和附带的蛋",
+     "img": "assets/img/ext/59b622dd35707389.jpg",
+     "href": "assets/img/ext/59b622dd35707389.jpg"
+    }
+   ]
+  },
+  {
    "date": "2026-10-17",
    "title": "DX Maou Blade",
    "price": "5,830円（含税）",
