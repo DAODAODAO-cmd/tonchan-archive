@@ -6887,17 +6887,17 @@ window.HUB = {
    "title": "《我、我喜欢的他，以及你。》亚克力立牌（崎山亮二）",
    "price": "1,650円",
    "publisher": "テレ东本铺 WEB",
-   "image": "assets/img/ext/72e651e47a0a2249.webp",
+   "image": "assets/img/ext/64c9969c0da156f0.webp",
    "points": [
     "三人分开卖，他演的是崎山亮二",
     "三个底座能横着拼在一起，和饭岛宽骑、见津贤摆成一排",
     "先受注，2024/12/7起一般贩售"
    ],
-   "url": "https://shop.tv-tokyo.co.jp/shop/g/gDBS009860/",
+   "url": "https://shop.tv-tokyo.co.jp/shop/g/gDBS009861/",
    "saleReview": {
     "checked": "2026-11-20",
     "state": "available",
-    "source": "https://shop.tv-tokyo.co.jp/shop/g/gDBS009860/",
+    "source": "https://shop.tv-tokyo.co.jp/shop/g/gDBS009861/",
     "note": "电视东京官方商店的崎山亮二款显示有库存并有加入购物车入口。"
    }
   },
