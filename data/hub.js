@@ -6420,7 +6420,7 @@ window.HUB = {
    "image": "assets/img/ext/81e37bdb9f61b630.jpg",
    "points": [
     "可动拼装食玩第2弾，全12种，2026-12-14发售",
-    "11、12号是麦斯 Dragon Rising，其中12号附带Maou Blade，可以给EGZ1的Maou拿",
+    "11、12号是龙升华形态的麦斯（ドラゴンライジング），其中12号附带Maou Blade，可以给EGZ1的Maou拿",
     "官方图里麦斯旁边就是拿着Maou Blade的Maou",
     "附口香糖"
    ],
@@ -6435,7 +6435,7 @@ window.HUB = {
    },
    "items": [
     {
-     "t": "麦斯 Dragon Rising和拿着Maou Blade的Maou",
+     "t": "龙升华麦斯和拿着Maou Blade的Maou",
      "img": "assets/img/ext/81e37bdb9f61b630.jpg",
      "href": "assets/img/ext/81e37bdb9f61b630.jpg"
     }
