@@ -1573,19 +1573,19 @@ window.ARCHIVE = {
   },
   {
    "id": "mag_rk14427545",
-   "date": "2016",
+   "date": "2016-10",
    "end": "",
    "category": "杂志",
    "title": "《W!》vol.11｜植田圭辅特辑，东启介等登场",
-   "japanese": "W! vol.11",
+   "japanese": "W! VOL.11（廣済堂ベストムック336号）",
    "role": "",
    "crew": "",
    "key": "",
-   "url": "",
-   "note": "",
+   "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I027570376",
+   "note": "廣済堂ベストムック336号。植田圭辅完全SPECIAL，同期还有铃木拡树、宫崎秋人、舞台《飙速宅男》和BOYS AND MEN，东启介也有登场，附DVD。国会图书馆记录为2016年10月出版。",
    "status": "",
    "origin": "2026.11.17补充",
-   "dateKind": "发售日",
+   "dateKind": "发售期（约）",
    "images": [
     {
      "url": "https://tshop.r10s.jp/book/cabinet/3417/9784331803417.jpg?downsize=600:*",
@@ -4019,6 +4019,35 @@ window.ARCHIVE = {
    ],
    "videos": [],
    "kind": "magazine"
+  },
+  {
+   "id": "mag_w13",
+   "date": "2017-02-13",
+   "end": "",
+   "category": "杂志",
+   "title": "《W!》vol.13｜《男水!》SPECIAL，东启介在卷末SP登场",
+   "japanese": "W! VOL.13（廣済堂ベストムック351号）",
+   "role": "",
+   "crew": "",
+   "key": "",
+   "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I027968026",
+   "note": "廣済堂ベストムック351号，剧集&舞台《男水!》完全SPECIAL，10位演员登场。卷末SP是铃木拡树×植田圭辅，以及东启介、荒牧庆彦，附DVD。日期按网店登记的2月13日，国会图书馆记录为2017年3月出版。",
+   "status": "",
+   "origin": "国立国会图书馆书目",
+   "dateKind": "发售日",
+   "images": [
+    {
+     "url": "https://tshop.r10s.jp/book/cabinet/3561/9784331803561.jpg",
+     "caption": "封面",
+     "source": "",
+     "asset": "x4dee8b3f19a04d30",
+     "resolution": "450 × 640"
+    }
+   ],
+   "videos": [],
+   "pending": false,
+   "kind": "杂志",
+   "playlistLinks": []
   },
   {
    "id": "mag_rm_56038122",
@@ -7520,19 +7549,19 @@ window.ARCHIVE = {
   },
   {
    "id": "mag_mc_10240304",
-   "date": "2019",
+   "date": "2019-09-28",
    "end": "",
    "category": "杂志",
-   "title": "《W!》vol.24｜北园凉・东启介特集号（附DVD）",
-   "japanese": "W! VOL.24",
+   "title": "《W!》vol.24｜北园凉SPECIAL，东启介卷末SPECIAL（附DVD）",
+   "japanese": "W! VOL.24（廣済堂ベストムック427号）",
    "role": "",
    "crew": "",
    "key": "",
-   "url": "",
-   "note": "",
+   "url": "https://kosaido-pub.co.jp/books/%e3%83%a0%e3%83%83%e3%82%af/w-vol-24/",
+   "note": "北园凉完全SPECIAL。他是巻末表紙，做了巻末SPECIAL长篇专访，围绕24岁站上帝国剧场这一步来谈。另外有他的SP海报，附录DVD里也有他的拍摄花絮和问答。",
    "status": "",
    "origin": "2026.11.17补充",
-   "dateKind": "发售期（约）",
+   "dateKind": "发售日",
    "images": [
     {
      "url": "https://tshop.r10s.jp/book/cabinet/4315/9784331804315.jpg?downsize=600:*",
@@ -7544,7 +7573,7 @@ window.ARCHIVE = {
    ],
    "videos": [],
    "pending": false,
-   "kind": "活动／作品",
+   "kind": "杂志",
    "playlistLinks": []
   },
   {
@@ -46926,7 +46955,8 @@ window.ARCHIVE = {
   "x26750ccf1512244c": "assets/img/ext/26750ccf1512244c.jpg",
   "xa5cf275e878d226f": "assets/img/ext/a5cf275e878d226f.jpg",
   "x1f0c6d29933dc6dc": "assets/img/ext/1f0c6d29933dc6dc.jpg",
-  "x3d7df26f61c57c3e": "assets/img/ext/3d7df26f61c57c3e.jpg"
+  "x3d7df26f61c57c3e": "assets/img/ext/3d7df26f61c57c3e.jpg",
+  "x4dee8b3f19a04d30": "assets/img/ext/4dee8b3f19a04d30.jpg"
  },
  "biliLeads": [
   {
