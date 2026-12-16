@@ -5242,15 +5242,8 @@ window.ARCHIVE = {
    "dateKind": "day",
    "images": [
     {
-     "url": "https://tshop.r10s.jp/book/cabinet/0186/4910158030186.gif",
-     "caption": "封面",
-     "source": "",
-     "asset": "x90f61916319e1e9b",
-     "resolution": ""
-    },
-    {
      "url": "https://prtimes.jp/i/11710/688/resize/d11710-688-910038-0.jpg",
-     "caption": "新闻稿照片",
+     "caption": "封面（PR TIMES官方图，封面人物由官方处理成剪影）",
      "source": "https://prtimes.jp/main/html/rd/p/000000688.000011710.html",
      "asset": "x6c45c9a9e3280941",
      "resolution": ""
@@ -46822,7 +46815,6 @@ window.ARCHIVE = {
   "x11929f2410812db0": "assets/img/ext/11929f2410812db0.jpg",
   "xb1441c3c3cedbd67": "assets/img/ext/b1441c3c3cedbd67.jpg",
   "xfca33ff8bf8ded3b": "assets/img/ext/fca33ff8bf8ded3b.jpg",
-  "x90f61916319e1e9b": "assets/img/ext/90f61916319e1e9b.gif",
   "xb382cb7fbac1c8af": "assets/img/ext/b382cb7fbac1c8af.jpg",
   "xaa6e60094bbcdf79": "assets/img/ext/aa6e60094bbcdf79.jpg",
   "x42efd841f79cf295": "assets/img/ext/42efd841f79cf295.jpg",
