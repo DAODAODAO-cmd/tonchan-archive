@@ -24927,10 +24927,6 @@ window.ARCHIVE = {
      "url": "https://www.bilibili.com/video/BV1xBHw6rEyn/"
     },
     {
-     "title": "第12集《駆けろ麒麟 呼べよ稲妻》完整版（B站中字）｜【中日字幕12/完整】麦斯麒麟框架首战！优菜神秘力量揭晓！麦斯第12集《奔跑吧麒麟 呼唤吧闪电》",
-     "url": "https://www.bilibili.com/video/BV1N213z6E2o/"
-    },
-    {
      "title": "十二支十色 第12话预告（本话没有华武利）｜【予告】仮面ライダーマイス　十二支十色　十二話　しりとり",
      "url": "https://www.youtube.com/watch?v=ulMG_o70PfU"
     },
@@ -25087,14 +25083,6 @@ window.ARCHIVE = {
     {
      "title": "【新番組】「仮面ライダーマイス」スペシャルティザー！",
      "url": "https://www.nicovideo.jp/watch/sm46625219"
-    },
-    {
-     "title": "十二支小剧场5–8（个人汉化，B站）｜[个人汉化]假面骑士麦斯 十二支小剧场5~8",
-     "url": "https://www.bilibili.com/video/BV1RT1vzWEir/"
-    },
-    {
-     "title": "十二支小剧场11 猫王对上老奶奶（个人汉化，B站）｜[个人汉化]假面骑士麦斯 十二支小剧场11 猫王不敌老奶奶",
-     "url": "https://www.bilibili.com/video/BV1ky1TzsEjS/"
     },
     {
      "title": "第8话《十二支时尚检查②》B站中字｜【中日字幕08-EX】猴/鸡/狗/猫/兔走T台！红猫调戏兔姐！麦斯十二支十色 第8集 十二支时尚检查2",
@@ -41227,27 +41215,6 @@ window.ARCHIVE = {
    "available": true
   },
   {
-   "id": "BV1N213z6E2o",
-   "title": "第12集《駆けろ麒麟 呼べよ稲妻》完整版（B站中字）｜【中日字幕12/完整】麦斯麒麟框架首战！优菜神秘力量揭晓！麦斯第12集《奔跑吧麒麟 呼唤吧闪电》",
-   "channel": "航海水上ライオン連合",
-   "type": "剧集cut",
-   "sourceType": "字幕搬运",
-   "platform": "B站",
-   "url": "https://www.bilibili.com/video/BV1N213z6E2o/",
-   "source": "https://www.bilibili.com/video/BV1N213z6E2o/",
-   "playlists": [],
-   "rel": "2026.12.08补充",
-   "asset": "",
-   "thumbnail": "https://i0.hdslb.com/bfs/archive/d7d4bfa9f49c3d6849d00812e1ffa37b59a40b2e.jpg",
-   "uploadDate": "2026-11-29",
-   "duration": "45:40",
-   "years": [
-    "2026"
-   ],
-   "dateLabel": "2026.11.29 B站上传",
-   "available": true
-  },
-  {
    "id": "ulMG_o70PfU",
    "title": "十二支十色 第12话预告（本话没有华武利）｜【予告】仮面ライダーマイス　十二支十色　十二話　しりとり",
    "channel": "東映特撮YouTube Official",
@@ -41404,48 +41371,6 @@ window.ARCHIVE = {
     "2026"
    ],
    "dateLabel": "2026 公开"
-  },
-  {
-   "id": "BV1RT1vzWEir",
-   "title": "十二支小剧场5–8（个人汉化，B站）｜[个人汉化]假面骑士麦斯 十二支小剧场5~8",
-   "channel": "仮面ライダーX酱-巳蛇",
-   "type": "节目／其他",
-   "sourceType": "B站搬运",
-   "platform": "B站",
-   "url": "https://www.bilibili.com/video/BV1RT1vzWEir/",
-   "source": "https://www.bilibili.com/video/BV1RT1vzWEir/",
-   "playlists": [],
-   "rel": "2026.12.08补充",
-   "asset": "",
-   "thumbnail": "https://i2.hdslb.com/bfs/archive/c64e5136f4370fe3f0c57dd528c1c4b20bdceacb.jpg",
-   "uploadDate": "2026-12-01",
-   "duration": "27:37",
-   "years": [
-    "2026"
-   ],
-   "dateLabel": "2026.12.01 B站上传",
-   "available": true
-  },
-  {
-   "id": "BV1ky1TzsEjS",
-   "title": "十二支小剧场11 猫王对上老奶奶（个人汉化，B站）｜[个人汉化]假面骑士麦斯 十二支小剧场11 猫王不敌老奶奶",
-   "channel": "仮面ライダーX酱-巳蛇",
-   "type": "节目／其他",
-   "sourceType": "B站搬运",
-   "platform": "B站",
-   "url": "https://www.bilibili.com/video/BV1ky1TzsEjS/",
-   "source": "https://www.bilibili.com/video/BV1ky1TzsEjS/",
-   "playlists": [],
-   "rel": "2026.12.08补充",
-   "asset": "",
-   "thumbnail": "https://i2.hdslb.com/bfs/archive/ecf52630f172d5eb508fd4cf627a466913ea5db0.jpg",
-   "uploadDate": "2026-11-28",
-   "duration": "5:08",
-   "years": [
-    "2026"
-   ],
-   "dateLabel": "2026.11.28 B站上传",
-   "available": true
   },
   {
    "id": "BV1VhCHzCE15",
