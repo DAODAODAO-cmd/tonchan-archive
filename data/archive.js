@@ -26023,6 +26023,27 @@ window.ARCHIVE = {
      "source": "https://zasshi.tv/products/62295/",
      "asset": "x6456a82c75ee35cf",
      "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HZzoRsPbAAAlYDu?format=jpg&name=orig",
+     "caption": "签售会特典日历：2027年5月页（涩谷会场限定，4–7月）",
+     "source": "https://x.com/TVguidePERSON/status/2133836297668264049",
+     "asset": "x6be631f2b37c1eb7",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HZzoSHVaAAAkG2x?format=jpg&name=orig",
+     "caption": "签售会特典日历：2027年8月页（池袋会场限定，8–11月）",
+     "source": "https://x.com/TVguidePERSON/status/2133836297668264049",
+     "asset": "x92db9ee4a6a6919d",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HZzoSlna4AAPPYF?format=jpg&name=orig",
+     "caption": "签售会特典日历：3月页（新宿会场限定，2027年12月–2028年3月）",
+     "source": "https://x.com/TVguidePERSON/status/2133836297668264049",
+     "asset": "x5f9ce9313e8deedd",
+     "resolution": ""
     }
    ],
    "videos": [
@@ -26070,6 +26091,10 @@ window.ARCHIVE = {
     [
      "官方X：写真集オフショット（12/8）",
      "https://x.com/TVguidePERSON/status/2130218344154546436"
+    ],
+    [
+     "官方X：活动特典日历首次公开（12/18）",
+     "https://x.com/TVguidePERSON/status/2133836297668264049"
     ]
    ]
   },
@@ -26084,7 +26109,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://zasshi.tv/products/62295/",
-   "note": "三场都是13:00起：1/10 SHIBUYA TSUTAYA、1/17 HMVエソラ池袋、1/24 Book First新宿。本人递交写真集，拍立得等内容依参与券种。",
+   "note": "三场都是13:00起：1/10 SHIBUYA TSUTAYA、1/17 HMVエソラ池袋、1/24 Book First新宿。本人递交写真集，拍立得等内容依参与券种。 5冊券特典是各会场限定的4个月份日历（2027年4月开始）：涩谷4–7月、池袋8–11月、新宿2027年12月–2028年3月，12月18日官方X公开了样图。",
    "status": "出版社官网活动公告确认",
    "origin": "原始发布页",
    "dateKind": "本人活动日",
@@ -26109,12 +26134,39 @@ window.ARCHIVE = {
      "source": "https://zasshi.tv/products/62295/",
      "asset": "x8fd3cb156342b5df",
      "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HZzoRsPbAAAlYDu?format=jpg&name=orig",
+     "caption": "签售会特典日历：2027年5月页（涩谷会场限定，4–7月）",
+     "source": "https://x.com/TVguidePERSON/status/2133836297668264049",
+     "asset": "x6be631f2b37c1eb7",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HZzoSHVaAAAkG2x?format=jpg&name=orig",
+     "caption": "签售会特典日历：2027年8月页（池袋会场限定，8–11月）",
+     "source": "https://x.com/TVguidePERSON/status/2133836297668264049",
+     "asset": "x92db9ee4a6a6919d",
+     "resolution": ""
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HZzoSlna4AAPPYF?format=jpg&name=orig",
+     "caption": "签售会特典日历：3月页（新宿会场限定，2027年12月–2028年3月）",
+     "source": "https://x.com/TVguidePERSON/status/2133836297668264049",
+     "asset": "x5f9ce9313e8deedd",
+     "resolution": ""
     }
    ],
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "官方X：活动特典日历首次公开（12/18）",
+     "https://x.com/TVguidePERSON/status/2133836297668264049"
+    ]
+   ]
   },
   {
    "id": "event_eiyusai27",
@@ -46881,7 +46933,10 @@ window.ARCHIVE = {
   "xa5cf275e878d226f": "assets/img/ext/a5cf275e878d226f.jpg",
   "x1f0c6d29933dc6dc": "assets/img/ext/1f0c6d29933dc6dc.jpg",
   "x3d7df26f61c57c3e": "assets/img/ext/3d7df26f61c57c3e.jpg",
-  "x4dee8b3f19a04d30": "assets/img/ext/4dee8b3f19a04d30.jpg"
+  "x4dee8b3f19a04d30": "assets/img/ext/4dee8b3f19a04d30.jpg",
+  "x6be631f2b37c1eb7": "assets/img/ext/6be631f2b37c1eb7.jpg",
+  "x92db9ee4a6a6919d": "assets/img/ext/92db9ee4a6a6919d.jpg",
+  "x5f9ce9313e8deedd": "assets/img/ext/5f9ce9313e8deedd.jpg"
  },
  "biliLeads": [
   {
