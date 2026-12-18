@@ -1154,6 +1154,14 @@ window.HUB = {
    "src": "Natalie"
   },
   {
+   "date": "2026-06-03",
+   "tag": "活动",
+   "title": "FC会员限定生日游船见面会公布，开始抽选",
+   "text": "「HIGASHI KEISUKE Birthday Cruise Fan Meeting」7月4日举行，FC抽选6/3 19:00 – 6/9 23:59。会员内容。",
+   "url": "https://x.com/waction_staff/status/2062114569351516654",
+   "event": "fc_cruise26"
+  },
+  {
    "date": "2026-05-28",
    "tag": "舞台",
    "title": "TRUMP系列15周年《茧期极夜会》在卫星剧场播出",

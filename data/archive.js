@@ -26433,6 +26433,43 @@ window.ARCHIVE = {
      "https://x.com/keisuke_higashi/status/1902298438680584215"
     ]
    ]
+  },
+  {
+   "id": "fc_cruise26",
+   "date": "2026-07-04",
+   "end": "",
+   "category": "活动",
+   "title": "FC会员限定生日游船见面会",
+   "japanese": "HIGASHI KEISUKE Birthday Cruise Fan Meeting",
+   "role": "",
+   "crew": "",
+   "key": "",
+   "url": "https://x.com/waction_staff/status/2062114569351516654",
+   "note": "官方FC「東啓介オフィシャルファンクラブ」的会员限定活动，在游船上办的生日见面会，2026年7月4日（周六）举行，ローソントラベル承办。6月3日19:00起FC抽选受理，到6月9日23:59截止；截止前一天本人还发推提醒，说准备了不少内容。7月17日FC发了活动的感谢报告（会员内容）。",
+   "status": "",
+   "origin": "WACTION官方X",
+   "dateKind": "活动日",
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HJs4cy1aoAArkjX?format=jpg&name=large",
+     "caption": "WACTION官方告知图",
+     "source": "https://x.com/waction_staff/status/2062114569351516654",
+     "asset": "x0484fad22e8ea503",
+     "resolution": "1600 × 1200"
+    }
+   ],
+   "videos": [],
+   "pending": false,
+   "links": [
+    [
+     "本人X：报名提醒（6/8）",
+     "https://x.com/keisuke_higashi/status/2063933142910869542"
+    ],
+    [
+     "FC：活动感谢报告（会员内容）",
+     "https://waction.jp/higashi_keisuke/content/detail/zKxKEmsXE64HVSibSobs"
+    ]
+   ]
   }
  ],
  "videos": [
@@ -46936,7 +46973,8 @@ window.ARCHIVE = {
   "x4dee8b3f19a04d30": "assets/img/ext/4dee8b3f19a04d30.jpg",
   "x6be631f2b37c1eb7": "assets/img/ext/6be631f2b37c1eb7.jpg",
   "x92db9ee4a6a6919d": "assets/img/ext/92db9ee4a6a6919d.jpg",
-  "x5f9ce9313e8deedd": "assets/img/ext/5f9ce9313e8deedd.jpg"
+  "x5f9ce9313e8deedd": "assets/img/ext/5f9ce9313e8deedd.jpg",
+  "x0484fad22e8ea503": "assets/img/ext/0484fad22e8ea503.jpg"
  },
  "biliLeads": [
   {
