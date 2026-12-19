@@ -10,7 +10,7 @@
   图片：只用官方公开的剧照／海报／宣传图，写明出处。FC会员内容与图片一律不放。
 */
 window.HUB = {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "profile": {
   "name": "东启介",
   "nameJa": "東 啓介",
@@ -243,6 +243,14 @@ window.HUB = {
  ],
  "news": [
   {
+   "date": "2026-12-19",
+   "tag": "SNS",
+   "title": "本人X：确定做和田琢磨粉丝见面会第2部嘉宾",
+   "text": "早上发推说会去琢磨君的活动当嘉宾，自己在第2部，会努力把场子炒热。",
+   "url": "https://x.com/keisuke_higashi/status/2134097644251431281",
+   "event": "guest_wada27"
+  },
+  {
    "date": "2026-12-18",
    "tag": "写真集",
    "title": "写真集《ECHOES》签售会特典日历首次公开",
@@ -259,6 +267,23 @@ window.HUB = {
    "url": "https://stage-toukenranbu-10th-expo.jp/ticket.html",
    "src": "十年轨迹展官网",
    "event": "u_kiseki_os1"
+  },
+  {
+   "date": "2026-12-18",
+   "tag": "活动",
+   "title": "出任和田琢磨粉丝见面会2027《Bittersweet Day》第2部嘉宾",
+   "text": "2027年1月11日 HULIC HALL 浅草橋，第2部17:00开演（第1部嘉宾玉城裕规，主持上田悠介）。一般发售12/19 12:00–1/1 23:59，先到先得；S席15,000日元附双人拍立得，A席8,500日元。",
+   "url": "https://wadatakuma.com/news/XFHoTnAKQe2QrXcxYERs4U",
+   "src": "和田琢磨官方FC站",
+   "event": "guest_wada27"
+  },
+  {
+   "date": "2026-12-18",
+   "tag": "SNS",
+   "title": "本人X：刀舞《陽伝》大阪第九天结束，祝中河内雅貴第100场",
+   "text": "谢谢大阪第九天来看戏的观众，说剩下的场次不多了，会坚持到最后；也祝“まささん”（中河内雅貴，饰足利义辉）第100场演出，配了一张照片。",
+   "url": "https://x.com/keisuke_higashi/status/2133897753239642466",
+   "event": "e78"
   },
   {
    "date": "2026-12-17",

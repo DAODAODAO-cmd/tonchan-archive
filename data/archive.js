@@ -26470,6 +26470,35 @@ window.ARCHIVE = {
      "https://waction.jp/higashi_keisuke/content/detail/zKxKEmsXE64HVSibSobs"
     ]
    ]
+  },
+  {
+   "id": "guest_wada27",
+   "date": "2027-01-11",
+   "end": "",
+   "category": "活动",
+   "title": "和田琢磨粉丝见面会2027《Bittersweet Day》第2部嘉宾",
+   "japanese": "Wada Takuma FAN MEETING & PHOTO SESSION 2027「Bittersweet Day」",
+   "role": "嘉宾（第2部）",
+   "crew": "",
+   "key": "",
+   "url": "https://wadatakuma.com/news/XFHoTnAKQe2QrXcxYERs4U",
+   "note": "和田琢磨的粉丝见面会兼拍照会，2027年1月11日（成人节）在HULIC HALL 浅草橋举行，分两部：第1部12:30开演，嘉宾玉城裕规；第2部17:00开演，嘉宾东启介。主持上田悠介。票价S席15,000日元（前排，附双人拍立得和非卖品周边，散场后拍拍立得），A席8,500日元（后排）。12月18日公布嘉宾，一般发售12月19日12:00–1月1日23:59（先到先得）。和田琢磨是刀舞里演歌仙兼定的共演者。",
+   "status": "",
+   "origin": "和田琢磨官方FC站",
+   "dateKind": "活动日",
+   "images": [],
+   "videos": [],
+   "pending": false,
+   "links": [
+    [
+     "和田琢磨X：嘉宾公布（12/18）",
+     "https://x.com/wadatakuma_/status/2133920963523699068"
+    ],
+    [
+     "本人X：确定出演第2部（12/19）",
+     "https://x.com/keisuke_higashi/status/2134097644251431281"
+    ]
+   ]
   }
  ],
  "videos": [
