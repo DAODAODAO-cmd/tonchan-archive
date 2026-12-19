@@ -94,6 +94,7 @@ section.sec{padding:34px 0}
 .rc span{font-size:12px;color:var(--muted)}
 
 /* upcoming */
+.anniv{display:flex;gap:14px;align-items:center;margin:0 0 18px;padding:14px 18px;border-radius:16px;background:var(--rose-soft);color:var(--ink);text-decoration:none}.anniv .ic{font-size:26px;line-height:1}.anniv b{display:block;font-size:16px;margin-bottom:2px}.anniv p{margin:0;font-size:13px;opacity:.8}
 .cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
 .ev{display:flex;gap:14px;padding:16px;border-radius:20px;align-items:flex-start}
 .dt{flex:none;width:62px;text-align:center;border-radius:16px;padding:8px 0;background:var(--butter-soft)}
@@ -375,6 +376,7 @@ footer p{margin:4px 0}
 <main>
 <section class="sec" id="now"><div class="wrap">
   <div class="sec-head"><h2><em>NOW</em>近况</h2></div>
+  <div class="anniv" id="anniv" hidden></div>
   <div class="now-grid" id="nowGrid"></div>
   <div class="recent" id="recent"></div>
   <div class="sub-head" id="upcoming"><h3>即将到来</h3><a class="more" href="list.html?g=schedule">完整日程 →</a></div>
@@ -455,8 +457,8 @@ footer p{margin:4px 0}
   <p>东启介资讯站 · 非官方</p>
 </div></footer>
 
-<script src="data/archive.js?v=1219a"></script>
-<script src="data/hub.js?v=1219a"></script>
+<script src="data/archive.js?v=1219b"></script>
+<script src="data/hub.js?v=1219b"></script>
 <script src="assets/media-index.js?v=1120r13"></script><script src="assets/media.js?v=1208b"></script><script src="assets/audio.js?v=1122ze"></script><script src="assets/editorial-images.js?v=1120u"></script><script src="assets/goods-sales.js?v=1120s"></script>
 <script>
 'use strict';
@@ -485,6 +487,9 @@ $('heroStats').innerHTML=[['出道',yearsActive+'年'],['舞台',A.events.filter
 /* now */
 $('nowGrid').innerHTML=H.now.map((n,ni)=>'<article class="card now"><div class="img'+(n.image2&&document.documentElement.dataset.view!=='home'?' duo':'')+'">'+(n.image2&&document.documentElement.dataset.view!=='home'?'<img src="'+esc(n.image2)+'" alt="" loading="lazy">':'')+(n.image?'<img src="'+esc(n.image)+'" alt="'+esc(n.title)+'" loading="lazy">':'')+'</div><div class="body"><span class="badge live">'+esc(n.kind)+'</span><h3>'+esc(n.title)+'</h3><p class="ja">'+esc(n.ja)+'</p><p class="role">饰 '+esc(n.role)+'</p><ul class="lines">'+n.lines.map(l=>'<li>'+esc(l)+'</li>').join('')+'</ul>'+(n.note?'<p class="note">'+esc(n.note)+'</p>':'')+'<div class="lk">'+n.links.map(([t,u])=>ext(u,t+' ↗')).join('')+'</div><a class="now-primary" href="detail.html?id='+['e78','e77'][ni]+'">看完整介绍</a></div></article>').join('');
 $('recent').innerHTML=H.recent.map(r=>'<a class="card rc" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer"><div class="t">'+(r.image&&r.imageBg?'<div style="width:100%;height:100%;background:url(&quot;'+esc(r.image)+'&quot;) '+esc(r.imageBg)+' no-repeat"></div>':r.image?'<img src="'+esc(r.image)+'" alt="" loading="lazy">':'東')+'</div><div><span>刚结束 · '+esc(r.date)+'</span><b>'+esc(r.title)+'</b><span>饰 '+esc(r.role)+'</span></div></a>').join('');
+
+/* 纪念日：日本时间当天自动显示（数据在 HUB.anniversaries） */
+(function(){const md=today.slice(5),y=+today.slice(0,4);const hit=(H.anniversaries||[]).filter(a=>a.md===md);if(!hit.length)return;const box=$('anniv');box.innerHTML=hit.map(a=>{const n=y-a.year;const head=(a.head||'今天是'+a.title+' {n}周年').replace('{n}',n);return '<div><b>'+esc(head)+'</b><p>'+esc(a.text)+(a.event?' <a href="detail.html?id='+encodeURIComponent(a.event)+'">看条目 →</a>':'')+'</p></div>'}).join('');box.insertAdjacentHTML('afterbegin','<span class="ic">'+(hit[0].kind==='birthday'?'🎂':'🎉')+'</span>');box.hidden=false})();
 
 /* upcoming：从编年档案自动读取未来/进行中的条目 */
 /* 去重：近况卡已写的作品（NOWK）不进即将到来；同一主题的多条日程合并成一条 */

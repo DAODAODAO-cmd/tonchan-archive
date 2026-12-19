@@ -8882,5 +8882,33 @@ window.HUB = {
    "src": "Talent Databank",
    "url": "https://www.talent-databank.co.jp/special/interview/56797/"
   }
+ ],
+ "anniversaries": [
+  {
+   "md": "07-14",
+   "year": 1995,
+   "kind": "birthday",
+   "title": "生日",
+   "text": "1995年7月14日出生于东京都。",
+   "head": "今天是东启介的{n}岁生日"
+  },
+  {
+   "md": "12-19",
+   "year": 2013,
+   "kind": "anniv",
+   "title": "出道纪念日",
+   "text": "2013年12月19日，音乐剧《网球王子》第二季《青学vs四天宝寺》首演，他以四天宝寺的千岁千里一角第一次站上舞台。",
+   "event": "e1",
+   "head": "今天是东启介出道{n}周年"
+  },
+  {
+   "md": "05-03",
+   "year": 2016,
+   "kind": "anniv",
+   "title": "初演烛台切光忠纪念日",
+   "text": "2016年5月3日，舞台《刀剑乱舞》虚传 燃烧的本能寺首演，第一次以烛台切光忠的身份登台。",
+   "event": "e11",
+   "head": "今天是他第一次演烛台切光忠{n}周年"
+  }
  ]
 };
