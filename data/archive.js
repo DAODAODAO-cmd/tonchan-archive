@@ -24977,6 +24977,10 @@ window.ARCHIVE = {
     {
      "title": "第16集加长PV＋官网预告＋第15集花絮（B站中字），红猫（华武利）的过去要揭晓｜【中日字幕16-PV】马老爹&前代麦斯 红猫&虎哥 过去揭晓！麦斯第16集《麦斯的心愿》加长PV&官网预告&第15集花絮",
      "url": "https://www.bilibili.com/video/BV1iyUJz9EHX/"
+    },
+    {
+     "title": "《麦斯》第15集演员花絮&感想（B站中字），东启介出镜｜【中日字幕】红猫意气风发 闺蜜音容宛在 麦斯15集演员花絮&感想",
+     "url": "https://www.bilibili.com/video/BV12bUHzkEA7/"
     }
    ],
    "pending": false,
@@ -42332,6 +42336,25 @@ window.ARCHIVE = {
    ],
    "dateLabel": "2026.12.20 B站上传",
    "duration": "2:33",
+   "playlists": [],
+   "asset": ""
+  },
+  {
+   "id": "BV12bUHzkEA7",
+   "title": "《麦斯》第15集演员花絮&感想（B站中字），东启介出镜｜【中日字幕】红猫意气风发 闺蜜音容宛在 麦斯15集演员花絮&感想",
+   "channel": "航海水上ライオン連合",
+   "type": "幕后／拍摄",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV12bUHzkEA7/",
+   "source": "https://www.bilibili.com/video/BV12bUHzkEA7/",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/c7124fd762c84df07a10a4efed542c8657b00ea0.jpg",
+   "uploadDate": "2026-12-20",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.20 B站上传",
+   "duration": "1:50",
    "playlists": [],
    "asset": ""
   }
