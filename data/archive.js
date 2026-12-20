@@ -24961,6 +24961,22 @@ window.ARCHIVE = {
     {
      "title": "《麦斯》第14集演员花絮&感想（B站中字），东启介出镜｜【中日字幕】主角坐导演席是东映传统吗 麦斯14集演员花絮&感想",
      "url": "https://www.bilibili.com/video/BV1smCkzWECF/"
+    },
+    {
+     "title": "《十二支十色》第15话预告：回顾至今的拍摄（东启介在演员表里）｜【予告】仮面ライダーマイス　十二支十色　十五話　これまでの撮影を振り返ろう！あの日あの時！",
+     "url": "https://www.youtube.com/watch?v=rEnn9gsZ2cc"
+    },
+    {
+     "title": "第15集《凤凰的征兆》完整版（B站中字）｜【中日字幕15/完整】麦斯兔升华首战！优菜凤凰之力暴走！假面骑士麦斯第15集《凤凰的征兆》",
+     "url": "https://www.bilibili.com/video/BV1a9UJzmE68/"
+    },
+    {
+     "title": "《十二支十色》第15话 回顾至今的拍摄（B站中字），华武利在演员表里｜【中日字幕15-EX】“尼耶鲁布”身份不简单！名场面回顾&幕后大公开！麦斯十二支十色 第15集 回顾至今的拍摄！那一天 那一刻！",
+     "url": "https://www.bilibili.com/video/BV14AUnzrEkn/"
+    },
+    {
+     "title": "第16集加长PV＋官网预告＋第15集花絮（B站中字），红猫（华武利）的过去要揭晓｜【中日字幕16-PV】马老爹&前代麦斯 红猫&虎哥 过去揭晓！麦斯第16集《麦斯的心愿》加长PV&官网预告&第15集花絮",
+     "url": "https://www.bilibili.com/video/BV1iyUJz9EHX/"
     }
    ],
    "pending": false,
@@ -42242,6 +42258,82 @@ window.ARCHIVE = {
    ],
    "dateLabel": "2026.12.15 B站上传",
    "available": true
+  },
+  {
+   "id": "rEnn9gsZ2cc",
+   "title": "《十二支十色》第15话预告：回顾至今的拍摄（东启介在演员表里）｜【予告】仮面ライダーマイス　十二支十色　十五話　これまでの撮影を振り返ろう！あの日あの時！",
+   "channel": "東映特撮YouTube Official",
+   "type": "预告／宣传",
+   "platform": "YouTube",
+   "sourceType": "官方／机构",
+   "url": "https://www.youtube.com/watch?v=rEnn9gsZ2cc",
+   "source": "https://www.youtube.com/watch?v=rEnn9gsZ2cc",
+   "thumbnail": "https://i.ytimg.com/vi/rEnn9gsZ2cc/hqdefault.jpg",
+   "uploadDate": "2026-12-19",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.19 上传",
+   "duration": "0:15",
+   "playlists": [],
+   "asset": ""
+  },
+  {
+   "id": "BV1a9UJzmE68",
+   "title": "第15集《凤凰的征兆》完整版（B站中字）｜【中日字幕15/完整】麦斯兔升华首战！优菜凤凰之力暴走！假面骑士麦斯第15集《凤凰的征兆》",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV1a9UJzmE68/",
+   "source": "https://www.bilibili.com/video/BV1a9UJzmE68/",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/ea207be608d7d8ea81b2389966a412f906b2e34b.jpg",
+   "uploadDate": "2026-12-20",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.20 B站上传",
+   "duration": "33:53",
+   "playlists": [],
+   "asset": ""
+  },
+  {
+   "id": "BV14AUnzrEkn",
+   "title": "《十二支十色》第15话 回顾至今的拍摄（B站中字），华武利在演员表里｜【中日字幕15-EX】“尼耶鲁布”身份不简单！名场面回顾&幕后大公开！麦斯十二支十色 第15集 回顾至今的拍摄！那一天 那一刻！",
+   "channel": "航海水上ライオン連合",
+   "type": "幕后／拍摄",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV14AUnzrEkn/",
+   "source": "https://www.bilibili.com/video/BV14AUnzrEkn/",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/7c09341b310290b7ed09b71dfef4c04ddda86eaa.jpg",
+   "uploadDate": "2026-12-20",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.20 B站上传",
+   "duration": "12:17",
+   "playlists": [],
+   "asset": ""
+  },
+  {
+   "id": "BV1iyUJz9EHX",
+   "title": "第16集加长PV＋官网预告＋第15集花絮（B站中字），红猫（华武利）的过去要揭晓｜【中日字幕16-PV】马老爹&前代麦斯 红猫&虎哥 过去揭晓！麦斯第16集《麦斯的心愿》加长PV&官网预告&第15集花絮",
+   "channel": "航海水上ライオン連合",
+   "type": "预告／宣传",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV1iyUJz9EHX/",
+   "source": "https://www.bilibili.com/video/BV1iyUJz9EHX/",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/9420461853cac32d5f767af2363398e02cb6d293.jpg",
+   "uploadDate": "2026-12-20",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.20 B站上传",
+   "duration": "2:33",
+   "playlists": [],
+   "asset": ""
   }
  ],
  "playlists": [
