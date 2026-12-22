@@ -26235,11 +26235,18 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://hiragana-actors-league.com/",
-   "note": "2025年底配信节目《お楽しみ会 歌合戦スペシャル》办成线下活动：演员分红白两组，配现场乐队唱歌、聊天，还有新企划，现场观众当评委投票。东京国际论坛 Hall A，2027年2月15日（周一）17:00开场／18:00开演。制作人唐桥充，红组队长髙木俊、白组队长寺山武志，总主持荒牧庆彦；东启介在白组，同组还有今井俊斗、木津つばさ、高野洸、福井巴也等。门票全席指定11,800日元，配信（シアコンTOWN）3,900日元，现场＋配信套票15,300日元。先行：SUPPORTERS CLUB 12/1–12/13，各演员FC先行 12/14–12/20（详情看各自FC，会员内容），官网先行 12/21–1/5，一般发售 1/23 10:00（Ticket Pia）。见逃配信到3/1。",
+   "note": "2025年底配信节目《お楽しみ会 歌合戦スペシャル》办成线下活动：演员分红白两组，配现场乐队唱歌、聊天，还有新企划，现场观众当评委投票。东京国际论坛 Hall A，2027年2月15日（周一）17:00开场／18:00开演。制作人唐桥充，红组队长髙木俊、白组队长寺山武志，总主持荒牧庆彦；东启介在白组，同组还有今井俊斗、木津つばさ、高野洸、福井巴也等。门票全席指定11,800日元，配信（シアコンTOWN）3,900日元，现场＋配信套票15,300日元。先行：SUPPORTERS CLUB 12/1–12/13，各演员FC先行 12/14–12/20（详情看各自FC，会员内容），官网先行 12/21–1/5，一般发售 1/23 10:00（Ticket Pia）。见逃配信到3/1。 12月21日官网公开全体出场者的个人视觉，大家统一穿粉色系服装拍摄。",
    "status": "",
    "origin": "官网 2026.12.01 公布出演者",
    "dateKind": "出演日",
    "images": [
+    {
+     "url": "https://hiragana-actors-league.com/img_cast/set1/43.jpg",
+     "caption": "官方出场者视觉：东启介（白组）",
+     "source": "https://hiragana-actors-league.com/members.html",
+     "asset": "x095acf19b8d45a2d",
+     "resolution": ""
+    },
     {
      "url": "https://hiragana-actors-league.com/img_top/alh2027a.jpg",
      "caption": "官方主视觉",
@@ -26256,7 +26263,8 @@ window.ARCHIVE = {
    ],
    "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/095acf19b8d45a2d.jpg"
   },
   {
    "id": "u_kiseki_os1",
@@ -47118,7 +47126,8 @@ window.ARCHIVE = {
   "x6be631f2b37c1eb7": "assets/img/ext/6be631f2b37c1eb7.jpg",
   "x92db9ee4a6a6919d": "assets/img/ext/92db9ee4a6a6919d.jpg",
   "x5f9ce9313e8deedd": "assets/img/ext/5f9ce9313e8deedd.jpg",
-  "x0484fad22e8ea503": "assets/img/ext/0484fad22e8ea503.jpg"
+  "x0484fad22e8ea503": "assets/img/ext/0484fad22e8ea503.jpg",
+  "x095acf19b8d45a2d": "assets/img/ext/095acf19b8d45a2d.jpg"
  },
  "biliLeads": [
   {

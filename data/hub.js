@@ -10,7 +10,7 @@
   图片：只用官方公开的剧照／海报／宣传图，写明出处。FC会员内容与图片一律不放。
 */
 window.HUB = {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "profile": {
   "name": "东启介",
   "nameJa": "東 啓介",
@@ -242,6 +242,15 @@ window.HUB = {
   }
  ],
  "news": [
+  {
+   "date": "2026-12-21",
+   "tag": "活动",
+   "title": "《あくたーず☆りーぐ 歌合戦 2027》出场者视觉公开",
+   "text": "官网更新了全体出场者的个人视觉，东启介在白组，这次是一身粉色系的造型。活动2027年2月15日在东京国际论坛 Hall A 举行，官网先行抽选受理到1/5 23:59。",
+   "url": "https://hiragana-actors-league.com/members.html",
+   "src": "歌合战官网",
+   "event": "event_actorsleague27"
+  },
   {
    "date": "2026-12-21",
    "tag": "活动",
