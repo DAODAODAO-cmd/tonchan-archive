@@ -246,7 +246,7 @@ window.HUB = {
    "date": "2026-12-23",
    "tag": "周边",
    "title": "FC「Making of Higashi」更新：生写真感谢",
-   "text": "WE官方生写真12月那期是最后一期，这次更新是感谢大家一路买生写真，附了两张照片。会员内容。",
+   "text": "谢谢大家一直支持WE官方生写真，附了三张最后一期的花絮照；还提醒Animate×Watanabe商店的店头贩售12/20起，大约卖两个月。会员内容。",
    "url": "https://waction.jp/higashi_keisuke/content/detail/mQAnboCsoPGfJGhSgw5P"
   },
   {
