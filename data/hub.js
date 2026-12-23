@@ -243,6 +243,13 @@ window.HUB = {
  ],
  "news": [
   {
+   "date": "2026-12-23",
+   "tag": "周边",
+   "title": "FC「Making of Higashi」更新：生写真感谢",
+   "text": "WE官方生写真12月那期是最后一期，这次更新是感谢大家一路买生写真，附了两张照片。会员内容。",
+   "url": "https://waction.jp/higashi_keisuke/content/detail/mQAnboCsoPGfJGhSgw5P"
+  },
+  {
    "date": "2026-12-21",
    "tag": "活动",
    "title": "《あくたーず☆りーぐ 歌合戦 2027》出场者视觉公开",
