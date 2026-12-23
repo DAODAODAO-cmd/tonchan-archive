@@ -26068,6 +26068,10 @@ window.ARCHIVE = {
    ],
    "videos": [
     {
+     "title": "官方X：写真集拍摄花絮（メイキング动画，约19秒，本人也转发了）2026.12.20",
+     "url": "https://x.com/TVguidePERSON/status/2134452558513267196"
+    },
+    {
      "title": "官方X：写真集拍摄花絮第二弹（メイキングムービー，约30秒）2026.11.22",
      "url": "https://x.com/TVguidePERSON/status/2124309100901318662"
     },

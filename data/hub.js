@@ -10,7 +10,7 @@
   图片：只用官方公开的剧照／海报／宣传图，写明出处。FC会员内容与图片一律不放。
 */
 window.HUB = {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "profile": {
   "name": "东启介",
   "nameJa": "東 啓介",
@@ -343,6 +343,14 @@ window.HUB = {
    "url": "https://x.com/stage_touken/status/2133444443621728427",
    "src": "刀舞官方X",
    "event": "e78"
+  },
+  {
+   "date": "2026-12-17",
+   "tag": "周边",
+   "title": "ABC-MART公布《麦斯》×HAWKINS联名童鞋，有Maou红黑配色",
+   "text": "变身腰带造型的鞋扣走路会发光，三种配色里有一双是Maou的红黑款，附送DX Kiva骑驾蛋。每双7,590日元，12/21起在ABC-MART部分门店和官方网店卖。",
+   "url": "https://prtimes.jp/main/html/rd/p/000001016.000074055.html",
+   "src": "ABC-MART（PR TIMES）"
   },
   {
    "date": "2026-12-16",
@@ -7047,6 +7055,40 @@ window.HUB = {
      "href": "assets/img/ext/c8ff5d1e7579921f.png"
     }
    ]
+  },
+  {
+   "title": "ABC-MART × HAWKINS MACH GT 联名童鞋（假面骑士Maou配色）",
+   "date": "2026-12-21",
+   "price": "7,590日元（含税）",
+   "publisher": "ABC-MART",
+   "image": "assets/img/ext/dd5283967ed72253.jpg",
+   "points": [
+    "HAWKINS 儿童鞋 MACH GT 的《麦斯》联名款，变身腰带造型的鞋带扣走路会发光，有开关",
+    "三种配色：麦斯（黑蓝）、Maou（红黑）、Lido（黄黑）；17.0–20.0cm、21cm、22cm",
+    "附送可插进DX麦斯驱动器玩的「DX Kiva骑驾蛋」",
+    "12/21起ABC-MART部分门店和官方网店发售；另有三色一组的联名袜子（1,210日元），网店只能和鞋一起买"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000001016.000074055.html",
+   "cat": "周边",
+   "work": "骑士",
+   "items": [
+    {
+     "t": "Maou配色（红黑）",
+     "img": "assets/img/ext/dd5283967ed72253.jpg",
+     "href": "assets/img/ext/dd5283967ed72253.jpg"
+    },
+    {
+     "t": "三色宣传图",
+     "img": "assets/img/ext/700b68bacd8f8c70.jpg",
+     "href": "assets/img/ext/700b68bacd8f8c70.jpg"
+    }
+   ],
+   "saleReview": {
+    "checked": "2026-12-23",
+    "state": "available",
+    "source": "https://prtimes.jp/main/html/rd/p/000001016.000074055.html",
+    "note": "12/17新闻稿公布，12/21开卖。"
+   }
   },
   {
    "title": "《てれびくん》2027年1月号附录 超立体图鉴",
