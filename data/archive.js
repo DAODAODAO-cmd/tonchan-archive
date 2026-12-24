@@ -24718,7 +24718,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://www.tv-asahi.co.jp/my-th/",
-   "note": "2026年9月6日起，每周日9:00–9:30在朝日电视台系列播出。",
+   "note": "2026年9月6日起，每周日9:00–9:30在朝日电视台系列播出。 东映影像的《Blu-ray COLLECTION》共3卷，第1卷收录第1–16集，2027年4月14日发售。",
    "status": "电视台及东映官网确认",
    "origin": "现官网补充",
    "dateKind": "作品首播日",
@@ -25487,7 +25487,7 @@ window.ARCHIVE = {
    "crew": "编剧／导演：末满健一",
    "key": "",
    "url": "https://stage-toukenranbu.jp/stage/",
-   "note": "11月10日预演；东京11月11–29日；大阪12月6–23日；东京凯旋12月29–31日。后续场次尚未发生。 东京凯旋公演12月29–31日有“岁末感谢·开运巡游”企画（刀剑男士演员巡游各层客席，并发放开运团扇）。 12月31日大千秋乐前后编在日本各地影院直播，台湾4家影城同步上映。 12月12日大阪18:00场是东启介以烛台切光忠身份的第200场演出，官方X发了他的纪念评论影像。",
+   "note": "11月10日预演；东京11月11–29日；大阪12月6–23日；东京凯旋12月29–31日。后续场次尚未发生。 东京凯旋公演12月29–31日有“岁末感谢·开运巡游”企画（刀剑男士演员巡游各层客席，并发放开运团扇）。凯旋公演不再先行发售，改卖当日引换券（12月26日12:00起罗森票务先到先得）和每场抽选的当日券。 12月31日大千秋乐前后编在日本各地影院直播，台湾4家影城同步上映。 12月12日大阪18:00场是东启介以烛台切光忠身份的第200场演出，官方X发了他的纪念评论影像。",
    "status": "",
    "origin": "现官网补充",
    "dateKind": "作品首演日",
@@ -25512,6 +25512,13 @@ window.ARCHIVE = {
      "source": "https://natalie.mu/stage/play/5950",
      "asset": "x172a3c486dda0f2d",
      "resolution": ""
+    },
+    {
+     "url": "https://stage-toukenranbu.jp/wp-content/uploads/2026/12/30_%E7%89%B9%E5%85%B8%E3%81%86%E3%81%A1%E3%82%8F.jpg",
+     "caption": "东京凯旋公演来场特典“岁末感谢·开运团扇”（全员合影）",
+     "source": "https://stage-toukenranbu.jp/stage/schedule/",
+     "asset": "x3c23bd749b426b14",
+     "resolution": "2048 × 1546"
     }
    ],
    "videos": [
@@ -26395,6 +26402,27 @@ window.ARCHIVE = {
      "resolution": ""
     }
    ],
+   "videos": [],
+   "pending": false,
+   "kind": "活动／作品",
+   "playlistLinks": []
+  },
+  {
+   "id": "add_myth_bd1",
+   "date": "2027-04-14",
+   "end": "",
+   "category": "写真／出版",
+   "title": "《假面骑士麦斯》Blu-ray COLLECTION 1 发售",
+   "japanese": "仮面ライダーマイス Blu-ray COLLECTION 1",
+   "role": "岭高华武利（嶺髙華武利）／假面骑士Maou（仮面ライダーマオウ）",
+   "crew": "",
+   "key": "",
+   "url": "https://hobby.dengeki.com/news/3278319/",
+   "note": "2026.12.23公布。两张碟收第1–16集，映像特典有变身讲座、预告PR集、制作发表会见和开机花絮；初回附16页解说册。东映影像网店的限定预约版附全卷收纳盒，三卷都买限定预约版另送特制透明外套。",
+   "status": "",
+   "origin": "2026.12.24补充",
+   "dateKind": "发售日",
+   "images": [],
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
@@ -47131,7 +47159,8 @@ window.ARCHIVE = {
   "x92db9ee4a6a6919d": "assets/img/ext/92db9ee4a6a6919d.jpg",
   "x5f9ce9313e8deedd": "assets/img/ext/5f9ce9313e8deedd.jpg",
   "x0484fad22e8ea503": "assets/img/ext/0484fad22e8ea503.jpg",
-  "x095acf19b8d45a2d": "assets/img/ext/095acf19b8d45a2d.jpg"
+  "x095acf19b8d45a2d": "assets/img/ext/095acf19b8d45a2d.jpg",
+  "x3c23bd749b426b14": "assets/img/ext/3c23bd749b426b14.jpg"
  },
  "biliLeads": [
   {
