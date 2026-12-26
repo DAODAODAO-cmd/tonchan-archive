@@ -243,6 +243,38 @@ window.HUB = {
  ],
  "news": [
   {
+   "date": "2026-12-25",
+   "tag": "SNS",
+   "title": "本人X：圣诞快乐",
+   "text": "发了一句「メリークリスマス」，顺便附上FC站的圣诞更新。",
+   "url": "https://x.com/keisuke_higashi/status/2136404041873891660"
+  },
+  {
+   "date": "2026-12-25",
+   "tag": "SNS",
+   "title": "FC「Making of Higashi」更新：メリークリスマス",
+   "text": "FC站发了圣诞问候更新。会员内容。",
+   "url": "https://waction.jp/higashi_keisuke/content/detail/RXyoMwNWD8WuVocgDDdJ"
+  },
+  {
+   "date": "2026-12-25",
+   "tag": "周边",
+   "title": "刀舞《陽伝》视觉书《月陽星霜録》2027年2月19日发售",
+   "text": "收录舞台照和新拍摄的照片，A4，预计152页，4,500日元。官方通贩和DMM通贩12/29 15:00 – 1/31 23:59先行受付，先行特典是舞台单人照生写真（全13种）。",
+   "url": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4656",
+   "src": "舞台『刀剣乱舞』官网",
+   "event": "add_hiden_vb"
+  },
+  {
+   "date": "2026-12-25",
+   "tag": "舞台",
+   "title": "刀舞《陽伝》东京凯旋会场限定联动饮料，送角色视觉卡",
+   "text": "12/29–31在SGC HALL ARIAKE 2楼户外特设店卖，11:30–18:00，每杯1,000日元，送一张自选的角色视觉过塑卡（全15种），没票也能买，送完为止。",
+   "url": "https://x.com/stage_touken/status/2136386473796780453",
+   "src": "舞台『刀剣乱舞』官方X",
+   "event": "e78"
+  },
+  {
    "date": "2026-12-23",
    "tag": "SNS",
    "title": "本人X：刀舞《陽伝》大阪千秋乐结束",

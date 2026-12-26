@@ -24981,6 +24981,10 @@ window.ARCHIVE = {
     {
      "title": "《麦斯》第15集演员花絮&感想（B站中字），东启介出镜｜【中日字幕】红猫意气风发 闺蜜音容宛在 麦斯15集演员花絮&感想",
      "url": "https://www.bilibili.com/video/BV12bUHzkEA7/"
+    },
+    {
+     "title": "《麦斯》第16集官博先行图与看点（B站中字），红猫（华武利）的秘密要揭晓｜【中日字幕】时生人肉身草怪！红猫的秘密揭晓！本周麦斯第16集《麦斯的心愿》官博先行图&看点介绍",
+     "url": "https://www.bilibili.com/video/BV1QJSTzjEPv/"
     }
    ],
    "pending": false,
@@ -25487,7 +25491,7 @@ window.ARCHIVE = {
    "crew": "编剧／导演：末满健一",
    "key": "",
    "url": "https://stage-toukenranbu.jp/stage/",
-   "note": "11月10日预演；东京11月11–29日；大阪12月6–23日；东京凯旋12月29–31日。后续场次尚未发生。 东京凯旋公演12月29–31日有“岁末感谢·开运巡游”企画（刀剑男士演员巡游各层客席，并发放开运团扇）。凯旋公演不再先行发售，改卖当日引换券（12月26日12:00起罗森票务先到先得）和每场抽选的当日券。 12月31日大千秋乐前后编在日本各地影院直播，台湾4家影城同步上映。 12月12日大阪18:00场是东启介以烛台切光忠身份的第200场演出，官方X发了他的纪念评论影像。",
+   "note": "11月10日预演；东京11月11–29日；大阪12月6–23日；东京凯旋12月29–31日。后续场次尚未发生。 东京凯旋公演12月29–31日有“岁末感谢·开运巡游”企画（刀剑男士演员巡游各层客席，并发放开运团扇）。凯旋公演不再先行发售，改卖当日引换券（12月26日12:00起罗森票务先到先得）和每场抽选的当日券。 12月31日大千秋乐前后编在日本各地影院直播，台湾4家影城同步上映。 12月12日大阪18:00场是东启介以烛台切光忠身份的第200场演出，官方X发了他的纪念评论影像。 东京凯旋公演期间（12月29–31日11:30–18:00）SGC HALL ARIAKE 2楼户外特设店卖公演限定联动饮料，每杯1,000日元，送一张自选角色视觉过塑卡（全15种），没有票也能买。",
    "status": "",
    "origin": "现官网补充",
    "dateKind": "作品首演日",
@@ -25519,6 +25523,13 @@ window.ARCHIVE = {
      "source": "https://stage-toukenranbu.jp/stage/schedule/",
      "asset": "x3c23bd749b426b14",
      "resolution": "2048 × 1546"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HaXnzK6bQAAHWcT?format=jpg&name=large",
+     "caption": "东京凯旋公演限定联动饮料与角色视觉卡（全员）",
+     "source": "https://x.com/stage_touken/status/2136386473796780453",
+     "asset": "x55af2b96029a3156",
+     "resolution": "1521 × 1076"
     }
    ],
    "videos": [
@@ -26557,6 +26568,33 @@ window.ARCHIVE = {
     [
      "本人X：确定出演第2部（12/19）",
      "https://x.com/keisuke_higashi/status/2134097644251431281"
+    ]
+   ]
+  },
+  {
+   "id": "add_hiden_vb",
+   "date": "2027-02-19",
+   "end": "",
+   "category": "写真／出版",
+   "title": "刀舞《陽伝》视觉书《月陽星霜録》发售",
+   "japanese": "舞台『刀剣乱舞』陽伝 月と太陽と星々よ −月陽星霜録−",
+   "role": "烛台切光忠（燭台切光忠）",
+   "crew": "",
+   "key": "",
+   "url": "https://stage-toukenranbu.jp/goods/hiden2/hiden2_items/4656",
+   "note": "2026.12.25官网公布。收录舞台照和新拍摄的照片，A4全彩，预计152页，4,500日元（含税）。舞台『刀剣乱舞』公式通贩和DMM通贩先行受付：2026年12月29日15:00到2027年1月31日23:59，先行特典是舞台单人照生写真（全13种，两家通贩图案相同）。2027年2月19日一般发售。官网商品图暂时还是印刷中。",
+   "status": "",
+   "origin": "2026.12.26补充",
+   "dateKind": "发售日",
+   "images": [],
+   "videos": [],
+   "pending": false,
+   "kind": "活动／作品",
+   "playlistLinks": [],
+   "links": [
+    [
+     "舞台官方X公告",
+     "https://x.com/stage_touken/status/2136386484324474987"
     ]
    ]
   }
@@ -42397,6 +42435,25 @@ window.ARCHIVE = {
    "duration": "1:50",
    "playlists": [],
    "asset": ""
+  },
+  {
+   "id": "BV1QJSTzjEPv",
+   "title": "《麦斯》第16集官博先行图与看点（B站中字），红猫（华武利）的秘密要揭晓｜【中日字幕】时生人肉身草怪！红猫的秘密揭晓！本周麦斯第16集《麦斯的心愿》官博先行图&看点介绍",
+   "channel": "航海水上ライオン連合",
+   "type": "预告／宣传",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV1QJSTzjEPv/",
+   "source": "https://www.bilibili.com/video/BV1QJSTzjEPv/",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/afa2df79aa0b03b615af915ae0ff1643e2c4f3f2.jpg",
+   "uploadDate": "2026-12-25",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.25 B站上传",
+   "duration": "3:09",
+   "playlists": [],
+   "asset": ""
   }
  ],
  "playlists": [
@@ -47160,7 +47217,8 @@ window.ARCHIVE = {
   "x5f9ce9313e8deedd": "assets/img/ext/5f9ce9313e8deedd.jpg",
   "x0484fad22e8ea503": "assets/img/ext/0484fad22e8ea503.jpg",
   "x095acf19b8d45a2d": "assets/img/ext/095acf19b8d45a2d.jpg",
-  "x3c23bd749b426b14": "assets/img/ext/3c23bd749b426b14.jpg"
+  "x3c23bd749b426b14": "assets/img/ext/3c23bd749b426b14.jpg",
+  "x55af2b96029a3156": "assets/img/ext/55af2b96029a3156.jpg"
  },
  "biliLeads": [
   {
