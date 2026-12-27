@@ -24718,7 +24718,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://www.tv-asahi.co.jp/my-th/",
-   "note": "2026年9月6日起，每周日9:00–9:30在朝日电视台系列播出。 东映影像的《Blu-ray COLLECTION》共3卷，第1卷收录第1–16集，2027年4月14日发售。",
+   "note": "2026年9月6日起，每周日9:00–9:30在朝日电视台系列播出。 东映影像的《Blu-ray COLLECTION》共3卷，第1卷收录第1–16集，2027年4月14日发售。 12月27日第16集播完后公开了新章视觉，年初起恐龙骑士Dinoza（漆山拓实）和丑、亥两位骑士加入。年末年初ABEMA、TVer分三段免费接力配信：12/27–12/31是第1–6集和第16集，1/1–1/5是第1、2、7–10集和第16集，1/5–1/10 9:00是第11–16集。",
    "status": "电视台及东映官网确认",
    "origin": "现官网补充",
    "dateKind": "作品首播日",
@@ -24783,6 +24783,13 @@ window.ARCHIVE = {
      "source": "https://www.tv-asahi.co.jp/my-th/",
      "asset": "x0c150d93dbbdd92f",
      "resolution": ""
+    },
+    {
+     "url": "https://img2.animatetimes.com/2026/12/5915a0703c7e4672585521e417dc2a376b304f60507ea3_37350995_01bda3c71d94088c5a2ef31b42e443335ae98d8f.jpg",
+     "caption": "新章视觉（2026.12.27公开）：银河麦斯、假面骑士Maou、Lido，以及新登场的Dinoza、丑和亥的骑士",
+     "source": "https://www.animatetimes.com/news/details.php?id=1798326282",
+     "asset": "x3a4a100d6eae9f15",
+     "resolution": "490×640"
     }
    ],
    "videos": [
@@ -24985,6 +24992,18 @@ window.ARCHIVE = {
     {
      "title": "《麦斯》第16集官博先行图与看点（B站中字），红猫（华武利）的秘密要揭晓｜【中日字幕】时生人肉身草怪！红猫的秘密揭晓！本周麦斯第16集《麦斯的心愿》官博先行图&看点介绍",
      "url": "https://www.bilibili.com/video/BV1QJSTzjEPv/"
+    },
+    {
+     "title": "第16集《麦斯的心愿》完整版（B站中字），红猫（华武利）的过去揭晓｜【中日字幕16/完整】马骑士首次变身！红猫过去揭晓！假面骑士麦斯第16集《麦斯的心愿》",
+     "url": "https://www.bilibili.com/video/BV1162VzLETB/"
+    },
+    {
+     "title": "第17集加长PV＋官网预告＋第16集花絮（B站中字）｜【中日字幕17-PV】三骑&猪牛开始行动！要抢走所有蛋？麦斯第17集《黑马一般的恐龙》加长PV&官网预告&第16集花絮",
+     "url": "https://www.bilibili.com/video/BV1f32VzNEEP/"
+    },
+    {
+     "title": "《麦斯》第16集官网解说全译（B站中字），含新章视觉和新骑士演员寄语｜【官网全译】银河麦斯视觉图！三骑&猪&牛骑士演员解禁寄语！麦斯第16集《麦斯的心愿》官网解说",
+     "url": "https://www.bilibili.com/video/BV1wN2VzgEMR/"
     }
    ],
    "pending": false,
@@ -24995,7 +25014,17 @@ window.ARCHIVE = {
    "roleName": "岭高华武利",
    "cardPoster": "assets/img/ext/9afee2d8e80744b5.jpg",
    "cardPhoto": "assets/img/ext/126af5d9674f84d2.jpg",
-   "cardPhotoPos": "50% 12%"
+   "cardPhotoPos": "50% 12%",
+   "links": [
+    [
+     "演员博客（东启介，2026.12.27）",
+     "https://www.tv-asahi.co.jp/my-th/castblog/0032/"
+    ],
+    [
+     "新章视觉与新骑士公开（Animate Times）",
+     "https://www.animatetimes.com/news/details.php?id=1798326282"
+    ]
+   ]
   },
   {
    "id": "add_12shi",
@@ -25115,6 +25144,14 @@ window.ARCHIVE = {
     {
      "title": "第2话《十二支时尚检查①》B站中字｜【中日字幕02-EX】龙首面具是抑制器！兔姐的十二支穿搭大介绍！麦斯衍生剧 十二支十色 第2集 十二支时尚检查1",
      "url": "https://www.bilibili.com/video/BV15pUNzCEBj/"
+    },
+    {
+     "title": "《十二支十色》第16话预告：归来的エンデ的试炼（东启介在演员表里）｜【予告】仮面ライダーマイス　十二支十色　十六話　帰ってきたエンデからの試練",
+     "url": "https://www.youtube.com/watch?v=lsarQebk9Bw"
+    },
+    {
+     "title": "《十二支十色》第16话 归来的エンデ的试炼（B站中字），华武利在演员表里｜【中日字幕16-EX】麦斯&猴哥的腰带展示台制作对决！麦斯十二支十色 第16集 归来的“猿帝带来的试炼”",
+     "url": "https://www.bilibili.com/video/BV1cK2VzzEoK/"
     }
    ],
    "pending": false,
@@ -26221,7 +26258,7 @@ window.ARCHIVE = {
    "crew": "",
    "key": "",
    "url": "https://www.tv-asahi.co.jp/my-th/eiyusai2027/",
-   "note": "横滨Arena，2027年1月21日（周四）17:30开场／18:30开演。同台《麦斯》演员：秋谷郁甫、安宅波飒、堀川梨心、金子隼也、坪仓康晴、长谷川霞、岩永丞威；MC 篠宫晓。门票：1DAY 指定席 12,000日元，11/15 起一般发售（Ticket Pia、Kyodo东京）；另有“超High Touch祭”。11/29 起追加发售注释付侧台席（9,500日元）和注释付站席（8,500日元）。",
+   "note": "横滨Arena，2027年1月21日（周四）17:30开场／18:30开演。同台《麦斯》演员：秋谷郁甫、安宅波飒、堀川梨心、金子隼也、坪仓康晴、长谷川霞、岩永丞威；MC 篠宫晓。门票：1DAY 指定席 12,000日元，11/15 起一般发售（Ticket Pia、Kyodo东京）；另有“超High Touch祭”。11/29 起追加发售注释付侧台席（9,500日元）和注释付站席（8,500日元）。 12/27公布DAY1、DAY2都在TELASA直播，2月21日前可以反复看回放；同天9:30起Ticket Pia二次一般发售，已售完的DAY2追加了注释付站席（第2排）。《麦斯》这边又加了漆山拓实，DAY2一共9位番组演员。",
    "status": "主办方官网＋Animate Times 出演者名单确认",
    "origin": "2026.11.17补充",
    "dateKind": "出演日",
@@ -26244,7 +26281,13 @@ window.ARCHIVE = {
    "videos": [],
    "pending": false,
    "kind": "活动／作品",
-   "playlistLinks": []
+   "playlistLinks": [],
+   "links": [
+    [
+     "配信与二次发售消息（Animate Times）",
+     "https://www.animatetimes.com/news/details.php?id=1798176412"
+    ]
+   ]
   },
   {
    "id": "event_actorsleague27",
@@ -42454,6 +42497,101 @@ window.ARCHIVE = {
    "duration": "3:09",
    "playlists": [],
    "asset": ""
+  },
+  {
+   "id": "lsarQebk9Bw",
+   "title": "《十二支十色》第16话预告：归来的エンデ的试炼（东启介在演员表里）｜【予告】仮面ライダーマイス　十二支十色　十六話　帰ってきたエンデからの試練",
+   "channel": "東映特撮YouTube Official",
+   "type": "预告／宣传",
+   "platform": "YouTube",
+   "sourceType": "官方／机构",
+   "url": "https://www.youtube.com/watch?v=lsarQebk9Bw",
+   "source": "https://www.youtube.com/watch?v=lsarQebk9Bw",
+   "thumbnail": "https://i.ytimg.com/vi/lsarQebk9Bw/hqdefault.jpg",
+   "uploadDate": "2026-12-26",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.26 上传",
+   "duration": "0:16",
+   "playlists": [],
+   "asset": ""
+  },
+  {
+   "id": "BV1162VzLETB",
+   "title": "第16集《麦斯的心愿》完整版（B站中字），红猫（华武利）的过去揭晓｜【中日字幕16/完整】马骑士首次变身！红猫过去揭晓！假面骑士麦斯第16集《麦斯的心愿》",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV1162VzLETB/",
+   "source": "https://www.bilibili.com/video/BV1162VzLETB/",
+   "thumbnail": "https://i2.hdslb.com/bfs/archive/c33a0110a0f7b0f987ff5bf8417b298542c0697f.jpg",
+   "uploadDate": "2026-12-27",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.27 B站上传",
+   "duration": "23:54",
+   "playlists": [],
+   "asset": ""
+  },
+  {
+   "id": "BV1f32VzNEEP",
+   "title": "第17集加长PV＋官网预告＋第16集花絮（B站中字）｜【中日字幕17-PV】三骑&猪牛开始行动！要抢走所有蛋？麦斯第17集《黑马一般的恐龙》加长PV&官网预告&第16集花絮",
+   "channel": "航海水上ライオン連合",
+   "type": "预告／宣传",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV1f32VzNEEP/",
+   "source": "https://www.bilibili.com/video/BV1f32VzNEEP/",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/e89fb8d9b49b8e493d79a04940310fe906fe1542.jpg",
+   "uploadDate": "2026-12-27",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.27 B站上传",
+   "duration": "3:32",
+   "playlists": [],
+   "asset": ""
+  },
+  {
+   "id": "BV1wN2VzgEMR",
+   "title": "《麦斯》第16集官网解说全译（B站中字），含新章视觉和新骑士演员寄语｜【官网全译】银河麦斯视觉图！三骑&猪&牛骑士演员解禁寄语！麦斯第16集《麦斯的心愿》官网解说",
+   "channel": "航海水上ライオン連合",
+   "type": "预告／宣传",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV1wN2VzgEMR/",
+   "source": "https://www.bilibili.com/video/BV1wN2VzgEMR/",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/7c20d4842d5ac2c60f56b7bd26f56821f7cbb59f.jpg",
+   "uploadDate": "2026-12-27",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.27 B站上传",
+   "duration": "10:28",
+   "playlists": [],
+   "asset": ""
+  },
+  {
+   "id": "BV1cK2VzzEoK",
+   "title": "《十二支十色》第16话 归来的エンデ的试炼（B站中字），华武利在演员表里｜【中日字幕16-EX】麦斯&猴哥的腰带展示台制作对决！麦斯十二支十色 第16集 归来的“猿帝带来的试炼”",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV1cK2VzzEoK/",
+   "source": "https://www.bilibili.com/video/BV1cK2VzzEoK/",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/f7a8e56a60b2c08027cbbe34b7db833c4636a078.jpg",
+   "uploadDate": "2026-12-27",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.27 B站上传",
+   "duration": "5:48",
+   "playlists": [],
+   "asset": ""
   }
  ],
  "playlists": [
@@ -47218,7 +47356,8 @@ window.ARCHIVE = {
   "x0484fad22e8ea503": "assets/img/ext/0484fad22e8ea503.jpg",
   "x095acf19b8d45a2d": "assets/img/ext/095acf19b8d45a2d.jpg",
   "x3c23bd749b426b14": "assets/img/ext/3c23bd749b426b14.jpg",
-  "x55af2b96029a3156": "assets/img/ext/55af2b96029a3156.jpg"
+  "x55af2b96029a3156": "assets/img/ext/55af2b96029a3156.jpg",
+  "x3a4a100d6eae9f15": "assets/img/ext/3a4a100d6eae9f15.jpg"
  },
  "biliLeads": [
   {

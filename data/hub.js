@@ -10,7 +10,7 @@
   图片：只用官方公开的剧照／海报／宣传图，写明出处。FC会员内容与图片一律不放。
 */
 window.HUB = {
- "updated": "2026-12-24",
+ "updated": "2026-12-27",
  "profile": {
   "name": "东启介",
   "nameJa": "東 啓介",
@@ -242,6 +242,32 @@ window.HUB = {
   }
  ],
  "news": [
+  {
+   "date": "2026-12-27",
+   "tag": "SNS",
+   "title": "本人X：感谢收看《麦斯》第16话，本周演员博客是他写的",
+   "text": "说这周官网的演员博客由他负责，拍摄的幕后小故事可以去那边看。",
+   "url": "https://x.com/keisuke_higashi/status/2136986684957069602",
+   "event": "e77"
+  },
+  {
+   "date": "2026-12-27",
+   "tag": "影视",
+   "title": "《麦斯》新章视觉公开，假面骑士Maou也在上面",
+   "text": "第16集播完后公布：年初起恐龙骑士Dinoza（漆山拓实）和丑、亥两位骑士（吉高志音、森日菜美）作为第三势力登场。新章视觉里画了Maou、Lido和新形态银河麦斯。另外ABEMA、TVer年末年初分三段免费接力配信，1/10早上9点前能补完1–16集。",
+   "url": "https://www.animatetimes.com/news/details.php?id=1798326282",
+   "src": "アニメイトタイムズ",
+   "event": "e77"
+  },
+  {
+   "date": "2026-12-27",
+   "tag": "活动",
+   "title": "《超英雄祭2027》决定TELASA配信，门票二次一般发售",
+   "text": "DAY1、DAY2都在TELASA直播，2月21日前可以看回放。12/27 9:30起Ticket Pia二次一般发售，已经卖完的DAY2追加了注释付站席（第2排），先到先得。东启介出演的是1/21的DAY2。",
+   "url": "https://www.animatetimes.com/news/details.php?id=1798176412",
+   "src": "アニメイトタイムズ",
+   "event": "event_eiyusai27"
+  },
   {
    "date": "2026-12-25",
    "tag": "SNS",
