@@ -24794,6 +24794,10 @@ window.ARCHIVE = {
    ],
    "videos": [
     {
+     "title": "《麦斯》第16集演员博客全译（B站中字），东启介执笔，说红猫吹口哨是他自己的主意｜【中日字幕】红猫吹口哨是演员的主意 麦斯第16集演员博客 东启介(岭高华武利)",
+     "url": "https://www.bilibili.com/video/BV1HD2Lz7ED2/"
+    },
+    {
      "title": "制作发表会完整版中日字幕（B站）",
      "url": "https://www.bilibili.com/video/BV1hKuF6rEDG/"
     },
@@ -25070,12 +25074,20 @@ window.ARCHIVE = {
    ],
    "videos": [
     {
-     "title": "第14话预告｜【予告】仮面ライダーマイス　十二支十色　十四話　おばあさんとリド③",
-     "url": "https://www.youtube.com/watch?v=Mi64FbW_c5Q"
+     "title": "第11话《老奶奶与リド②》B站中字（重新上传）｜【中日字幕11-EX】双吴大战！红猫惨遭老奶奶单杀！麦斯十二支十色 第11集 老奶奶和狸断2",
+     "url": "https://www.bilibili.com/video/BV1Dm2WznEKJ/"
     },
     {
-     "title": "第11话《老奶奶与リド②》B站中字｜【中日字幕11-EX】双吴大战！红猫惨遭老奶奶单杀！麦斯十二支十色 第11集 老奶奶和狸断2",
-     "url": "https://www.bilibili.com/video/BV1FpCczbEFv/"
+     "title": "第8话《十二支时尚检查②》B站中字（重新上传）｜【中日字幕08-EX】猴/鸡/狗/猫/兔走T台！红猫调戏兔姐！麦斯十二支十色 第8集 十二支时尚检查2",
+     "url": "https://www.bilibili.com/video/BV13m2WzHEwM/"
+    },
+    {
+     "title": "第7话《完美男友检定～岭高华武利篇～》B站中字（重新上传）｜【中日字幕07-EX】红猫调戏黑猫&龙哥！兔姐当场发情！麦斯十二支十色 第7集 完美男神测验 岭高华武利篇",
+     "url": "https://www.bilibili.com/video/BV1gU2WzDEbB/"
+    },
+    {
+     "title": "第14话预告｜【予告】仮面ライダーマイス　十二支十色　十四話　おばあさんとリド③",
+     "url": "https://www.youtube.com/watch?v=Mi64FbW_c5Q"
     },
     {
      "title": "第11话预告：四足行走的Maou突然出现｜【予告】仮面ライダーマイス　十二支十色　十一話　おばあさんとリド②",
@@ -25136,14 +25148,6 @@ window.ARCHIVE = {
     {
      "title": "【新番組】「仮面ライダーマイス」スペシャルティザー！",
      "url": "https://www.nicovideo.jp/watch/sm46625219"
-    },
-    {
-     "title": "第8话《十二支时尚检查②》B站中字｜【中日字幕08-EX】猴/鸡/狗/猫/兔走T台！红猫调戏兔姐！麦斯十二支十色 第8集 十二支时尚检查2",
-     "url": "https://www.bilibili.com/video/BV1VhCHzCE15/"
-    },
-    {
-     "title": "第2话《十二支时尚检查①》B站中字｜【中日字幕02-EX】龙首面具是抑制器！兔姐的十二支穿搭大介绍！麦斯衍生剧 十二支十色 第2集 十二支时尚检查1",
-     "url": "https://www.bilibili.com/video/BV15pUNzCEBj/"
     },
     {
      "title": "《十二支十色》第16话预告：归来的エンデ的试炼（东启介在演员表里）｜【予告】仮面ライダーマイス　十二支十色　十六話　帰ってきたエンデからの試練",
@@ -25528,7 +25532,7 @@ window.ARCHIVE = {
    "crew": "编剧／导演：末满健一",
    "key": "",
    "url": "https://stage-toukenranbu.jp/stage/",
-   "note": "11月10日预演；东京11月11–29日；大阪12月6–23日；东京凯旋12月29–31日。后续场次尚未发生。 东京凯旋公演12月29–31日有“岁末感谢·开运巡游”企画（刀剑男士演员巡游各层客席，并发放开运团扇）。凯旋公演不再先行发售，改卖当日引换券（12月26日12:00起罗森票务先到先得）和每场抽选的当日券。 12月31日大千秋乐前后编在日本各地影院直播，台湾4家影城同步上映。 12月12日大阪18:00场是东启介以烛台切光忠身份的第200场演出，官方X发了他的纪念评论影像。 东京凯旋公演期间（12月29–31日11:30–18:00）SGC HALL ARIAKE 2楼户外特设店卖公演限定联动饮料，每杯1,000日元，送一张自选角色视觉过塑卡（全15种），没有票也能买。",
+   "note": "11月10日预演；东京11月11–29日；大阪12月6–23日；东京凯旋12月29–31日。后续场次尚未发生。 东京凯旋公演12月29–31日有“岁末感谢·开运巡游”企画（刀剑男士演员巡游各层客席，并发放开运团扇）。凯旋公演不再先行发售，改卖当日引换券（12月26日12:00起罗森票务先到先得）和每场抽选的当日券。 12月31日大千秋乐前后编在日本各地影院直播，台湾4家影城同步上映；12月28日起各上映影院开始卖直播票（前编、后编分开卖，没有通票）。 12月12日大阪18:00场是东启介以烛台切光忠身份的第200场演出，官方X发了他的纪念评论影像。 东京凯旋公演期间（12月29–31日11:30–18:00）SGC HALL ARIAKE 2楼户外特设店卖公演限定联动饮料，每杯1,000日元，送一张自选角色视觉过塑卡（全15种），没有票也能买。",
    "status": "",
    "origin": "现官网补充",
    "dateKind": "作品首演日",
@@ -26775,25 +26779,6 @@ window.ARCHIVE = {
    "source": "https://x.com/JerseyBoysJP/status/1577916083331162113",
    "uploadDate": "2022-10-06",
    "dateLabel": "2022.10.06 官方X",
-   "asset": ""
-  },
-  {
-   "id": "BV1FpCczbEFv",
-   "title": "第11话《老奶奶与リド②》B站中字｜【中日字幕11-EX】双吴大战！红猫惨遭老奶奶单杀！麦斯十二支十色 第11集 老奶奶和狸断2",
-   "channel": "航海水上ライオン連合",
-   "type": "剧集cut",
-   "sourceType": "字幕搬运",
-   "platform": "B站",
-   "url": "https://www.bilibili.com/video/BV1FpCczbEFv/",
-   "source": "https://www.bilibili.com/video/BV1FpCczbEFv/",
-   "thumbnail": "https://i0.hdslb.com/bfs/archive/25b7a7c116082e51fa42d0b5cfbffd5ee3b5bd16.jpg",
-   "uploadDate": "2026-12-08",
-   "years": [
-    "2026"
-   ],
-   "dateLabel": "2026.12.08 B站上传",
-   "duration": "5:08",
-   "playlists": [],
    "asset": ""
   },
   {
@@ -41632,27 +41617,6 @@ window.ARCHIVE = {
    "dateLabel": "2026 公开"
   },
   {
-   "id": "BV1VhCHzCE15",
-   "title": "第8话《十二支时尚检查②》B站中字｜【中日字幕08-EX】猴/鸡/狗/猫/兔走T台！红猫调戏兔姐！麦斯十二支十色 第8集 十二支时尚检查2",
-   "channel": "航海水上ライオン連合",
-   "type": "剧集cut",
-   "sourceType": "字幕搬运",
-   "platform": "B站",
-   "url": "https://www.bilibili.com/video/BV1VhCHzCE15/",
-   "source": "https://www.bilibili.com/video/BV1VhCHzCE15/",
-   "playlists": [],
-   "rel": "2026.12.11重传",
-   "asset": "",
-   "thumbnail": "https://i1.hdslb.com/bfs/archive/7aa1df10ef89846570624cd7d9f0b4d10affe0c4.jpg",
-   "uploadDate": "2026-12-11",
-   "duration": "5:41",
-   "years": [
-    "2026"
-   ],
-   "dateLabel": "2026.12.11 B站上传",
-   "available": true
-  },
-  {
    "id": "BV1Cpsk69EqS",
    "title": "配信节目《感謝の宴》全程（B站搬运）",
    "channel": "安安心心去",
@@ -42324,27 +42288,6 @@ window.ARCHIVE = {
    "dateLabel": "2023 公开"
   },
   {
-   "id": "BV15pUNzCEBj",
-   "title": "第2话《十二支时尚检查①》B站中字｜【中日字幕02-EX】龙首面具是抑制器！兔姐的十二支穿搭大介绍！麦斯衍生剧 十二支十色 第2集 十二支时尚检查1",
-   "channel": "航海水上ライオン連合",
-   "type": "剧集cut",
-   "sourceType": "字幕搬运",
-   "platform": "B站",
-   "url": "https://www.bilibili.com/video/BV15pUNzCEBj/",
-   "source": "https://www.bilibili.com/video/BV15pUNzCEBj/",
-   "playlists": [],
-   "rel": "2026.12.15重传",
-   "asset": "",
-   "thumbnail": "https://i0.hdslb.com/bfs/archive/b179c7a37d7044cdf6a37a9f3d4052c8745adcef.jpg",
-   "uploadDate": "2026-12-15",
-   "duration": "7:16",
-   "years": [
-    "2026"
-   ],
-   "dateLabel": "2026.12.15 B站上传",
-   "available": true
-  },
-  {
    "id": "BV1ThUGznEnj",
    "title": "烛台切光忠第200场纪念评论（B站中字）｜【中日字幕】东启介(岭高华武利)刀剑乱舞舞台剧出演第200场感言 饰演:烛台切光忠",
    "channel": "航海水上ライオン連合",
@@ -42590,6 +42533,82 @@ window.ARCHIVE = {
    ],
    "dateLabel": "2026.12.27 B站上传",
    "duration": "5:48",
+   "playlists": [],
+   "asset": ""
+  },
+  {
+   "id": "BV1gU2WzDEbB",
+   "title": "第7话《完美男友检定～岭高华武利篇～》B站中字（重新上传）｜【中日字幕07-EX】红猫调戏黑猫&龙哥！兔姐当场发情！麦斯十二支十色 第7集 完美男神测验 岭高华武利篇",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV1gU2WzDEbB/",
+   "source": "https://www.bilibili.com/video/BV1gU2WzDEbB/",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/715d97fb697469e006c0a42a267f40ddd33141c8.jpg",
+   "uploadDate": "2026-12-28",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.28 B站上传",
+   "duration": "6:27",
+   "playlists": [],
+   "asset": ""
+  },
+  {
+   "id": "BV13m2WzHEwM",
+   "title": "第8话《十二支时尚检查②》B站中字（重新上传）｜【中日字幕08-EX】猴/鸡/狗/猫/兔走T台！红猫调戏兔姐！麦斯十二支十色 第8集 十二支时尚检查2",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV13m2WzHEwM/",
+   "source": "https://www.bilibili.com/video/BV13m2WzHEwM/",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/7aa1df10ef89846570624cd7d9f0b4d10affe0c4.jpg",
+   "uploadDate": "2026-12-28",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.28 B站上传",
+   "duration": "5:41",
+   "playlists": [],
+   "asset": ""
+  },
+  {
+   "id": "BV1Dm2WznEKJ",
+   "title": "第11话《老奶奶与リド②》B站中字（重新上传）｜【中日字幕11-EX】双吴大战！红猫惨遭老奶奶单杀！麦斯十二支十色 第11集 老奶奶和狸断2",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV1Dm2WznEKJ/",
+   "source": "https://www.bilibili.com/video/BV1Dm2WznEKJ/",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/25b7a7c116082e51fa42d0b5cfbffd5ee3b5bd16.jpg",
+   "uploadDate": "2026-12-28",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.28 B站上传",
+   "duration": "5:08",
+   "playlists": [],
+   "asset": ""
+  },
+  {
+   "id": "BV1HD2Lz7ED2",
+   "title": "《麦斯》第16集演员博客全译（B站中字），东启介执笔，说红猫吹口哨是他自己的主意｜【中日字幕】红猫吹口哨是演员的主意 麦斯第16集演员博客 东启介(岭高华武利)",
+   "channel": "航海水上ライオン連合",
+   "type": "采访／发布会",
+   "platform": "B站",
+   "sourceType": "B站搬运",
+   "url": "https://www.bilibili.com/video/BV1HD2Lz7ED2/",
+   "source": "https://www.bilibili.com/video/BV1HD2Lz7ED2/",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/afb82d565bdb5e10a23dac847ebefed61addfb8d.jpg",
+   "uploadDate": "2026-12-27",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.27 B站上传",
+   "duration": "3:00",
    "playlists": [],
    "asset": ""
   }
