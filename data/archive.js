@@ -22421,6 +22421,14 @@ window.ARCHIVE = {
     {
      "title": "《泽西男孩》组曲（B站搬运）",
      "url": "https://www.bilibili.com/video/BV1Hd5bzBEAg/"
+    },
+    {
+     "title": "《泽西男孩》组曲（B站搬运）｜250419「JERSEY BOYSメドレー」",
+     "url": "https://www.bilibili.com/video/BV1Vj2FzsExo/"
+    },
+    {
+     "title": "《长靴皇后》卡司演唱《RAISE YOU UP / JUST BE》（B站搬运）｜250419「RAISE YOU UP～JUST BE」",
+     "url": "https://www.bilibili.com/video/BV1Ai2FzrEJ4/"
     }
    ],
    "sub": "音乐节目"
@@ -25008,6 +25016,10 @@ window.ARCHIVE = {
     {
      "title": "《麦斯》第16集官网解说全译（B站中字），含新章视觉和新骑士演员寄语｜【官网全译】银河麦斯视觉图！三骑&猪&牛骑士演员解禁寄语！麦斯第16集《麦斯的心愿》官网解说",
      "url": "https://www.bilibili.com/video/BV1wN2VzgEMR/"
+    },
+    {
+     "title": "1–16集剧情总回顾（官方特别总集篇）｜「仮面ライダーマイス」スペシャルダイジェスト",
+     "url": "https://www.youtube.com/watch?v=JQNrH8HGaqI"
     }
    ],
    "pending": false,
@@ -26647,6 +26659,63 @@ window.ARCHIVE = {
   }
  ],
  "videos": [
+  {
+   "id": "BV1Ai2FzrEJ4",
+   "title": "《MUSIC FAIR》2025.4.19《长靴皇后》卡司演唱「Raise You Up / Just Be」（B站搬运）｜250419「RAISE YOU UP～JUST BE」東啓介，有澤樟太郎，甲斐翔真，松下優也等（Kinkyboots）",
+   "channel": "Next_to_Yoshio",
+   "type": "演出／歌唱",
+   "platform": "B站",
+   "sourceType": "B站搬运",
+   "url": "https://www.bilibili.com/video/BV1Ai2FzrEJ4/",
+   "source": "https://www.bilibili.com/video/BV1Ai2FzrEJ4/",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/b5584375b99c4746b1700a346be2334492e3a63d.jpg",
+   "uploadDate": "2026-12-28",
+   "years": [
+    "2025"
+   ],
+   "dateLabel": "2026.12.28 B站上传",
+   "duration": "4:04",
+   "playlists": [],
+   "asset": ""
+  },
+  {
+   "id": "BV1Vj2FzsExo",
+   "title": "《MUSIC FAIR》2025.4.19《泽西男孩》组曲（B站搬运）｜250419「JERSEY BOYSメドレー」中川晃教，東啓介，小林唯，藤岡正明，大山真志，花村想太",
+   "channel": "Next_to_Yoshio",
+   "type": "演出／歌唱",
+   "platform": "B站",
+   "sourceType": "B站搬运",
+   "url": "https://www.bilibili.com/video/BV1Vj2FzsExo/",
+   "source": "https://www.bilibili.com/video/BV1Vj2FzsExo/",
+   "thumbnail": "https://i0.hdslb.com/bfs/archive/41a0fa30baffea9e9aa096bcb4fcec89ac9840ec.jpg",
+   "uploadDate": "2026-12-28",
+   "years": [
+    "2025"
+   ],
+   "dateLabel": "2026.12.28 B站上传",
+   "duration": "3:12",
+   "playlists": [],
+   "asset": ""
+  },
+  {
+   "id": "JQNrH8HGaqI",
+   "title": "《麦斯》1–16集特别总集篇，从先代麦斯的视角回顾至今的剧情｜「仮面ライダーマイス」スペシャルダイジェスト",
+   "channel": "仮面ライダー公式チャンネル",
+   "type": "剧集cut",
+   "platform": "YouTube",
+   "sourceType": "官方／机构",
+   "url": "https://www.youtube.com/watch?v=JQNrH8HGaqI",
+   "source": "https://www.youtube.com/watch?v=JQNrH8HGaqI",
+   "thumbnail": "https://i.ytimg.com/vi/JQNrH8HGaqI/hqdefault.jpg",
+   "uploadDate": "2026-12-27",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.27 公开",
+   "duration": "7:29",
+   "playlists": [],
+   "asset": ""
+  },
   {
    "id": "BV1smCkzWECF",
    "title": "《麦斯》第14集演员花絮&感想（B站中字），东启介出镜｜【中日字幕】主角坐导演席是东映传统吗 麦斯14集演员花絮&感想",
