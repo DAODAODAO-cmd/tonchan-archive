@@ -25020,6 +25020,10 @@ window.ARCHIVE = {
     {
      "title": "1–16集剧情总回顾（官方特别总集篇）｜「仮面ライダーマイス」スペシャルダイジェスト",
      "url": "https://www.youtube.com/watch?v=JQNrH8HGaqI"
+    },
+    {
+     "title": "《十二支十色》第1话 十二支的故事（B站中字），华武利在演员表里｜【中日字幕01-EX】十二支骑士现身说法！生肖排位的内幕！麦斯衍生剧 十二支十色 第1集 十二生肖的故事",
+     "url": "https://www.bilibili.com/video/BV1Tr2KzaEj6/"
     }
    ],
    "pending": false,
@@ -26659,6 +26663,25 @@ window.ARCHIVE = {
   }
  ],
  "videos": [
+  {
+   "id": "BV1Tr2KzaEj6",
+   "title": "《十二支十色》第1话 十二支的故事（B站中字），华武利在演员表里｜【中日字幕01-EX】十二支骑士现身说法！生肖排位的内幕！麦斯衍生剧 十二支十色 第1集 十二生肖的故事",
+   "channel": "航海水上ライオン連合",
+   "type": "剧集cut",
+   "platform": "B站",
+   "sourceType": "字幕搬运",
+   "url": "https://www.bilibili.com/video/BV1Tr2KzaEj6/",
+   "source": "https://www.bilibili.com/video/BV1Tr2KzaEj6/",
+   "thumbnail": "https://i1.hdslb.com/bfs/archive/00b6c30e45bf3b62f1958c81a652a1d0f1967ad8.jpg",
+   "uploadDate": "2026-12-29",
+   "years": [
+    "2026"
+   ],
+   "dateLabel": "2026.12.29 B站上传",
+   "duration": "8:15",
+   "playlists": [],
+   "asset": ""
+  },
   {
    "id": "BV1Ai2FzrEJ4",
    "title": "《MUSIC FAIR》2025.4.19《长靴皇后》卡司演唱「Raise You Up / Just Be」（B站搬运）｜250419「RAISE YOU UP～JUST BE」東啓介，有澤樟太郎，甲斐翔真，松下優也等（Kinkyboots）",
