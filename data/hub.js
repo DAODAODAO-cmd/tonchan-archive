@@ -243,6 +243,14 @@ window.HUB = {
  ],
  "news": [
   {
+   "date": "2026-12-30",
+   "tag": "SNS",
+   "title": "本人X：刀舞《陽伝》东京凯旋公演第二天结束",
+   "text": "说明天就是大千秋乐，又刚好是除夕，真的一转眼就到了；附上和松田凌的合照，说他是温柔又帅气的好前辈。",
+   "url": "https://x.com/keisuke_higashi/status/2138249855873245492",
+   "event": "e78"
+  },
+  {
    "date": "2026-12-29",
    "tag": "SNS",
    "title": "本人X：刀舞《陽伝》东京凯旋公演初日顺利结束",
@@ -897,6 +905,15 @@ window.HUB = {
    "text": "",
    "url": "https://natalie.mu/stage/news/697171",
    "src": "Natalie"
+  },
+  {
+   "date": "2026-11-09",
+   "tag": "活动",
+   "title": "《Nostalgic Cabaret》2027 嘉宾公布，东启介5月2日登场",
+   "text": "东宝的昭和・平成怀旧歌曲演唱会再演，公布了每日嘉宾，东启介是5月2日13:00シアタークリエ那场，同场还有アン ミカ。TOHO-ONE先行抽选1/19–1/25，一般发售2/27 11:00。",
+   "url": "https://www.tohostage.com/nostalgic_cabaret/",
+   "src": "东宝演剧",
+   "event": "guest_nostalgic27"
   },
   {
    "date": "2026-11-02",

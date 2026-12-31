@@ -24974,8 +24974,8 @@ window.ARCHIVE = {
      "url": "https://www.bilibili.com/video/BV1j6CTz3ExE/"
     },
     {
-     "title": "第14集《筋骨隆リュウ！ライジング！》完整版（B站中字），华武利有变身戏｜【中日字幕14/完整】十二支全军出击！麦斯龙升华首战！假面骑士麦斯第14集《强壮大龙！升华！》",
-     "url": "https://www.bilibili.com/video/BV1DJyMzqEfg/"
+     "title": "第14集《筋骨隆リュウ！ライジング！》完整版（B站中字），华武利有变身戏（重新上传）｜【中日字幕14/完整】十二支全军出击！麦斯龙升华首战！假面骑士麦斯第14集《强壮大龙！升华！》",
+     "url": "https://www.bilibili.com/video/BV1y82rzdEHi/"
     },
     {
      "title": "《麦斯》第14集演员花絮&感想（B站中字），东启介出镜｜【中日字幕】主角坐导演席是东映传统吗 麦斯14集演员花絮&感想",
@@ -25091,7 +25091,7 @@ window.ARCHIVE = {
    "videos": [
     {
      "title": "第11话《老奶奶与リド②》B站中字（重新上传）｜【中日字幕11-EX】双吴大战！红猫惨遭老奶奶单杀！麦斯十二支十色 第11集 老奶奶和狸断2",
-     "url": "https://www.bilibili.com/video/BV1Dm2WznEKJ/"
+     "url": "https://www.bilibili.com/video/BV1142rzZEvC/"
     },
     {
      "title": "第8话《十二支时尚检查②》B站中字（重新上传）｜【中日字幕08-EX】猴/鸡/狗/猫/兔走T台！红猫调戏兔姐！麦斯十二支十色 第8集 十二支时尚检查2",
@@ -25099,7 +25099,7 @@ window.ARCHIVE = {
     },
     {
      "title": "第7话《完美男友检定～岭高华武利篇～》B站中字（重新上传）｜【中日字幕07-EX】红猫调戏黑猫&龙哥！兔姐当场发情！麦斯十二支十色 第7集 完美男神测验 岭高华武利篇",
-     "url": "https://www.bilibili.com/video/BV1gU2WzDEbB/"
+     "url": "https://www.bilibili.com/video/BV1242rzZEna/"
     },
     {
      "title": "第14话预告｜【予告】仮面ライダーマイス　十二支十色　十四話　おばあさんとリド③",
@@ -25170,8 +25170,8 @@ window.ARCHIVE = {
      "url": "https://www.youtube.com/watch?v=lsarQebk9Bw"
     },
     {
-     "title": "《十二支十色》第16话 归来的エンデ的试炼（B站中字），华武利在演员表里｜【中日字幕16-EX】麦斯&猴哥的腰带展示台制作对决！麦斯十二支十色 第16集 归来的“猿帝带来的试炼”",
-     "url": "https://www.bilibili.com/video/BV1cK2VzzEoK/"
+     "title": "《十二支十色》第16话 归来的エンデ的试炼（B站中字），华武利在演员表里（重新上传）｜【中日字幕16-EX】麦斯&猴哥的腰带展示台制作对决！麦斯十二支十色 第16集 归来的“猿帝带来的试炼”",
+     "url": "https://www.bilibili.com/video/BV1242rzZEsw/"
     }
    ],
    "pending": false,
@@ -26660,6 +26660,53 @@ window.ARCHIVE = {
      "https://x.com/stage_touken/status/2136386484324474987"
     ]
    ]
+  },
+  {
+   "id": "guest_nostalgic27",
+   "date": "2027-05-02",
+   "end": "",
+   "category": "音乐会",
+   "title": "《Nostalgic Cabaret》2027 日替嘉宾",
+   "japanese": "Nostalgic Cabaret（ノスタルジック キャバレー）",
+   "role": "嘉宾（5月2日）",
+   "crew": "构成・演出・振付：原田薫／编曲・音乐监督・歌唱指导：YUKA",
+   "key": "",
+   "url": "https://www.tohostage.com/nostalgic_cabaret/",
+   "note": "东宝在シアタークリエ办的昭和・平成流行歌怀旧演唱会，舞台布置成老式大歌舞厅，2025年初演开演前就全场卖完，这次是再演。固定阵容是矢崎广、和希そら、吉田广大、霧矢大夢，主持ドリアン・ロロブリジーダ，每天另有不同嘉宾。东启介是2027年5月2日（周日）13:00那场的嘉宾，同场嘉宾是アン ミカ。东京公演4月29日–5月6日在シアタークリエ，大阪公演5月9–10日在梅田艺术剧场 Drama City。票价全席指定12,500日元，U25票4,000日元。售票：TOHO-ONE高级会员先行抽选1月19日–25日，先行先到2月21日11:00起，一般发售2月27日11:00起（东宝ナビザーブ、Ticket Pia、e+、Lawson Ticket）。东宝演剧部2026年11月9日公布嘉宾阵容。",
+   "status": "",
+   "origin": "东宝演剧官网 2026.11.09 公布嘉宾",
+   "dateKind": "出演日",
+   "images": [
+    {
+     "url": "https://www.tohostage.com/nostalgic_cabaret/images/cast2027/guest_higashi.jpg",
+     "caption": "官方嘉宾照：东启介",
+     "source": "https://www.tohostage.com/nostalgic_cabaret/",
+     "asset": "x47cb74ab863e1c7f",
+     "resolution": ""
+    },
+    {
+     "url": "https://www.tohostage.com/nostalgic_cabaret/images/visual2027_yoko.jpg?v2",
+     "caption": "官方主视觉（固定阵容）",
+     "source": "https://www.tohostage.com/nostalgic_cabaret/",
+     "asset": "xa77635e8a8118a20",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "pending": false,
+   "kind": "活动／作品",
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/47cb74ab863e1c7f.jpg",
+   "links": [
+    [
+     "东宝演剧部X：东京公演嘉宾公布（11/9）",
+     "https://x.com/toho_stage/status/2119627286819357046"
+    ],
+    [
+     "事务所日程",
+     "https://www.watanabepro.co.jp/liveinfo/23030/"
+    ]
+   ]
   }
  ],
  "videos": [
@@ -26759,23 +26806,23 @@ window.ARCHIVE = {
    "asset": ""
   },
   {
-   "id": "BV1DJyMzqEfg",
-   "title": "第14集《筋骨隆リュウ！ライジング！》完整版（B站中字），华武利有变身戏｜【中日字幕14/完整】十二支全军出击！麦斯龙升华首战！假面骑士麦斯第14集《强壮大龙！升华！》",
+   "id": "BV1y82rzdEHi",
+   "title": "第14集《筋骨隆リュウ！ライジング！》完整版（B站中字），华武利有变身戏（重新上传）｜【中日字幕14/完整】十二支全军出击！麦斯龙升华首战！假面骑士麦斯第14集《强壮大龙！升华！》",
    "channel": "航海水上ライオン連合",
    "type": "剧集cut",
    "sourceType": "字幕搬运",
    "platform": "B站",
-   "url": "https://www.bilibili.com/video/BV1DJyMzqEfg/",
-   "source": "https://www.bilibili.com/video/BV1DJyMzqEfg/",
+   "url": "https://www.bilibili.com/video/BV1y82rzdEHi/",
+   "source": "https://www.bilibili.com/video/BV1y82rzdEHi/",
    "playlists": [],
    "asset": "",
    "thumbnail": "https://i1.hdslb.com/bfs/archive/1247875b9a221364bd959288e6720cea3189e191.jpg",
-   "uploadDate": "2026-12-13",
-   "duration": "23:58",
+   "uploadDate": "2026-12-30",
+   "duration": "40:47",
    "years": [
     "2026"
    ],
-   "dateLabel": "2026.12.13 B站上传"
+   "dateLabel": "2026.12.30 B站上传"
   },
   {
    "id": "Mi64FbW_c5Q",
@@ -33251,26 +33298,6 @@ window.ARCHIVE = {
    "uploadDate": "2026-11-15",
    "dateLabel": "2026.11.15 B站上传",
    "asset": "xad43f301bd693947"
-  },
-  {
-   "id": "BV1GVC3zLEs3",
-   "title": "华武利个人cut｜TV合集（B站中字，FSD炸鸽社字幕；原标题「华武利个人TV合集cut」）",
-   "channel": "誰もいない-",
-   "type": "剧集cut",
-   "platform": "B站",
-   "sourceType": "字幕搬运",
-   "url": "https://www.bilibili.com/video/BV1GVC3zLEs3/",
-   "source": "https://www.bilibili.com/video/BV1GVC3zLEs3/",
-   "thumbnail": "https://i0.hdslb.com/bfs/archive/652f04928be4b9105aa2d34884be1e9f66759d2e.jpg",
-   "uploadDate": "2026-12-06",
-   "years": [
-    "2026"
-   ],
-   "dateLabel": "2026.12.06 B站上传",
-   "duration": "21:50",
-   "playlists": [],
-   "asset": "",
-   "rel": "B站有｜《麦斯》中华武利出场片段合集（同一UP主重传的新版）。"
   },
   {
    "id": "BV1aA411T7ww",
@@ -42610,39 +42637,39 @@ window.ARCHIVE = {
    "asset": ""
   },
   {
-   "id": "BV1cK2VzzEoK",
-   "title": "《十二支十色》第16话 归来的エンデ的试炼（B站中字），华武利在演员表里｜【中日字幕16-EX】麦斯&猴哥的腰带展示台制作对决！麦斯十二支十色 第16集 归来的“猿帝带来的试炼”",
+   "id": "BV1242rzZEsw",
+   "title": "《十二支十色》第16话 归来的エンデ的试炼（B站中字），华武利在演员表里（重新上传）｜【中日字幕16-EX】麦斯&猴哥的腰带展示台制作对决！麦斯十二支十色 第16集 归来的“猿帝带来的试炼”",
    "channel": "航海水上ライオン連合",
    "type": "剧集cut",
    "platform": "B站",
    "sourceType": "字幕搬运",
-   "url": "https://www.bilibili.com/video/BV1cK2VzzEoK/",
-   "source": "https://www.bilibili.com/video/BV1cK2VzzEoK/",
+   "url": "https://www.bilibili.com/video/BV1242rzZEsw/",
+   "source": "https://www.bilibili.com/video/BV1242rzZEsw/",
    "thumbnail": "https://i1.hdslb.com/bfs/archive/f7a8e56a60b2c08027cbbe34b7db833c4636a078.jpg",
-   "uploadDate": "2026-12-27",
+   "uploadDate": "2026-12-30",
    "years": [
     "2026"
    ],
-   "dateLabel": "2026.12.27 B站上传",
+   "dateLabel": "2026.12.30 B站上传",
    "duration": "5:48",
    "playlists": [],
    "asset": ""
   },
   {
-   "id": "BV1gU2WzDEbB",
+   "id": "BV1242rzZEna",
    "title": "第7话《完美男友检定～岭高华武利篇～》B站中字（重新上传）｜【中日字幕07-EX】红猫调戏黑猫&龙哥！兔姐当场发情！麦斯十二支十色 第7集 完美男神测验 岭高华武利篇",
    "channel": "航海水上ライオン連合",
    "type": "剧集cut",
    "platform": "B站",
    "sourceType": "字幕搬运",
-   "url": "https://www.bilibili.com/video/BV1gU2WzDEbB/",
-   "source": "https://www.bilibili.com/video/BV1gU2WzDEbB/",
+   "url": "https://www.bilibili.com/video/BV1242rzZEna/",
+   "source": "https://www.bilibili.com/video/BV1242rzZEna/",
    "thumbnail": "https://i0.hdslb.com/bfs/archive/715d97fb697469e006c0a42a267f40ddd33141c8.jpg",
-   "uploadDate": "2026-12-28",
+   "uploadDate": "2026-12-30",
    "years": [
     "2026"
    ],
-   "dateLabel": "2026.12.28 B站上传",
+   "dateLabel": "2026.12.30 B站上传",
    "duration": "6:27",
    "playlists": [],
    "asset": ""
@@ -42667,20 +42694,20 @@ window.ARCHIVE = {
    "asset": ""
   },
   {
-   "id": "BV1Dm2WznEKJ",
+   "id": "BV1142rzZEvC",
    "title": "第11话《老奶奶与リド②》B站中字（重新上传）｜【中日字幕11-EX】双吴大战！红猫惨遭老奶奶单杀！麦斯十二支十色 第11集 老奶奶和狸断2",
    "channel": "航海水上ライオン連合",
    "type": "剧集cut",
    "platform": "B站",
    "sourceType": "字幕搬运",
-   "url": "https://www.bilibili.com/video/BV1Dm2WznEKJ/",
-   "source": "https://www.bilibili.com/video/BV1Dm2WznEKJ/",
+   "url": "https://www.bilibili.com/video/BV1142rzZEvC/",
+   "source": "https://www.bilibili.com/video/BV1142rzZEvC/",
    "thumbnail": "https://i0.hdslb.com/bfs/archive/25b7a7c116082e51fa42d0b5cfbffd5ee3b5bd16.jpg",
-   "uploadDate": "2026-12-28",
+   "uploadDate": "2026-12-30",
    "years": [
     "2026"
    ],
-   "dateLabel": "2026.12.28 B站上传",
+   "dateLabel": "2026.12.30 B站上传",
    "duration": "5:08",
    "playlists": [],
    "asset": ""
@@ -47468,7 +47495,9 @@ window.ARCHIVE = {
   "x095acf19b8d45a2d": "assets/img/ext/095acf19b8d45a2d.jpg",
   "x3c23bd749b426b14": "assets/img/ext/3c23bd749b426b14.jpg",
   "x55af2b96029a3156": "assets/img/ext/55af2b96029a3156.jpg",
-  "x3a4a100d6eae9f15": "assets/img/ext/3a4a100d6eae9f15.jpg"
+  "x3a4a100d6eae9f15": "assets/img/ext/3a4a100d6eae9f15.jpg",
+  "x47cb74ab863e1c7f": "assets/img/ext/47cb74ab863e1c7f.jpg",
+  "xa77635e8a8118a20": "assets/img/ext/a77635e8a8118a20.jpg"
  },
  "biliLeads": [
   {
