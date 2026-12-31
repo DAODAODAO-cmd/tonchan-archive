@@ -9119,6 +9119,22 @@ window.HUB = {
    "date": "2026-09-01",
    "src": "Talent Databank",
    "url": "https://www.talent-databank.co.jp/special/interview/56797/"
+  },
+  {
+   "topic": "摄影",
+   "zh": "说自己开始拍照以后，被拍的时候也不一样了：更能抓住摄影师的视线，这对演戏也有帮助。",
+   "ja": "自分で撮るようになってからは、撮られるときの意識も変わりました",
+   "date": "2019-02-19",
+   "src": "livedoor新闻",
+   "url": "https://news.livedoor.com/article/detail/16039554/"
+  },
+  {
+   "topic": "梦想与目标",
+   "zh": "2017年和纳谷健对谈时说，先要在舞台上站稳，“30岁之前站上帝国剧场”是眼下的目标。",
+   "ja": "30歳までに帝国劇場に立つっていうのが今の目標かな",
+   "date": "2017-06-01",
+   "src": "townwork",
+   "url": "https://townwork.net/magazine/serial/c_bokura/40240/"
   }
  ],
  "anniversaries": [

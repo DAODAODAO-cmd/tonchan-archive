@@ -26707,6 +26707,354 @@ window.ARCHIVE = {
      "https://www.watanabepro.co.jp/liveinfo/23030/"
     ]
    ]
+  },
+  {
+   "id": "web_livedoor190219",
+   "date": "2019-02-19",
+   "end": "",
+   "category": "采访／连载",
+   "title": "livedoor新闻专访：带着单反去谷根千找猫",
+   "japanese": "【インタビュー】水先案内の猫を追いかけて――。カメラ男子・東 啓介と下町お散歩デート",
+   "role": "",
+   "crew": "",
+   "key": "",
+   "url": "https://news.livedoor.com/article/detail/16039554/",
+   "note": "livedoor新闻“2月22日猫之日”特辑。他背着单反（Sony α7 III，刀舞一个月演了大约40场之后买给自己的奖励）从日暮里一路走到根津，在谷中银座追着大岛酒店16岁的老猫“みーすけ”拍了半天，最后在咖啡店吃了店长手做的芝士蛋糕。聊到迷上摄影，是因为刚进事务所拍生写真时，发现照片和自己脑子里想的完全不一样；自己开始拍照以后，被拍时更能抓住摄影师的视线，对演戏也有帮助，以后想办个展、做季节照片的日历。还说自己是三姐弟里最小的，在后台常像猫一样缩在角落里，喜欢能自在沉默的人。最后谈了5月主演的音乐剧《Color of Life》，说演出家石丸さち子告诉他，这次得先打破自己过去养成的表演方式。",
+   "status": "",
+   "origin": "2026.12.31补充",
+   "dateKind": "文章发布日期",
+   "images": [
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/0/3/03586b7a70486e16fd94ea84f630ea63.jpg",
+     "caption": "主图",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "xfef2f76dff718ecf",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/c/9/c9b199a124bad4863bdd869aaf78d615.jpg",
+     "caption": "文中照片",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "x1c77fdf04aad7493",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/4/e/4ee0ddc9e6971cc89bdd31259bd771f7.jpg",
+     "caption": "夕やけだんだん",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "xf69eca66cfc67d35",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/7/1/71d0ad0bd679502fbc9ebfc4151e5f05.jpg",
+     "caption": "夕やけだんだん",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "xba2619d0b486ea5c",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/5/c/5cb9d915e3b4fcd98d55b748800cae4c.jpg",
+     "caption": "谷中银座：拍猫",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "xd884645a07e93962",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/c/3/c33114ee21f1e6fb7f2f2e6d631a9d34.jpg",
+     "caption": "谷中银座：跟着猫走",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "x0a15927f9ead7eeb",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/7/b/7b4033d4cc69541a39fb42025444ff4f.jpg",
+     "caption": "大岛酒店的老猫みーすけ",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "x186576f6f242694e",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/4/5/45a06cc5d6261ef8ec628e6f52e28694.jpg",
+     "caption": "谷中的喜马拉雅杉",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "x0916b34272296b6f",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/8/7/87f09b64f95d355baba8300fc2df3325.jpg",
+     "caption": "谷中寺町",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "x7e5074dc607d8462",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/5/8/58612e16f994189d4f95b30ebea014a6.jpg",
+     "caption": "谷中寺町的石阶",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "x24543692df56bf32",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/8/9/890e39e3bb7a6a054c7ee8694547da0f.jpg",
+     "caption": "ギャラリー猫町",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "x9ecc097c5be8f41c",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/e/4/e4f925fcb255a1e80ba47e8849282d06.jpg",
+     "caption": "根津",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "x0c20c9eacc08427b",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/4/3/43d744477fc2b88b30b1c4be49f3e8fb.jpg",
+     "caption": "咖啡店",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "xc480c5d31c6e7500",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/7/a/7a825da6da836643366f0b8687c72e67.jpg",
+     "caption": "咖啡店：芝士蛋糕",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "x4cb39e394f7a97bf",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/5/8/58ef0e328b655408377c05a73503c638.jpg",
+     "caption": "咖啡店",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "x8951e0be4227883e",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/1/0/10f68bcc44d7c389e253013814c2ab4c.jpg",
+     "caption": "文中照片",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "x2fb0e2f75ee15088",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/e/4/e45d1598521fc8af835cb80d198d3461.jpg",
+     "caption": "文中照片",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "x6f83216a6fea54be",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/b/2/b231a284695fc4718c034876040d0af5.jpg",
+     "caption": "文中照片",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "xc8eb83f389b05e68",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/2/6/262ac0f10a0a86536ae2e4a080fef55e.jpg",
+     "caption": "文中照片",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "xabff83e77e1a4912",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/3/0/306a418f9e5092cbd8c1428902cc08d0.jpg",
+     "caption": "文中照片",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "x61076e42801ba1bf",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/e/9/e938a3c2816a1daa154869042fce27eb.jpg",
+     "caption": "文中照片",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "x2268f8782a41ce33",
+     "resolution": ""
+    },
+    {
+     "url": "https://image.news.livedoor.com/newsimage/stf/5/9/59cb1455a76935a0eeebb558e186b3ff.jpg",
+     "caption": "《Color of Life》宣传图（和青野纱穗）",
+     "source": "https://news.livedoor.com/article/detail/16039554/",
+     "asset": "xf8282bebfb289902",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "pending": false,
+   "kind": "文章",
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/fef2f76dff718ecf.jpg"
+  },
+  {
+   "id": "web_townwork1705",
+   "date": "2017-05-15",
+   "end": "2017-06-01",
+   "category": "采访／连载",
+   "title": "townwork连载《僕らの休憩室》Room1：东启介×纳谷健（全6回）",
+   "japanese": "Room1: 東啓介×納谷健 インタビュー【僕らの休憩室】",
+   "role": "",
+   "crew": "",
+   "key": "",
+   "url": "https://townwork.net/magazine/serial/c_bokura/40224/",
+   "note": "招聘网站townwork的杂志连载《僕らの休憩室》第一期，请两个演员像在打工店的休息室那样聊打工经历，和纳谷健一共6回（2017年5月15日–6月1日），第2回是纳谷健的单独采访。第1回他单独受访：高中一心打网球、想当教练，受伤后被朋友劝去考事务所，出道作正好是网球王子音乐剧；刚开始学芭蕾，想把187cm的身高变成舞台上的武器。第3回在他一直想做的“猫咖店员”现场对谈，聊两人在《薄樱鬼》后台认识，纳谷说他会默默摸摸自己的头安慰人。第5回讲高中在便利店打工攒养成所学费，店长看他做得好送了他一块滑板。最后一回说目标是30岁之前站上帝国剧场。原网站现在在维护打不开，文字和照片是按网页快照整理的。",
+   "status": "",
+   "origin": "2026.12.31补充",
+   "dateKind": "文章发布日期",
+   "images": [
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/1_7-620x400.jpg",
+     "caption": "第1回：单人照（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40224/",
+     "asset": "xc51028a379695c2a",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/1_1-620x445.jpg",
+     "caption": "第1回：单人照（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40224/",
+     "asset": "x71e5c5dc7df7e1a9",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/1_3-620x400.jpg",
+     "caption": "第1回：单人照（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40224/",
+     "asset": "xd3f011d254fde363",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/1_6-620x400.jpg",
+     "caption": "第1回：单人照（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40224/",
+     "asset": "x0959663be25c8559",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/3_1-620x445.jpg",
+     "caption": "第3回：在猫咖和纳谷健（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40234/",
+     "asset": "xb4db37bd6f7fb1fb",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/3_2-620x400.jpg",
+     "caption": "第3回：在猫咖（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40234/",
+     "asset": "xa60b1fd5e193d857",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/3_3-620x250.jpg",
+     "caption": "第3回：在猫咖（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40234/",
+     "asset": "x551fe11cfed2d681",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/3_5-620x400.jpg",
+     "caption": "第3回：在猫咖和纳谷健（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40234/",
+     "asset": "x005b1e10d19fe4bd",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/3_10-620x400.jpg",
+     "caption": "第3回：和纳谷健（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40234/",
+     "asset": "xad9d777938c1fbd2",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/4_7-620x565.jpg",
+     "caption": "第4回：和纳谷健（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40236/",
+     "asset": "x7d9c43663ccc5d6c",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/5_1-620x445.jpg",
+     "caption": "第5回（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40238/",
+     "asset": "xae5c59a3924805eb",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/5_3-620x400.jpg",
+     "caption": "第5回（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40238/",
+     "asset": "xafd3a106edf0b57f",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/5_7-620x400.jpg",
+     "caption": "第5回（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40238/",
+     "asset": "xea4a4b6dd0492acd",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/5_4-620x400.jpg",
+     "caption": "第5回：和纳谷健（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40238/",
+     "asset": "xfb60c33b871df2d6",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/5_1-1-620x445.jpg",
+     "caption": "第6回：和纳谷健（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40240/",
+     "asset": "x6f3435c64e81008b",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/5_6-1-620x400.jpg",
+     "caption": "第6回（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40240/",
+     "asset": "x7cd4b81dc424c1ec",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/5_10-620x366.jpg",
+     "caption": "第6回：写给十年后对方的话（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40240/",
+     "asset": "x3ddcca361e3503e2",
+     "resolution": ""
+    },
+    {
+     "url": "https://web.archive.org/web/2025im_/https://cms.townwork.net/wp-content/uploads/2017/05/5_5-1-620x290.jpg",
+     "caption": "第6回：和纳谷健（网页快照）",
+     "source": "https://townwork.net/magazine/serial/c_bokura/40240/",
+     "asset": "x66f2cdfdba538222",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "pending": false,
+   "kind": "文章",
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/c51028a379695c2a.jpg",
+   "links": [
+    [
+     "第2回（纳谷健单独采访）",
+     "https://townwork.net/magazine/serial/c_bokura/40232/"
+    ],
+    [
+     "第3回",
+     "https://townwork.net/magazine/serial/c_bokura/40234/"
+    ],
+    [
+     "第4回",
+     "https://townwork.net/magazine/serial/c_bokura/40236/"
+    ],
+    [
+     "第5回",
+     "https://townwork.net/magazine/serial/c_bokura/40238/"
+    ],
+    [
+     "第6回",
+     "https://townwork.net/magazine/serial/c_bokura/40240/"
+    ]
+   ]
   }
  ],
  "videos": [
@@ -47497,7 +47845,47 @@ window.ARCHIVE = {
   "x55af2b96029a3156": "assets/img/ext/55af2b96029a3156.jpg",
   "x3a4a100d6eae9f15": "assets/img/ext/3a4a100d6eae9f15.jpg",
   "x47cb74ab863e1c7f": "assets/img/ext/47cb74ab863e1c7f.jpg",
-  "xa77635e8a8118a20": "assets/img/ext/a77635e8a8118a20.jpg"
+  "xa77635e8a8118a20": "assets/img/ext/a77635e8a8118a20.jpg",
+  "xfef2f76dff718ecf": "assets/img/ext/fef2f76dff718ecf.jpg",
+  "x1c77fdf04aad7493": "assets/img/ext/1c77fdf04aad7493.jpg",
+  "xf69eca66cfc67d35": "assets/img/ext/f69eca66cfc67d35.jpg",
+  "xba2619d0b486ea5c": "assets/img/ext/ba2619d0b486ea5c.jpg",
+  "xd884645a07e93962": "assets/img/ext/d884645a07e93962.jpg",
+  "x0a15927f9ead7eeb": "assets/img/ext/0a15927f9ead7eeb.jpg",
+  "x186576f6f242694e": "assets/img/ext/186576f6f242694e.jpg",
+  "x0916b34272296b6f": "assets/img/ext/0916b34272296b6f.jpg",
+  "x7e5074dc607d8462": "assets/img/ext/7e5074dc607d8462.jpg",
+  "x24543692df56bf32": "assets/img/ext/24543692df56bf32.jpg",
+  "x9ecc097c5be8f41c": "assets/img/ext/9ecc097c5be8f41c.jpg",
+  "x0c20c9eacc08427b": "assets/img/ext/0c20c9eacc08427b.jpg",
+  "xc480c5d31c6e7500": "assets/img/ext/c480c5d31c6e7500.jpg",
+  "x4cb39e394f7a97bf": "assets/img/ext/4cb39e394f7a97bf.jpg",
+  "x8951e0be4227883e": "assets/img/ext/8951e0be4227883e.jpg",
+  "x2fb0e2f75ee15088": "assets/img/ext/2fb0e2f75ee15088.jpg",
+  "x6f83216a6fea54be": "assets/img/ext/6f83216a6fea54be.jpg",
+  "xc8eb83f389b05e68": "assets/img/ext/c8eb83f389b05e68.jpg",
+  "xabff83e77e1a4912": "assets/img/ext/abff83e77e1a4912.jpg",
+  "x61076e42801ba1bf": "assets/img/ext/61076e42801ba1bf.jpg",
+  "x2268f8782a41ce33": "assets/img/ext/2268f8782a41ce33.jpg",
+  "xf8282bebfb289902": "assets/img/ext/f8282bebfb289902.jpg",
+  "xc51028a379695c2a": "assets/img/ext/c51028a379695c2a.jpg",
+  "x71e5c5dc7df7e1a9": "assets/img/ext/71e5c5dc7df7e1a9.jpg",
+  "xd3f011d254fde363": "assets/img/ext/d3f011d254fde363.jpg",
+  "x0959663be25c8559": "assets/img/ext/0959663be25c8559.jpg",
+  "xb4db37bd6f7fb1fb": "assets/img/ext/b4db37bd6f7fb1fb.jpg",
+  "xa60b1fd5e193d857": "assets/img/ext/a60b1fd5e193d857.jpg",
+  "x551fe11cfed2d681": "assets/img/ext/551fe11cfed2d681.jpg",
+  "x005b1e10d19fe4bd": "assets/img/ext/005b1e10d19fe4bd.jpg",
+  "xad9d777938c1fbd2": "assets/img/ext/ad9d777938c1fbd2.jpg",
+  "x7d9c43663ccc5d6c": "assets/img/ext/7d9c43663ccc5d6c.jpg",
+  "xae5c59a3924805eb": "assets/img/ext/ae5c59a3924805eb.jpg",
+  "xafd3a106edf0b57f": "assets/img/ext/afd3a106edf0b57f.jpg",
+  "xea4a4b6dd0492acd": "assets/img/ext/ea4a4b6dd0492acd.jpg",
+  "xfb60c33b871df2d6": "assets/img/ext/fb60c33b871df2d6.jpg",
+  "x6f3435c64e81008b": "assets/img/ext/6f3435c64e81008b.jpg",
+  "x7cd4b81dc424c1ec": "assets/img/ext/7cd4b81dc424c1ec.jpg",
+  "x3ddcca361e3503e2": "assets/img/ext/3ddcca361e3503e2.jpg",
+  "x66f2cdfdba538222": "assets/img/ext/66f2cdfdba538222.jpg"
  },
  "biliLeads": [
   {
