@@ -243,6 +243,13 @@ window.HUB = {
  ],
  "news": [
   {
+   "date": "2026-12-31",
+   "tag": "SNS",
+   "title": "FC「Making of Higashi」更新：2026年回顾",
+   "text": "FC站发了2026年的回顾更新。会员内容。",
+   "url": "https://waction.jp/higashi_keisuke/content/detail/9AeR7PdRybHGJ8G3QkNF"
+  },
+  {
    "date": "2026-12-30",
    "tag": "SNS",
    "title": "本人X：刀舞《陽伝》东京凯旋公演第二天结束",
