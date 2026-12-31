@@ -9135,6 +9135,14 @@ window.HUB = {
    "date": "2017-06-01",
    "src": "townwork",
    "url": "https://townwork.net/magazine/serial/c_bokura/40240/"
+  },
+  {
+   "topic": "演员这一行",
+   "zh": "对想入行的学生说，这一行能被看不见的东西填满内心，也去填满别人，会遇到一辈子的朋友、师父，像第二个父母一样的人，是“给予爱、也被给予爱的美好世界”。",
+   "ja": "愛を与え、そして与えてもらいという素敵な世界です",
+   "date": "2023-08-19",
+   "src": "Watanabe Education",
+   "url": "https://www.we-school.net/2023/09/04/watakofes2023-talkshow/"
   }
  ],
  "anniversaries": [

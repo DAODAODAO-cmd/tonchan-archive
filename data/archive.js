@@ -27055,6 +27055,50 @@ window.ARCHIVE = {
      "https://townwork.net/magazine/serial/c_bokura/40240/"
     ]
    ]
+  },
+  {
+   "id": "event_watakofes23",
+   "date": "2023-08-19",
+   "end": "",
+   "category": "活动",
+   "title": "《WATAKO Fes2023》特别讲座",
+   "japanese": "WATAKO Fes2023 プレミアムトークショー",
+   "role": "讲座嘉宾（第1天）",
+   "crew": "",
+   "key": "",
+   "url": "https://www.we-school.net/2023/09/04/watakofes2023-talkshow/",
+   "note": "Watanabe Education旗下学校的大型开放校园活动，8月19、20日两天，第一天请的是东启介（第二天是斋藤瑠希）。他2012年进ワタナベエンターテイメントスクール学了一年，聊到高中刚入学就因为膝伤放弃网球，朋友拿着杂志上的事务所试镜信息对他说“当演员也能换个方式打网球”；在学校印象最深的是和同学一起排审查会的舞台，也被严格教过打招呼，现在进现场仍觉得这是第一步。中段和拍《Fight Song》、演《泽西男孩》那段时间的经纪人对谈，说那时电视剧和音乐剧同时进行很不安，每拍完一场经纪人都会给他意见。最后谈到演员这行没有固定工资和休假，但能收到观众的笑容、掌声和来信，是“看不见的回报”，这一行人和人的联系很深，是互相给予爱的世界。学校官网9月4日发了活动报道。",
+   "status": "",
+   "origin": "2026.12.31补充",
+   "dateKind": "活动日",
+   "images": [
+    {
+     "url": "https://www.we-school.net/wp/wp-content/uploads/2023/09/DSC05133-1024x683.jpg",
+     "caption": "讲座现场",
+     "source": "https://www.we-school.net/2023/09/04/watakofes2023-talkshow/",
+     "asset": "x073ae9d9e9144d96",
+     "resolution": ""
+    },
+    {
+     "url": "https://www.we-school.net/wp/wp-content/uploads/2023/09/3.jpg",
+     "caption": "讲座现场",
+     "source": "https://www.we-school.net/2023/09/04/watakofes2023-talkshow/",
+     "asset": "x2c30b3f6b0dbdd94",
+     "resolution": ""
+    },
+    {
+     "url": "https://www.we-school.net/wp/wp-content/uploads/2023/09/KV.jpg",
+     "caption": "活动主视觉（和斋藤瑠希）",
+     "source": "https://www.we-school.net/2023/09/04/watakofes2023-talkshow/",
+     "asset": "x9b5c4f15d940a40e",
+     "resolution": ""
+    }
+   ],
+   "videos": [],
+   "pending": false,
+   "kind": "活动／作品",
+   "playlistLinks": [],
+   "cardPhoto": "assets/img/ext/073ae9d9e9144d96.jpg"
   }
  ],
  "videos": [
@@ -47885,7 +47929,10 @@ window.ARCHIVE = {
   "x6f3435c64e81008b": "assets/img/ext/6f3435c64e81008b.jpg",
   "x7cd4b81dc424c1ec": "assets/img/ext/7cd4b81dc424c1ec.jpg",
   "x3ddcca361e3503e2": "assets/img/ext/3ddcca361e3503e2.jpg",
-  "x66f2cdfdba538222": "assets/img/ext/66f2cdfdba538222.jpg"
+  "x66f2cdfdba538222": "assets/img/ext/66f2cdfdba538222.jpg",
+  "x073ae9d9e9144d96": "assets/img/ext/073ae9d9e9144d96.jpg",
+  "x2c30b3f6b0dbdd94": "assets/img/ext/2c30b3f6b0dbdd94.jpg",
+  "x9b5c4f15d940a40e": "assets/img/ext/9b5c4f15d940a40e.jpg"
  },
  "biliLeads": [
   {
