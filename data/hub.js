@@ -246,7 +246,7 @@ window.HUB = {
    "date": "2026-12-31",
    "tag": "SNS",
    "title": "FC「Making of Higashi」更新：2026年回顾",
-   "text": "FC站发了2026年的回顾更新。会员内容。",
+   "text": "FC站发了一段回顾2026年的视频，感谢大家这一年的支持，也请2027年继续多关照。会员内容。",
    "url": "https://waction.jp/higashi_keisuke/content/detail/9AeR7PdRybHGJ8G3QkNF"
   },
   {
